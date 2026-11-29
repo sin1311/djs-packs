@@ -22,21 +22,20 @@ async function search(q) {
   return []
 }
 const meta = {}, seen = new Set()
+const save = () => writeFileSync(join(OUT, 'meta.json'), JSON.stringify({ v: 1, made: new Date().toISOString(), api: API, rule: 'license=cc0 · 제목/꼬리표에 음악 · 말소리 낱말 제외 · 12초 ~ 15분', kinds: meta }, null, 1))
 for (const [kind, qs] of Object.entries(KINDS)) {
   mkdirSync(join(OUT, kind), { recursive: true }); meta[kind] = []
   for (const q of qs) {
     const res = await search(q); await sleep(4000)
     for (const it of res) {
-      if (meta[kind].length >= 16) break
+      if (meta[kind].length >= 12) break
       if (seen.has(it.id) || String(it.license).toLowerCase() !== 'cc0') continue
       const dur = (it.duration || 0) / 1000; if (dur && (dur < 12 || dur > 900)) continue
       if (/music|song|loop|beat|melod|voice|speech|talk|crowd|chant/i.test(`${it.title} ${(it.tags || []).map((t) => t.name).join(' ')}`)) continue
       seen.add(it.id)
-      const raw = join(OUT, kind, it.id + '.src'), out = join(OUT, kind, it.id + '.ogg')
-      try {
-        const r = await fetch(it.url, { headers: { 'User-Agent': 'stdio-amb-pack/1' } }); if (!r.ok) { console.log('받기 실패', r.status, it.url); continue }
-        writeFileSync(raw, Buffer.from(await r.arrayBuffer()))
-        execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', '1', '-t', '40', '-i', raw, '-ac', '1', '-ar', '24000', '-c:a', 'libopus', '-b:a', '48k', out])
+      const out = join(OUT, kind, it.id + '.ogg')
+      try { /* 원본을 통째로 받지 않고 ffmpeg 가 앞 41초만 읽어요(큰 WAV 도 빠르게) · 파일마다 2분 제한 */
+        execFileSync('ffmpeg', ['-v', 'error', '-y', '-user_agent', 'stdio-amb-pack/1', '-rw_timeout', '30000000', '-ss', '1', '-t', '40', '-i', it.url, '-ac', '1', '-ar', '24000', '-c:a', 'libopus', '-b:a', '48k', out], { timeout: 120000 })
         if (!existsSync(out) || statSync(out).size < 20000) continue
         meta[kind].push({ id: it.id, title: it.title, creator: it.creator, creator_url: it.creator_url, landing: it.foreign_landing_url, url: it.url, license: it.license, license_version: it.license_version, license_url: it.license_url, provider: it.provider, source: it.source, duration: dur, query: q, file: `${kind}/${it.id}.ogg` })
         console.log(kind, meta[kind].length, it.title)
@@ -44,6 +43,7 @@ for (const [kind, qs] of Object.entries(KINDS)) {
       await sleep(800)
     }
   }
+  save() /* 종류마다 저장 — 시간 제한에 걸려도 모은 것까지 올려요 */
 }
-writeFileSync(join(OUT, 'meta.json'), JSON.stringify({ v: 1, made: new Date().toISOString(), api: API, rule: 'license=cc0 · 제목/꼬리표에 음악 · 말소리 낱말 제외 · 12초 ~ 15분', kinds: meta }, null, 1))
+save()
 console.log(Object.entries(meta).map(([k, v]) => `${k} ${v.length}`).join(' · '))
