@@ -1,7 +1,10 @@
 # stdio 24장 V8-3h 장면 소리 CC0 후보 (사람/클로드가 시작): Openverse 오디오(cc0 만) → Opus 후보 + meta.json → amb-cand 가지
 name: amb-cand
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      kinds: { description: '모을 종류(쉼표 · 비우면 모두)', required: false, default: '' }
+      branch: { description: '올릴 가지', required: false, default: 'amb-cand' }
 permissions:
   contents: write
 jobs:
@@ -17,8 +20,8 @@ jobs:
       - name: 후보 모으기
         timeout-minutes: 75
         continue-on-error: true
-        run: node scripts/amb-cand.mjs cand
+        run: node scripts/amb-cand.mjs cand "${{ github.event.inputs.kinds }}"
       - name: amb-cand 가지에 올리기
         run: |
           git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          cd cand && rm -f */*.src && git init -q -b amb-cand && git add -A && git commit -q -m "장면 소리 CC0 후보 (Openverse · cc0 만)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" amb-cand
+          cd cand && rm -f */*.src && git init -q -b "${{ github.event.inputs.branch || 'amb-cand' }}" && git add -A && git commit -q -m "장면 소리 CC0 후보 (Openverse · cc0 만)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "${{ github.event.inputs.branch || 'amb-cand' }}"
