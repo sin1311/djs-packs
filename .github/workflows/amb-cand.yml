@@ -1,0 +1,22 @@
+# stdio 24장 V8-3h 장면 소리 CC0 후보 (사람/클로드가 시작): Openverse 오디오(cc0 만) → Opus 후보 + meta.json → amb-cand 가지
+name: amb-cand
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  cand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: 도구
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: 후보 모으기
+        run: node scripts/amb-cand.mjs cand
+      - name: amb-cand 가지에 올리기
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          cd cand && rm -f */*.src && git init -q -b amb-cand && git add -A && git commit -q -m "장면 소리 CC0 후보 (Openverse · cc0 만)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" amb-cand
