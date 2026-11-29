@@ -1,6 +1,6 @@
 # stdio 장면 소리 CC0 팩 (djs-amb/1 · 2026-11-29)
 
-모든 소리는 CC0 1.0(퍼블릭 도메인 헌정) 녹음이에요. 출처는 Openverse 검색(license=cc0) → 원 저작물 페이지 · 라이선스 원문 주소를 아래에 그대로 적었어요. 고르기 · 자르기 · 크기 맞춤은 stdio scripts/amb-pick.mjs(기계 귀 YAMNet 점수 · 말소리 · 음악 거름).
+모든 소리는 CC0 1.0(퍼블릭 도메인 헌정) 녹음이에요. 출처는 Openverse 검색(license=cc0) → 원 저작물 페이지 · 라이선스 원문 주소를 아래에 그대로 적었어요. 고르기 · 자르기 · 크기 맞춤은 stdio scripts/amb-pick.mjs(기계 귀 YAMNet 점수 · 말소리 · 음악 거름 · 엔진 평균 크기를 합성과 같게).
 
 ## waves
 - Waves Up Close 2 — amholma · https://freesound.org/people/amholma/sounds/376804 · CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/

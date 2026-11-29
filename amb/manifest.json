@@ -6,9 +6,9 @@
  "kinds": {
   "waves": {
    "file": "waves.ogg",
-   "sha256": "b70323be68171e7dceff9b320471be885357b26aafe34e9f1eb99a23ecac9925",
-   "bytes": 168973,
-   "target_db": -19.8,
+   "sha256": "e2bcc92d836247778b1fecdb0da9eb7daaf6c5ebf9f847f68d6722b43e119d81",
+   "bytes": 168651,
+   "target_db": -20.2,
    "grains": [
     {
      "t0": 0,
@@ -132,9 +132,9 @@
   },
   "rain": {
    "file": "rain.ogg",
-   "sha256": "b9681a2f7e256a0ef4e9925d44fe6fd3179af3d6f509b0e17b37f4bf894763e1",
-   "bytes": 168945,
-   "target_db": -30,
+   "sha256": "2f068d61c746df260af0d5d6739477a2249a8fd75adb855e55608d98f7fc8eee",
+   "bytes": 168291,
+   "target_db": -27.1,
    "grains": [
     {
      "t0": 0,
@@ -258,9 +258,9 @@
   },
   "wind": {
    "file": "wind.ogg",
-   "sha256": "1d6554e896078a5fae4290990825a1a87cfc923634666f4c88d0f751fc75b156",
-   "bytes": 147032,
-   "target_db": -21,
+   "sha256": "99d1acd2cc273e8a90ad4bfde01f59897f25f7bdc9b1e2e957278256c4584627",
+   "bytes": 147005,
+   "target_db": -22.6,
    "grains": [
     {
      "t0": 0,
@@ -360,9 +360,9 @@
   },
   "city": {
    "file": "city.ogg",
-   "sha256": "d18377c5f68f9896000b9a62c1d38a419a9860c8d09b3493fbbf40ea99f38797",
-   "bytes": 172846,
-   "target_db": -21.2,
+   "sha256": "a76f5a8f34ad4d7b62ff11a001654ddce5ad22e06db9a4d5cfb8ee00b7ec99df",
+   "bytes": 172849,
+   "target_db": -19.6,
    "grains": [
     {
      "t0": 0,
@@ -486,9 +486,9 @@
   },
   "birds": {
    "file": "birds.ogg",
-   "sha256": "62dc28b575ec24701750afca1ba9def6da644bb13b04cbc8cf8e9b7113fd5634",
-   "bytes": 193524,
-   "target_db": -15,
+   "sha256": "7a4ec0c1ddf793d24e33ac2b6158983abc613ece46953c3e76027c24cf0bb3c4",
+   "bytes": 193395,
+   "target_db": -18.5,
    "grains": [
     {
      "t0": 0,
@@ -612,9 +612,9 @@
   },
   "stream": {
    "file": "stream.ogg",
-   "sha256": "191b2f1c33267c3bebe864892b346be4f716b9525a4a226dac2e884ac2f5f61b",
-   "bytes": 170154,
-   "target_db": -25.6,
+   "sha256": "c60f5293debde378c4c57c718950e3dcdeaed9e0133915ba7a3fc44bae43ff7f",
+   "bytes": 170542,
+   "target_db": -19.7,
    "grains": [
     {
      "t0": 0,
@@ -738,9 +738,9 @@
   },
   "fire": {
    "file": "fire.ogg",
-   "sha256": "a81ba58c0cfc81ab0bd09187ffe6f7e6a873728fe3532a3c8423eb586a9b7079",
-   "bytes": 168981,
-   "target_db": -28,
+   "sha256": "abb7c43dc7189c90ab4ea9d8d9c6234c6fe3c9ba19992fbff5e9b31f89d1ce05",
+   "bytes": 168883,
+   "target_db": -28.1,
    "grains": [
     {
      "t0": 0,
