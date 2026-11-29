@@ -1,0 +1,866 @@
+{
+ "format": "djs-amb/1",
+ "made": "2026-11-29",
+ "gain": 1,
+ "rule": "Openverse cc0 · 기계 귀(YAMNet) 창 점수 − 말소리 · 음악 · 종류 헷갈림 거름 · 400 ms 크기 95% 를 종류 목표로 · 꼭대기 −3 dBFS",
+ "kinds": {
+  "waves": {
+   "file": "waves.ogg",
+   "sha256": "b70323be68171e7dceff9b320471be885357b26aafe34e9f1eb99a23ecac9925",
+   "bytes": 168973,
+   "target_db": -19.8,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "d44bd18c-1613-4e24-9022-ff4b99cc24f6",
+     "own": 0.925
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "d44bd18c-1613-4e24-9022-ff4b99cc24f6",
+     "own": 0.898
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "d44bd18c-1613-4e24-9022-ff4b99cc24f6",
+     "own": 0.894
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "ac7864df-bb4c-4ba0-bca5-ff18ea795148",
+     "own": 0.894
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "ac7864df-bb4c-4ba0-bca5-ff18ea795148",
+     "own": 0.895
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "ac7864df-bb4c-4ba0-bca5-ff18ea795148",
+     "own": 0.892
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "8e86e09a-db0d-490a-8d71-7a341c6dc9c5",
+     "own": 0.904
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "8e86e09a-db0d-490a-8d71-7a341c6dc9c5",
+     "own": 0.884
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "8e86e09a-db0d-490a-8d71-7a341c6dc9c5",
+     "own": 0.862
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "6044b489-23b0-4c7d-bac5-fb71d5fa48c3",
+     "own": 0.872
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "6044b489-23b0-4c7d-bac5-fb71d5fa48c3",
+     "own": 0.851
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "6044b489-23b0-4c7d-bac5-fb71d5fa48c3",
+     "own": 0.713
+    }
+   ],
+   "sources": [
+    {
+     "id": "d44bd18c-1613-4e24-9022-ff4b99cc24f6",
+     "title": "Waves Up Close 2",
+     "creator": "amholma",
+     "landing": "https://freesound.org/people/amholma/sounds/376804",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "ac7864df-bb4c-4ba0-bca5-ff18ea795148",
+     "title": "waves_1.wav",
+     "creator": "haldigital97",
+     "landing": "https://freesound.org/people/haldigital97/sounds/241824",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "8e86e09a-db0d-490a-8d71-7a341c6dc9c5",
+     "title": "Beach Waves 04.wav",
+     "creator": "DylanTheFish",
+     "landing": "https://freesound.org/people/DylanTheFish/sounds/463250",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "6044b489-23b0-4c7d-bac5-fb71d5fa48c3",
+     "title": "Waves of Hawaii",
+     "creator": "florianreichelt",
+     "landing": "https://freesound.org/people/florianreichelt/sounds/450755",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "rain": {
+   "file": "rain.ogg",
+   "sha256": "b9681a2f7e256a0ef4e9925d44fe6fd3179af3d6f509b0e17b37f4bf894763e1",
+   "bytes": 168945,
+   "target_db": -30,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "6c5ce565-8f9f-402d-8e97-21297c8d3aae",
+     "own": 0.83
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "6c5ce565-8f9f-402d-8e97-21297c8d3aae",
+     "own": 0.827
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "6c5ce565-8f9f-402d-8e97-21297c8d3aae",
+     "own": 0.782
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "0795b8b2-66da-4e52-8add-90848266a0ef",
+     "own": 0.814
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "0795b8b2-66da-4e52-8add-90848266a0ef",
+     "own": 0.76
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "0795b8b2-66da-4e52-8add-90848266a0ef",
+     "own": 0.603
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "d61c313c-0f9e-42fe-be73-1aad4cebd0dd",
+     "own": 0.543
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "d61c313c-0f9e-42fe-be73-1aad4cebd0dd",
+     "own": 0.549
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "d61c313c-0f9e-42fe-be73-1aad4cebd0dd",
+     "own": 0.439
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "abdcb580-aaae-4c0b-8dc2-57bf44908e73",
+     "own": 0.495
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "abdcb580-aaae-4c0b-8dc2-57bf44908e73",
+     "own": 0.472
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "abdcb580-aaae-4c0b-8dc2-57bf44908e73",
+     "own": 0.455
+    }
+   ],
+   "sources": [
+    {
+     "id": "6c5ce565-8f9f-402d-8e97-21297c8d3aae",
+     "title": "Soft Rain Ambience edlarez vsnr.wav",
+     "creator": "visionear",
+     "landing": "https://freesound.org/people/visionear/sounds/573335",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "0795b8b2-66da-4e52-8add-90848266a0ef",
+     "title": "Rain ambience",
+     "creator": "trezz77",
+     "landing": "https://freesound.org/people/trezz77/sounds/546678",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "d61c313c-0f9e-42fe-be73-1aad4cebd0dd",
+     "title": "Rain Ambience - Nature Sounds - Relax with: Rainy Days from Podiv & JonCon Library",
+     "creator": "JonCon_Library",
+     "landing": "https://freesound.org/people/JonCon_Library/sounds/668061",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "abdcb580-aaae-4c0b-8dc2-57bf44908e73",
+     "title": "Rain Ambience",
+     "creator": "nick121087",
+     "landing": "https://freesound.org/people/nick121087/sounds/234317",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "wind": {
+   "file": "wind.ogg",
+   "sha256": "1d6554e896078a5fae4290990825a1a87cfc923634666f4c88d0f751fc75b156",
+   "bytes": 147032,
+   "target_db": -21,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "720421d5-d0bf-49dc-98ad-c9f2679b8e9c",
+     "own": 0.614
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "720421d5-d0bf-49dc-98ad-c9f2679b8e9c",
+     "own": 0.596
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "720421d5-d0bf-49dc-98ad-c9f2679b8e9c",
+     "own": 0.511
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "239700a4-dc2f-4480-ac49-fd7575e27b6e",
+     "own": 0.408
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "dfa810b7-d230-4d23-a40a-e3d56e6ca0d6",
+     "own": 0.288
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "f42e2157-77ca-438c-a04e-9a3b48b41201",
+     "own": 0.257
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "f42e2157-77ca-438c-a04e-9a3b48b41201",
+     "own": 0.206
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "f42e2157-77ca-438c-a04e-9a3b48b41201",
+     "own": 0.194
+    }
+   ],
+   "sources": [
+    {
+     "id": "720421d5-d0bf-49dc-98ad-c9f2679b8e9c",
+     "title": "Windy Forest (without windscreen) 02.mp3",
+     "creator": "Gutek",
+     "landing": "https://freesound.org/people/Gutek/sounds/201897",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "239700a4-dc2f-4480-ac49-fd7575e27b6e",
+     "title": "wind_long_grass_24_96_mono.wav",
+     "creator": "dhi67540",
+     "landing": "https://freesound.org/people/dhi67540/sounds/94931",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "dfa810b7-d230-4d23-a40a-e3d56e6ca0d6",
+     "title": "Wind Through Trees",
+     "creator": "Yoyodaman234",
+     "landing": "https://freesound.org/people/Yoyodaman234/sounds/335889",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "f42e2157-77ca-438c-a04e-9a3b48b41201",
+     "title": "Ambient Wind *Real Wind*",
+     "creator": "UnderlinedDesigns",
+     "landing": "https://freesound.org/people/UnderlinedDesigns/sounds/172666",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "city": {
+   "file": "city.ogg",
+   "sha256": "d18377c5f68f9896000b9a62c1d38a419a9860c8d09b3493fbbf40ea99f38797",
+   "bytes": 172846,
+   "target_db": -21.2,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "fb076f8b-fe04-461c-b621-6ef7dcdfdb7b",
+     "own": 0.877
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "fb076f8b-fe04-461c-b621-6ef7dcdfdb7b",
+     "own": 0.775
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "fb076f8b-fe04-461c-b621-6ef7dcdfdb7b",
+     "own": 0.761
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "65e7618a-0cef-4ae5-a936-e30714a404f9",
+     "own": 0.812
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "65e7618a-0cef-4ae5-a936-e30714a404f9",
+     "own": 0.764
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "65e7618a-0cef-4ae5-a936-e30714a404f9",
+     "own": 0.737
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "e7a0d689-4aca-4290-89ec-f9da97c7f48d",
+     "own": 0.786
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "e7a0d689-4aca-4290-89ec-f9da97c7f48d",
+     "own": 0.776
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "e7a0d689-4aca-4290-89ec-f9da97c7f48d",
+     "own": 0.734
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "a9339c75-5813-4277-9aee-5d589ddc36f3",
+     "own": 0.798
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "a9339c75-5813-4277-9aee-5d589ddc36f3",
+     "own": 0.756
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "a9339c75-5813-4277-9aee-5d589ddc36f3",
+     "own": 0.695
+    }
+   ],
+   "sources": [
+    {
+     "id": "fb076f8b-fe04-461c-b621-6ef7dcdfdb7b",
+     "title": "a bus stop in Almaty city - bus arrive & depart - creaky brakes.WAV",
+     "creator": "gladkiy",
+     "landing": "https://freesound.org/people/gladkiy/sounds/331520",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "65e7618a-0cef-4ae5-a936-e30714a404f9",
+     "title": "City Noise Inside Apartment.wav",
+     "creator": "Joao_Janz",
+     "landing": "https://freesound.org/people/Joao_Janz/sounds/473698",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "e7a0d689-4aca-4290-89ec-f9da97c7f48d",
+     "title": "AMB_Int_RoomTone_Traffic_001.wav",
+     "creator": "conleec",
+     "landing": "https://freesound.org/people/conleec/sounds/149428",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "a9339c75-5813-4277-9aee-5d589ddc36f3",
+     "title": "Hamburg City Traffic Ambience",
+     "creator": "Kinoton",
+     "landing": "https://freesound.org/people/Kinoton/sounds/352152",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "birds": {
+   "file": "birds.ogg",
+   "sha256": "62dc28b575ec24701750afca1ba9def6da644bb13b04cbc8cf8e9b7113fd5634",
+   "bytes": 193524,
+   "target_db": -15,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "fe54a4c3-ffa7-4113-954e-5d94fe714619",
+     "own": 0.995
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "fe54a4c3-ffa7-4113-954e-5d94fe714619",
+     "own": 0.984
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "fe54a4c3-ffa7-4113-954e-5d94fe714619",
+     "own": 0.976
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "6179a015-652e-46d9-bd51-3ab8f83cee12",
+     "own": 0.98
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "6179a015-652e-46d9-bd51-3ab8f83cee12",
+     "own": 0.965
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "6179a015-652e-46d9-bd51-3ab8f83cee12",
+     "own": 0.965
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "290b7010-7ff4-4ee5-bc2e-16823f91f84a",
+     "own": 0.956
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "290b7010-7ff4-4ee5-bc2e-16823f91f84a",
+     "own": 0.935
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "290b7010-7ff4-4ee5-bc2e-16823f91f84a",
+     "own": 0.879
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "c2188555-46b8-47aa-9879-15ef597ed52b",
+     "own": 0.977
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "c2188555-46b8-47aa-9879-15ef597ed52b",
+     "own": 0.901
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "c2188555-46b8-47aa-9879-15ef597ed52b",
+     "own": 0.895
+    }
+   ],
+   "sources": [
+    {
+     "id": "fe54a4c3-ffa7-4113-954e-5d94fe714619",
+     "title": "Bird call in spring.mp3",
+     "creator": "jmiddlesworth",
+     "landing": "https://freesound.org/people/jmiddlesworth/sounds/364663",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "6179a015-652e-46d9-bd51-3ab8f83cee12",
+     "title": "Birds with reduced background noise2.wav",
+     "creator": "Audeption",
+     "landing": "https://freesound.org/people/Audeption/sounds/425168",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "290b7010-7ff4-4ee5-bc2e-16823f91f84a",
+     "title": "forest-bird (2).WAV",
+     "creator": "sama66",
+     "landing": "https://freesound.org/people/sama66/sounds/462136",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "c2188555-46b8-47aa-9879-15ef597ed52b",
+     "title": "Forest Birds .wav",
+     "creator": "NightVoice",
+     "landing": "https://freesound.org/people/NightVoice/sounds/123999",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "stream": {
+   "file": "stream.ogg",
+   "sha256": "191b2f1c33267c3bebe864892b346be4f716b9525a4a226dac2e884ac2f5f61b",
+   "bytes": 170154,
+   "target_db": -25.6,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "65c3ac9f-2eea-4bf8-850c-8793efa1d96f",
+     "own": 0.976
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "65c3ac9f-2eea-4bf8-850c-8793efa1d96f",
+     "own": 0.974
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "65c3ac9f-2eea-4bf8-850c-8793efa1d96f",
+     "own": 0.973
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "63120c65-0daa-40a3-a276-139917815aca",
+     "own": 0.9
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "63120c65-0daa-40a3-a276-139917815aca",
+     "own": 0.887
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "63120c65-0daa-40a3-a276-139917815aca",
+     "own": 0.796
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "4011acc7-8f0c-4722-9e94-a67819b64160",
+     "own": 0.822
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "4011acc7-8f0c-4722-9e94-a67819b64160",
+     "own": 0.817
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "4011acc7-8f0c-4722-9e94-a67819b64160",
+     "own": 0.813
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "ccec051d-d715-4a67-9b1f-d1773d331467",
+     "own": 0.819
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "ccec051d-d715-4a67-9b1f-d1773d331467",
+     "own": 0.804
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "ccec051d-d715-4a67-9b1f-d1773d331467",
+     "own": 0.796
+    }
+   ],
+   "sources": [
+    {
+     "id": "65c3ac9f-2eea-4bf8-850c-8793efa1d96f",
+     "title": "Rapids of a lively little stream - water foley",
+     "creator": "voxlab",
+     "landing": "https://freesound.org/people/voxlab/sounds/648544",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "63120c65-0daa-40a3-a276-139917815aca",
+     "title": "Streamlet/stream water",
+     "creator": "fleurescence",
+     "landing": "https://freesound.org/people/fleurescence/sounds/573156",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "4011acc7-8f0c-4722-9e94-a67819b64160",
+     "title": "Small brook, stream, water sound",
+     "creator": "SamsterBirdies",
+     "landing": "https://freesound.org/people/SamsterBirdies/sounds/584269",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "ccec051d-d715-4a67-9b1f-d1773d331467",
+     "title": "2018 07 streaming water 2.flac",
+     "creator": "arseniiv",
+     "landing": "https://freesound.org/people/arseniiv/sounds/459699",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "fire": {
+   "file": "fire.ogg",
+   "sha256": "a81ba58c0cfc81ab0bd09187ffe6f7e6a873728fe3532a3c8423eb586a9b7079",
+   "bytes": 168981,
+   "target_db": -28,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "4efe8120-c43d-4bc2-a9f3-e11050ec3226",
+     "own": 0.422
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "4efe8120-c43d-4bc2-a9f3-e11050ec3226",
+     "own": 0.42
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "4efe8120-c43d-4bc2-a9f3-e11050ec3226",
+     "own": 0.377
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "2115cd82-cb0f-47af-9b6f-5052338d716d",
+     "own": 0.424
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "2115cd82-cb0f-47af-9b6f-5052338d716d",
+     "own": 0.394
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "2115cd82-cb0f-47af-9b6f-5052338d716d",
+     "own": 0.383
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "4dad4ae8-02bb-41ad-b7ee-1c104117182b",
+     "own": 0.392
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "4dad4ae8-02bb-41ad-b7ee-1c104117182b",
+     "own": 0.301
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "4dad4ae8-02bb-41ad-b7ee-1c104117182b",
+     "own": 0.274
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "82f3c7b3-3d8f-418d-a597-a39e6afa0d0d",
+     "own": 0.48
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "82f3c7b3-3d8f-418d-a597-a39e6afa0d0d",
+     "own": 0.258
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "82f3c7b3-3d8f-418d-a597-a39e6afa0d0d",
+     "own": 0.216
+    }
+   ],
+   "sources": [
+    {
+     "id": "4efe8120-c43d-4bc2-a9f3-e11050ec3226",
+     "title": "Campfire deer camp - adding kindling - med wind - part 4.wav",
+     "creator": "Ambient-X",
+     "landing": "https://freesound.org/people/Ambient-X/sounds/660298",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "2115cd82-cb0f-47af-9b6f-5052338d716d",
+     "title": "Campfire on the Beach",
+     "creator": "RyanKingArt",
+     "landing": "https://freesound.org/people/RyanKingArt/sounds/695769",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "4dad4ae8-02bb-41ad-b7ee-1c104117182b",
+     "title": "A Small Fire Crackling",
+     "creator": "ExplosiveTamale",
+     "landing": "https://freesound.org/people/ExplosiveTamale/sounds/448361",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "82f3c7b3-3d8f-418d-a597-a39e6afa0d0d",
+     "title": "Fire, Campfire, Bonfire",
+     "creator": "yaros_nov",
+     "landing": "https://freesound.org/people/yaros_nov/sounds/434026",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  }
+ }
+}
