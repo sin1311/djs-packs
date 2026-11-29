@@ -861,6 +861,511 @@
      "source": "freesound"
     }
    ]
+  },
+  "cups": {
+   "file": "cups.ogg",
+   "sha256": "bd53823bb3c76174f3deae5ba13e89ed531fe3c80c18bbfbdc7dd1934a9411b9",
+   "bytes": 199847,
+   "target_db": -21.2,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "67eb59dd-8a40-4ba2-a2ae-cc97bfbafbcf",
+     "own": 0.767
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "67eb59dd-8a40-4ba2-a2ae-cc97bfbafbcf",
+     "own": 0.717
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "67eb59dd-8a40-4ba2-a2ae-cc97bfbafbcf",
+     "own": 0.708
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "70cc6ddb-6e83-4daa-a457-9231fa812d2e",
+     "own": 0.899
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "70cc6ddb-6e83-4daa-a457-9231fa812d2e",
+     "own": 0.819
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "70cc6ddb-6e83-4daa-a457-9231fa812d2e",
+     "own": 0.564
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "1b1e82f2-a883-4b5b-8de5-3b6199294090",
+     "own": 0.737
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "1b1e82f2-a883-4b5b-8de5-3b6199294090",
+     "own": 0.601
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "1b1e82f2-a883-4b5b-8de5-3b6199294090",
+     "own": 0.544
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "c5a6561e-52ce-4f4f-921d-bc1862937a93",
+     "own": 0.698
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "c5a6561e-52ce-4f4f-921d-bc1862937a93",
+     "own": 0.389
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "c5a6561e-52ce-4f4f-921d-bc1862937a93",
+     "own": 0.341
+    }
+   ],
+   "sources": [
+    {
+     "id": "67eb59dd-8a40-4ba2-a2ae-cc97bfbafbcf",
+     "title": "Drinking Glasses contact (Clink)",
+     "creator": "EpicWizard",
+     "landing": "https://freesound.org/people/EpicWizard/sounds/325195",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "70cc6ddb-6e83-4daa-a457-9231fa812d2e",
+     "title": "Stirring Cup",
+     "creator": "PotatokingXII",
+     "landing": "https://freesound.org/people/PotatokingXII/sounds/352872",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "1b1e82f2-a883-4b5b-8de5-3b6199294090",
+     "title": "Coffee Cup and Spoon_Various Sounds.wav",
+     "creator": "Mar.Sounds",
+     "landing": "https://freesound.org/people/Mar.Sounds/sounds/627649",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "c5a6561e-52ce-4f4f-921d-bc1862937a93",
+     "title": "Mugs_glass_cups_putting_in_cupboard.wav",
+     "creator": "nickmaysoundmusic",
+     "landing": "https://freesound.org/people/nickmaysoundmusic/sounds/503575",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "insects": {
+   "file": "insects.ogg",
+   "sha256": "1fd4592d5cc3ac87b4b95d702786ad00111a69df2474f70341f97e35decac322",
+   "bytes": 215315,
+   "target_db": -21.4,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "44525949-1361-440e-a443-308ed8fc17b4",
+     "own": 0.942
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "44525949-1361-440e-a443-308ed8fc17b4",
+     "own": 0.899
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "44525949-1361-440e-a443-308ed8fc17b4",
+     "own": 0.887
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "965e8643-f8b4-40c1-8a81-b0c7a0eae0ec",
+     "own": 0.555
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "965e8643-f8b4-40c1-8a81-b0c7a0eae0ec",
+     "own": 0.542
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "965e8643-f8b4-40c1-8a81-b0c7a0eae0ec",
+     "own": 0.382
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "6a06e64a-79a7-4fb1-a9e6-5618592ca4d9",
+     "own": 0.345
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "6a06e64a-79a7-4fb1-a9e6-5618592ca4d9",
+     "own": 0.263
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "6a06e64a-79a7-4fb1-a9e6-5618592ca4d9",
+     "own": 0.229
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "f73675c9-7204-4ff4-a506-f93153e27627",
+     "own": 0.403
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "f73675c9-7204-4ff4-a506-f93153e27627",
+     "own": 0.21
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "f73675c9-7204-4ff4-a506-f93153e27627",
+     "own": 0.132
+    }
+   ],
+   "sources": [
+    {
+     "id": "44525949-1361-440e-a443-308ed8fc17b4",
+     "title": "crickets night short nice some skyline Montreal, Canada.flac",
+     "creator": "kyles",
+     "landing": "https://freesound.org/people/kyles/sounds/455685",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "965e8643-f8b4-40c1-8a81-b0c7a0eae0ec",
+     "title": "Crickets Night 2",
+     "creator": "PhilllChabbb",
+     "landing": "https://freesound.org/people/PhilllChabbb/sounds/245834",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "6a06e64a-79a7-4fb1-a9e6-5618592ca4d9",
+     "title": "cricket night ambience lebanon pine forest .wav",
+     "creator": "Ramston",
+     "landing": "https://freesound.org/people/Ramston/sounds/580353",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "f73675c9-7204-4ff4-a506-f93153e27627",
+     "title": "Davis's Tree Cricket night insect trills 77mel 190830.flac",
+     "creator": "TRP",
+     "landing": "https://freesound.org/people/TRP/sounds/573832",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "paper": {
+   "file": "paper.ogg",
+   "sha256": "de653e3cd9158853f9d9d251c899dfca2d9e716af7b5d7a2d6067e6cdae8b34b",
+   "bytes": 206502,
+   "target_db": -16.9,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "0199bc54-a7b6-48da-a80b-84957d2d0b4f",
+     "own": 0.478
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "0199bc54-a7b6-48da-a80b-84957d2d0b4f",
+     "own": 0.371
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "0199bc54-a7b6-48da-a80b-84957d2d0b4f",
+     "own": 0.276
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "ebb7fa8b-b886-42ca-abe9-d2172bfce500",
+     "own": 0.439
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "ebb7fa8b-b886-42ca-abe9-d2172bfce500",
+     "own": 0.325
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "ebb7fa8b-b886-42ca-abe9-d2172bfce500",
+     "own": 0.309
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "5f9c6dc2-735f-4288-bbfa-ea4438691e99",
+     "own": 0.297
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "5f9c6dc2-735f-4288-bbfa-ea4438691e99",
+     "own": 0.262
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "5f9c6dc2-735f-4288-bbfa-ea4438691e99",
+     "own": 0.244
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "5a0894b5-ec72-4e42-8732-cfa36186eae5",
+     "own": 0.263
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "5a0894b5-ec72-4e42-8732-cfa36186eae5",
+     "own": 0.206
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "5a0894b5-ec72-4e42-8732-cfa36186eae5",
+     "own": 0.195
+    }
+   ],
+   "sources": [
+    {
+     "id": "0199bc54-a7b6-48da-a80b-84957d2d0b4f",
+     "title": "Wrapping Paper Rustle",
+     "creator": "Eipeiknip",
+     "landing": "https://freesound.org/people/Eipeiknip/sounds/344433",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "ebb7fa8b-b886-42ca-abe9-d2172bfce500",
+     "title": "Paper Rustling 02.wav",
+     "creator": "swidmark",
+     "landing": "https://freesound.org/people/swidmark/sounds/171325",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "5f9c6dc2-735f-4288-bbfa-ea4438691e99",
+     "title": "Paper Rustling 1 (Newspaper)",
+     "creator": "Sheyvan",
+     "landing": "https://freesound.org/people/Sheyvan/sounds/471903",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "5a0894b5-ec72-4e42-8732-cfa36186eae5",
+     "title": "pages flipping.aif",
+     "creator": "trundlefly",
+     "landing": "https://freesound.org/people/trundlefly/sounds/196574",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
+  },
+  "typing": {
+   "file": "typing.ogg",
+   "sha256": "675589386e20191cddeba31e9e05f08f0629d59fd3d770e158c44a084a980b0f",
+   "bytes": 191017,
+   "target_db": -31,
+   "grains": [
+    {
+     "t0": 0,
+     "len": 2.6,
+     "src": "4bfd99d0-2de9-416f-adea-ce8d5c9d962e",
+     "own": 1
+    },
+    {
+     "t0": 2.6,
+     "len": 2.6,
+     "src": "4bfd99d0-2de9-416f-adea-ce8d5c9d962e",
+     "own": 0.998
+    },
+    {
+     "t0": 5.2,
+     "len": 2.6,
+     "src": "4bfd99d0-2de9-416f-adea-ce8d5c9d962e",
+     "own": 0.994
+    },
+    {
+     "t0": 7.8,
+     "len": 2.6,
+     "src": "893db7ce-78c2-4cd3-9a5e-d2af5274bca5",
+     "own": 0.999
+    },
+    {
+     "t0": 10.4,
+     "len": 2.6,
+     "src": "893db7ce-78c2-4cd3-9a5e-d2af5274bca5",
+     "own": 0.997
+    },
+    {
+     "t0": 13,
+     "len": 2.6,
+     "src": "893db7ce-78c2-4cd3-9a5e-d2af5274bca5",
+     "own": 0.988
+    },
+    {
+     "t0": 15.6,
+     "len": 2.6,
+     "src": "638ed294-b7a2-44f9-bb6e-dda3977179a9",
+     "own": 0.998
+    },
+    {
+     "t0": 18.2,
+     "len": 2.6,
+     "src": "638ed294-b7a2-44f9-bb6e-dda3977179a9",
+     "own": 0.995
+    },
+    {
+     "t0": 20.8,
+     "len": 2.6,
+     "src": "638ed294-b7a2-44f9-bb6e-dda3977179a9",
+     "own": 0.981
+    },
+    {
+     "t0": 23.4,
+     "len": 2.6,
+     "src": "07c061b3-1a6f-4832-b2fd-a4c37e4e9c95",
+     "own": 0.998
+    },
+    {
+     "t0": 26,
+     "len": 2.6,
+     "src": "07c061b3-1a6f-4832-b2fd-a4c37e4e9c95",
+     "own": 0.991
+    },
+    {
+     "t0": 28.6,
+     "len": 2.6,
+     "src": "07c061b3-1a6f-4832-b2fd-a4c37e4e9c95",
+     "own": 0.958
+    }
+   ],
+   "sources": [
+    {
+     "id": "4bfd99d0-2de9-416f-adea-ce8d5c9d962e",
+     "title": "Keyboard Typing",
+     "creator": "fennelliott",
+     "landing": "https://freesound.org/people/fennelliott/sounds/379418",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "893db7ce-78c2-4cd3-9a5e-d2af5274bca5",
+     "title": "Keyboard Typing",
+     "creator": "Fuze4",
+     "landing": "https://freesound.org/people/Fuze4/sounds/436882",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "638ed294-b7a2-44f9-bb6e-dda3977179a9",
+     "title": "Remington Rand 1550 keyboard typing sounds",
+     "creator": "zrrion",
+     "landing": "https://freesound.org/people/zrrion/sounds/613880",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    },
+    {
+     "id": "07c061b3-1a6f-4832-b2fd-a4c37e4e9c95",
+     "title": "keyboard typing",
+     "creator": "seth-m",
+     "landing": "https://freesound.org/people/seth-m/sounds/269713",
+     "license": "cc0",
+     "license_version": "1.0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "provider": "freesound",
+     "source": "freesound"
+    }
+   ]
   }
- }
+ },
+ "base": "2026-11-29"
 }
