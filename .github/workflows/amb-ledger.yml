@@ -4,7 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       kinds: { description: '종류(쉼표 · 비우면 12종류 모두)', required: false, default: '' }
-      max: { description: '종류마다 받을 원본 최대', required: false, default: '24' }
+      max: { description: '종류마다 받을 원본 최대', required: false, default: '200' }
+      budget: { description: '종류마다 시간 예산(분 · 끝나면 지금까지를 적고 남은 후보 수를 셈 · 최대 320)', required: false, default: '58' }
 permissions:
   contents: write
 jobs:
@@ -20,7 +21,7 @@ jobs:
   kind:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 350
     strategy:
       fail-fast: false
       max-parallel: 4
@@ -39,8 +40,9 @@ jobs:
       - name: 규칙 시험
         run: node scripts/amb-rules.test.mjs
       - name: 장부
-        timeout-minutes: 70
-        run: node scripts/amb-ledger.mjs out "${{ matrix.kind }}" "${{ github.event.inputs.max || '24' }}"
+        timeout-minutes: 335
+        env: { BUDGET_MIN: "${{ github.event.inputs.budget || '58' }}" }
+        run: node scripts/amb-ledger.mjs out "${{ matrix.kind }}" "${{ github.event.inputs.max || '200' }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'ledger-${{ matrix.kind }}', path: out, if-no-files-found: warn }

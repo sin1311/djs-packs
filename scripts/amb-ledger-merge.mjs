@@ -6,7 +6,7 @@ const D = process.argv[2] || 'ledger', kinds = {}, rows = []
 for (const k of RU.KINDS) { const f = join(D, k + '.json'); if (!existsSync(f)) { rows.push(`| ${k} | 없음(작업 실패) | | | | | | |`); continue } const j = JSON.parse(readFileSync(f, 'utf8')); kinds[k] = j
   const ok = j.recs.filter((r) => !r.excluded.length), why = {}; for (const r of j.recs) for (const w of r.excluded.slice(0, 1)) { const key = w.replace(/[\d.]+.*$/, '').trim(); why[key] = (why[key] || 0) + 1 }
   const cv = RU.kindCoverage(j.recs.filter((r) => r.measure && r.measure.duration))
-  rows.push(`| ${k} | ${j.recs.length} | ${ok.length} | ${ok.filter((r) => r.grade === 'A').length} · ${ok.filter((r) => r.grade === 'B').length} | ${cv.sec}초 | ${cv.variety} | ${j.missing.length}${j.unseen_by_budget ? ` (시간 예산으로 못 본 후보 ${j.unseen_by_budget})` : ''} | ${Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w, n]) => w + ' ' + n).join(' · ')} |`) }
+  rows.push(`| ${k} | ${j.recs.length} | ${ok.length} | ${ok.filter((r) => r.grade === 'A').length} · ${ok.filter((r) => r.grade === 'B').length} | ${cv.sec}초 | ${cv.variety} | ${j.missing.length}${j.unseen_by_budget ? ` (시간 예산으로 못 본 후보 ${j.unseen_by_budget})` : ''}${j.unseen_by_max ? ` (받기 상한으로 못 본 후보 ${j.unseen_by_max})` : ''} | ${Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w, n]) => w + ' ' + n).join(' · ')} |`) }
 const IA = /^인터넷 아카이브/, held = [], one = [], allWhy = {}
 for (const [k, j] of Object.entries(kinds)) for (const r of j.recs) { if (!(r.measure && r.measure.duration)) continue
   for (const w of r.excluded) { const key = k + '|' + w.replace(/\(.*$/, '').replace(/[\d.]+.*$/, '').trim(); allWhy[key] = (allWhy[key] || 0) + 1 }
