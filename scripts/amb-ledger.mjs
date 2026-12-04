@@ -140,7 +140,7 @@ for (const c of order) {
   if (Date.now() - T0 > BUDGET) { unseen++; continue }
   if (recs.filter((r) => r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '')).length >= MAX) { unseenMax++; continue } /* 실제로 받은 원본만 셈(미리 빠진 후보 · 받기 실패는 안 셈) · 12-04 상한에 걸린 뒤 남은 후보도 셈(전엔 말없이 멈춤) */
   const rec = { kind: KIND, ...c, tier: RU.licenseTier(c.license, c.license_version), checked_at: TODAY }
-  const pre = RU.exclude({ ...rec, measure: null, screen: null, page: null }).filter((w) => !/^인터넷 아카이브/.test(w)) /* 아카이브 보류는 받아서 재 둠 — 품질이 되는 것만 사람 권리 확인 목록으로 */
+  const pre = RU.exclude({ ...rec, measure: null, screen: null, page: null }, { final: false }).filter((w) => !/^인터넷 아카이브/.test(w)) /* 아카이브 보류는 받아서 재 둠 — 품질이 되는 것만 사람 권리 확인 목록으로 */
   if (pre.length) { recs.push(fill(rec, pre)); continue } /* 라이선스 · 낱말로 이미 빠짐 — 받지 않음 */
   const pg = await get(c.landing); await sleep(1200)
   if (pg.err) rec.page = { ok: false, why: '페이지 못 엶 ' + pg.err, at: TODAY }
@@ -156,6 +156,7 @@ if (later.length) { console.log(KIND, '미뤄 다시 받기', later.length); awa
     const dl = await get(c.url, { bin: true }); if (dl.err) { rec.download = { sha256: 'none', why: dl.err }; recs.push(fill(rec, ['받기 실패(미뤄 다시 받기도) ' + dl.err])); continue }
     await measureInto(rec, c, dl) } }
 async function measureInto(rec, c, dl) {
+  const h0 = sha(dl.v), twin = recs.find((r) => r.download && r.download.sha256 === h0); if (twin) { rec.download = { sha256: h0, bytes: dl.v.length, type: dl.type, same_as: twin.id }; recs.push(fill(rec, ['같은 원본 중복(이미 장부에 있음 ' + twin.id + ')'])); return } /* 12-04 위키미디어 · Openverse 로 같은 파일이 두 번 들어옴 */
   const ext = (c.url.split('?')[0].match(/\.(\w{2,5})$/) || [, 'bin'])[1], f = join(W, rec.id + '.' + ext); writeFileSync(f, dl.v)
   rec.download = { sha256: sha(dl.v), bytes: dl.v.length, type: dl.type, ...(c.commons_sha1 ? { commons_sha1_match: createHash('sha1').update(dl.v).digest('hex') === c.commons_sha1 } : {}) }
   try { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', f], { encoding: 'utf8' })); rec.measure = measure(f, probe); rec.grade = RU.sourceGrade(rec.measure); rec.screen = await screen(f)

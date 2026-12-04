@@ -30,7 +30,7 @@ export function licenseOnPage(text, tier) {
 const BANNED_PROVIDER = /bbc|sonniss|pixabay|zapsplat|soundsnap|epidemic/i
 const MUSIC_WORDS = /\b(music|song|loop|beat|melod|piano|guitar|synth|drum|sing|vocal|voice|speech|talk|narrat|podcast|radio|tv|announc|chant|choir|crowd|applause|concert)\w*/i
 /* 제외 규칙 — 이유 목록(빈 목록 = 통과). rec 는 장부 칸(측정 칸이 없으면 그 검사는 건너뜀) */
-export function exclude(rec) {
+export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 뒤 마지막 판정(받기 전 미리 걸러 보기는 final: false) */
   const why = []
   if (!KINDS.includes(rec.kind)) why.push('모르는 종류')
   const tier = licenseTier(rec.license, rec.license_version); if (!tier) why.push('라이선스 안 씀: ' + rec.license)
@@ -38,6 +38,7 @@ export function exclude(rec) {
   if (/freesound/i.test(`${rec.provider || ''} ${rec.url || ''}`)) why.push('프리사운드 미리 듣기 — 자동 받기 안 함(웹 약관 · 손실 품질 — 외부 검토 12-04)')
   if (/internet_archive|archive\.org/i.test(`${rec.provider || ''} ${rec.landing || ''}`) && !(rec.human && rec.human.rights_ok)) why.push('인터넷 아카이브 — 올린 사람의 라이선스 선언만 있고 보증 없음 · 사람이 녹음 권리를 확인하기 전엔 보류(지피티 12-04)')
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
+  if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')
   const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`
   const mw = words.match(MUSIC_WORDS); if (mw) why.push('음악 · 말 낱말: ' + mw[0])
   if (/derived|excerpt from|recorded (at|during) (a |the )?(concert|opera|performance)/i.test(rec.description || '')) why.push('공연 · 음악 녹음에서 잘라낸 것')
@@ -63,6 +64,13 @@ export function exclude(rec) {
     if (s.speech > 0.05) why.push(`말소리 ${s.speech.toFixed(2)}`)
     if (s.music > 0.05) why.push(`음악 ${s.music.toFixed(2)}`)
     if (s.own_share < 0.3) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
+  }
+  /* 12-04 닫힌 쪽으로 실패: 통과는 받고 · 재고 · 기계 귀를 거치고 · 등급 A · B 일 때만(전엔 MIDI 파일이 측정 실패로 빈 채 통과함) */
+  if (final && !why.length) {
+    if (!(rec.download && /^[0-9a-f]{64}$/.test(rec.download.sha256 || ''))) why.push('원본을 받지 못함(통과 못 함)')
+    else if (!(m && m.duration != null)) why.push('측정 실패(통과 못 함): ' + ((m && m.why) || '측정값 없음').slice(0, 80))
+    else if (!(s && s.own_share != null)) why.push('기계 귀를 거치지 못함(통과 못 함)')
+    else if (!['A', 'B'].includes(sourceGrade(m))) why.push('원본 등급 모름(통과 못 함)')
   }
   return why
 }
