@@ -135,6 +135,7 @@ if (FILE) { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-s
 const recs = [], W = join(OUT, 'work'); mkdirSync(W, { recursive: true }); mkdirSync(join(OUT, 'pages'), { recursive: true }); mkdirSync(join(OUT, 'review', KIND), { recursive: true })
 const order = cands.map((c, i) => [c, (c.via === 'openverse' ? 1 : 0) + (RU.licenseTier(c.license) === 1 ? 0 : 2) + i / 1000]).sort((a, b) => a[1] - b[1]).map(([c]) => c) /* 위키미디어 · 인터넷 아카이브(원본 파일) · CC0 먼저 */
 const BUDGET = +(process.env.BUDGET_MIN || 58) * 60000; let unseen = 0, unseenMax = 0 /* 12-04 시냇물 후보 141개로 70분 시간 끝에 걸려 결과를 잃음 — 예산이 끝나면 지금까지를 적고 멈춤 */
+const later = []
 for (const c of order) {
   if (Date.now() - T0 > BUDGET) { unseen++; continue }
   if (recs.filter((r) => r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '')).length >= MAX) { unseenMax++; continue } /* 실제로 받은 원본만 셈(미리 빠진 후보 · 받기 실패는 안 셈) · 12-04 상한에 걸린 뒤 남은 후보도 셈(전엔 말없이 멈춤) */
@@ -146,7 +147,15 @@ for (const c of order) {
   else { const lo = RU.licenseOnPage(pg.v, rec.tier), h = sha(pg.v); writeFileSync(join(OUT, 'pages', rec.id + '.html.gz'), gzipSync(pg.v)); rec.page = lo.ok ? { ok: true, sha256: h, excerpt: lo.excerpt, at: TODAY, copy: `pages/${rec.id}.html.gz` } : { ok: false, why: lo.why, sha256: h, at: TODAY, copy: `pages/${rec.id}.html.gz` } }
   if (!rec.page.ok) { recs.push(fill(rec, RU.exclude(rec))); continue }
   if (c.ia) { const r = await iaFile(c.ia); if (r.err) { rec.download = { sha256: 'none', why: r.err }; recs.push(fill(rec, ['받기 실패 ' + r.err])); continue } c.url = rec.url = r.url; rec.ia_file = { name: r.file, format: r.format, audio_files: r.files } }
-  const dl = await get(c.url, { bin: true }); if (dl.err) { rec.download = { sha256: 'none', why: dl.err }; recs.push(fill(rec, ['받기 실패 ' + dl.err])); continue }
+  const dl = await get(c.url, { bin: true }); if (dl.err) { if (/HTTP (429|5\d\d)/.test(dl.err)) { later.push([c, rec]); continue } rec.download = { sha256: 'none', why: dl.err }; recs.push(fill(rec, ['받기 실패 ' + dl.err])); continue }
+  await measureInto(rec, c, dl)
+}
+/* 12-04 뒤로 미뤄 다시 받기: 429 · 5xx 로 끝내 못 받은 원본은 끝에서 쉬었다가 한 번 더(1차 22개가 이것으로 남음) */
+if (later.length) { console.log(KIND, '미뤄 다시 받기', later.length); await sleep(240000); gap = 20000
+  for (const [c, rec] of later) { if (Date.now() - T0 > BUDGET) { rec.download = { sha256: 'none', why: '시간 예산 끝 — 다시 받기 못 함' }; recs.push(fill(rec, ['받기 실패 시간 예산 끝'])); continue }
+    const dl = await get(c.url, { bin: true }); if (dl.err) { rec.download = { sha256: 'none', why: dl.err }; recs.push(fill(rec, ['받기 실패(미뤄 다시 받기도) ' + dl.err])); continue }
+    await measureInto(rec, c, dl) } }
+async function measureInto(rec, c, dl) {
   const ext = (c.url.split('?')[0].match(/\.(\w{2,5})$/) || [, 'bin'])[1], f = join(W, rec.id + '.' + ext); writeFileSync(f, dl.v)
   rec.download = { sha256: sha(dl.v), bytes: dl.v.length, type: dl.type, ...(c.commons_sha1 ? { commons_sha1_match: createHash('sha1').update(dl.v).digest('hex') === c.commons_sha1 } : {}) }
   try { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', f], { encoding: 'utf8' })); rec.measure = measure(f, probe); rec.grade = RU.sourceGrade(rec.measure); rec.screen = await screen(f)
