@@ -66,12 +66,13 @@ export function exclude(rec) {
   }
   return why
 }
-/* 원본 등급(12-04 엄격): A = 무손실 + 실제 대역 18 kHz 이상 / B = 무손실인데 대역 16 ~ 18 kHz(업샘플 의심) 또는 손실 160 kbps 이상 + 대역 16 kHz 이상 / C = 그 밖(팩에 안 씀 · 제외) */
+/* 원본 등급(12-04 엄격): A = 무손실 + 실제 대역 18 kHz 이상 / B = 무손실인데 대역 16 ~ 18 kHz(업샘플 의심) 또는 손실 스테레오 160 kbps · 모노 96 kbps 이상 + 대역 16 kHz 이상 / C = 그 밖(팩에 안 씀 · 제외) */
 export function sourceGrade(m) {
   if (!m || m.duration == null) return 'unknown'
   if (m.lossless && (m.bandwidth_hz || 0) >= 18000) return 'A'
   if (m.lossless && (m.bandwidth_hz || 0) >= 16000) return 'B'
-  if ((m.bitrate_kbps || 0) >= 160 && (m.bandwidth_hz || 0) >= 16000) return 'B'
+  const need = (m.channels || 2) >= 2 ? 160 : 96 /* 12-04: 채널당 같은 품질선 — 스테레오 160k = 채널당 80k 인데 모노에 160k 를 요구하면 모노만 두 배 엄격(위키미디어 모노 Vorbis 110k · 대역 20 kHz 키보드 녹음이 C 로 빠짐) · 모노는 채널당 80 보다 엄격한 96 */
+  if ((m.bitrate_kbps || 0) >= need && (m.bandwidth_hz || 0) >= 16000) return 'B'
   return 'C'
 }
 /* 제목 · 꼬리표 · 설명에서 장소 규모 · 거리 · 실내외 · 밀도 추정(T10 메타데이터 — 모르면 unknown) */

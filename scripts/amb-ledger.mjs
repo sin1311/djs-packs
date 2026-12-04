@@ -32,18 +32,21 @@ const Q = {
   cups: ['cup clink', 'tea cup saucer', 'glass clink', 'spoon stirring cup', 'dishes kitchen'],
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms)), sha = (b) => createHash('sha256').update(b).digest('hex')
+let gap = 0 /* 12-04 첫 엄격 실행에서 위키미디어 받기 104개가 429 · 5xx 로 "다시 해도 실패" — 서버가 말한 만큼(Retry-After) 기다리고 · 받기 사이 간격을 늘림 */
 async function get(u, { json = false, bin = false, max = 160e6 } = {}) {
-  for (let k = 0; k < 3; k++) {
-    try { const r = await fetch(u, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(180000) })
-      if (r.status === 429 || r.status >= 500) { await sleep(15000 * (k + 1)); continue }
+  let last = ''
+  for (let k = 0; k < 5; k++) {
+    try { if (bin && gap) await sleep(gap)
+      const r = await fetch(u, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(180000) })
+      if (r.status === 429 || r.status >= 500) { last = 'HTTP ' + r.status; const ra = +(r.headers.get('retry-after') || 0); gap = Math.min(20000, Math.max(gap, 3000) * 1.5); await sleep(Math.min(120000, Math.max(ra * 1000, 15000 * 2 ** k))); continue }
       if (!r.ok) return { err: 'HTTP ' + r.status }
       const n = +(r.headers.get('content-length') || 0); if (n > max) return { err: '너무 큼 ' + Math.round(n / 1e6) + ' MB' }
       if (json) return { v: await r.json() }
       const b = Buffer.from(await r.arrayBuffer()); if (b.length > max) return { err: '너무 큼' }
       return { v: bin ? b : b.toString('utf8'), type: r.headers.get('content-type') || '' }
-    } catch (e) { if (k === 2) return { err: String(e).slice(0, 120) }; await sleep(5000) }
+    } catch (e) { last = String(e).slice(0, 120); if (k === 4) return { err: last }; await sleep(5000 * (k + 1)) }
   }
-  return { err: '다시 해도 실패' }
+  return { err: '다시 해도 실패(' + last + ')' }
 }
 /* ① 찾기 */
 const cands = [], seen = new Set()
@@ -102,7 +105,7 @@ function measure(f, probe) {
   /* 띠 에너지(4096 FFT · 홉 2048 ≈ 43 ms): 대역 · 초저역 비(바람 마이크) · 저역 단독 튐(손 잡음) */
   const N = 4096, P = new Float64Array(N / 2), bin = 48000 / N, fr = [], idx = (f0, f1) => [Math.floor(f0 / bin), Math.min(N / 2, Math.ceil(f1 / bin))]
   const [s0, s1] = idx(20, 100), [m0, m1] = idx(300, 3000), [l0, l1] = idx(30, 250), [h0, h1] = idx(2000, 8000), win = Float64Array.from({ length: N }, (_, i) => 0.5 - 0.5 * Math.cos(2 * Math.PI * i / N))
-  for (let o = 0; o + N <= n; o += 2048) { const re = new Float64Array(N), im = new Float64Array(N); for (let i = 0; i < N; i++) re[i] = y[o + i] * win[i]; fft(re, im); const e = { s: 0, m: 0, l: 0, h: 0 }; for (let i = 0; i < N / 2; i++) { const pw = re[i] * re[i] + im[i] * im[i]; P[i] += pw; if (i >= s0 && i < s1) e.s += pw; if (i >= m0 && i < m1) e.m += pw; if (i >= l0 && i < l1) e.l += pw; if (i >= h0 && i < h1) e.h += pw } fr.push(e) }
+  for (let o = 0; o + N <= n; o += 2048) { const re = new Float64Array(N), im = new Float64Array(N); for (let i = 0; i < N; i++) re[i] = y[o + i] * win[i]; fft(re, im); const e = { s: 0, m: 0, l: 0, h: 0, t: o / 48000 }; for (let i = 0; i < N / 2; i++) { const pw = re[i] * re[i] + im[i] * im[i]; P[i] += pw; if (i >= s0 && i < s1) e.s += pw; if (i >= m0 && i < m1) e.m += pw; if (i >= l0 && i < l1) e.l += pw; if (i >= h0 && i < h1) e.h += pw } fr.push(e) }
   const band = (f0, f1) => { let s = 0, k = 0; for (let i = Math.floor(f0 / bin); i < Math.min(N / 2, Math.ceil(f1 / bin)); i++) { s += P[i]; k++ } return 10 * Math.log10(s / Math.max(1, k) + 1e-30) }
   const ref = band(4000, 8000); let bw = 0; for (let fq = 23500; fq >= 2000; fq -= 500) if (band(fq, fq + 500) >= ref - 50) { bw = fq + 500; break }
   if (srO) bw = Math.min(bw, srO / 2)
@@ -110,7 +113,7 @@ function measure(f, probe) {
   const fa = fr.filter((e) => dB(e.m + e.h) > -90) /* 무음 창은 빼고(끊김 검사가 따로 잡음) */
   const S = fa.reduce((a, e) => a + e.s, 0), M = fa.reduce((a, e) => a + e.m, 0), subDb = fa.map((e) => dB(e.s)), mu = subDb.reduce((a, v) => a + v, 0) / Math.max(1, subDb.length)
   const rSub = +(dB(S) - dB(M)).toFixed(1), subSd = +Math.sqrt(subDb.reduce((a, v) => a + (v - mu) ** 2, 0) / Math.max(1, subDb.length)).toFixed(1)
-  const lo = fa.map((e) => dB(e.l)), hi = fa.map((e) => dB(e.h)), mLo = med(lo), mHi = med(hi); let hits = 0, ev = 0, hr = 0; for (let i = 0; i <= fa.length; i++) { const h = i < fa.length && lo[i] > mLo + 15 && hi[i] < mHi + 3; if (h) { hits++; hr++ } else { if (hr > 0 && hr <= 8) ev++; hr = 0 } } /* 손 잡음 = 짧은 저역 툭(창 8개 ≈ 0.34초 이하) — 더 길게 이어지는 저역 부풂(먼 천둥 · 파도 밀림)은 손이 아님(12-04 — 천둥에도 검사를 켜며 고침) */
+  const lo = fa.map((e) => dB(e.l)), hi = fa.map((e) => dB(e.h)), mLo = med(lo), mHi = med(hi); let hits = 0, ev = 0, hr = 0; const evT = []; for (let i = 0; i <= fa.length; i++) { const h = i < fa.length && lo[i] > mLo + 15 && hi[i] < mHi + 3; if (h) { hits++; hr++ } else { if (hr > 0 && hr <= 8) { ev++; if (evT.length < 20) evT.push(+(fa[i - hr].t || 0).toFixed(1)) } hr = 0 } } /* 손 잡음 = 짧은 저역 툭(창 8개 ≈ 0.34초 이하) — 더 길게 이어지는 저역 부풂(먼 천둥 · 파도 밀림)은 손이 아님(12-04 — 천둥에도 검사를 켜며 고침) */
   /* 전기 험(16384 FFT · 2.9 Hz): 50 · 60 Hz 와 2 · 3배 돌출 dB */
   const NH = 16384, PH = new Float64Array(NH / 2), K = Math.min(40, Math.max(1, Math.floor(n / NH))); for (let k = 0; k < K; k++) { const o = Math.floor(k * Math.max(0, n - NH) / Math.max(1, K - 1)), re = new Float64Array(NH), im = new Float64Array(NH); for (let i = 0; i < NH && o + i < n; i++) re[i] = y[o + i] * (0.5 - 0.5 * Math.cos(2 * Math.PI * i / NH)); fft(re, im); for (let i = 0; i < NH / 2; i++) PH[i] += re[i] * re[i] + im[i] * im[i] }
   const hb = 48000 / NH, pkAt = (f0) => { let m = 0; for (let i = Math.floor((f0 - 1.5) / hb); i <= Math.ceil((f0 + 1.5) / hb); i++) m = Math.max(m, PH[i]); let s = 0, c = 0; for (const [u, v] of [[f0 - 18, f0 - 7], [f0 + 7, f0 + 18]]) for (let i = Math.ceil(u / hb); i <= Math.floor(v / hb); i++) /* 옆 띠는 ±7 Hz 밖부터(한 창의 주엽 ±2 칸 = ±5.9 Hz 새어 나옴 — 외부 답 ±4 Hz 는 이 해상도에서 너무 가까움) */ { s += PH[i]; c++ } return dB(m) - dB(s / c) }
@@ -125,7 +128,7 @@ function measure(f, probe) {
   const codec = st.codec_name || 'unknown', lossless = /^(pcm_|flac|alac|wavpack|ape|tta)/.test(codec)
   return { codec, sr: srO, channels: ch, bitrate_kbps: Math.round((+st.bit_rate || +probe.format.bit_rate || 0) / 1000), duration: +(+probe.format.duration || 0).toFixed(1), lossless, peak_dbfs: +(20 * Math.log10(pk + 1e-9)).toFixed(1), clip_ratio: +(cl / Math.max(1, x.length)).toFixed(5), bandwidth_hz: bw, lufs: Number.isFinite(I) ? I : -99,
     stereo_r: rLR, dc_dbfs: +(20 * Math.log10(dc + 1e-9)).toFixed(1), dropout_s: +(best * 0.1).toFixed(1), lead_sil_s: +(Math.max(0, a0) * 0.1).toFixed(1), tail_sil_s: +(a1 >= 0 ? (nW - 1 - a1) * 0.1 : 0).toFixed(1),
-    r_sub_db: rSub, sub_sd_db: subSd, handling_spike_db: +(pct(lo, 0.99) - mLo).toFixed(1), handling_events: ev, hum_f0: hum.f0, hum_db: +hum.d.toFixed(1), hum_harm_db: +hum.h.toFixed(1), rt60_s: rt60, lib_tag: lib, tags_text: tags.slice(0, 300) }
+    r_sub_db: rSub, sub_sd_db: subSd, handling_spike_db: +(pct(lo, 0.99) - mLo).toFixed(1), handling_events: ev, handling_t: evT, hum_f0: hum.f0, hum_db: +hum.d.toFixed(1), hum_harm_db: +hum.h.toFixed(1), rt60_s: rt60, lib_tag: lib, tags_text: tags.slice(0, 300) }
 }
 if (FILE) { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', FILE], { encoding: 'utf8' })), m = measure(FILE, probe); console.log(JSON.stringify({ measure: m, grade: RU.sourceGrade(m), screen: await screen(FILE) })); process.exit(0) }
 /* ② ~ ⑥ */
