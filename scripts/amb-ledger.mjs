@@ -93,7 +93,7 @@ if (FILE) { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-s
 const recs = [], W = join(OUT, 'work'); mkdirSync(W, { recursive: true }); mkdirSync(join(OUT, 'pages'), { recursive: true }); mkdirSync(join(OUT, 'review', KIND), { recursive: true })
 const order = cands.map((c, i) => [c, (c.via === 'commons' ? 0 : 1) + (RU.licenseTier(c.license) === 1 ? 0 : 2) + i / 1000]).sort((a, b) => a[1] - b[1]).map(([c]) => c) /* 위키미디어(원본 파일) · CC0 먼저 */
 for (const c of order) {
-  if (recs.filter((r) => r.download && r.download.sha256 !== 'none').length >= MAX) break
+  if (recs.filter((r) => r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '')).length >= MAX) break /* 실제로 받은 원본만 셈(미리 빠진 후보 · 받기 실패는 안 셈) */
   const rec = { kind: KIND, ...c, tier: RU.licenseTier(c.license, c.license_version), checked_at: TODAY }
   const pre = RU.exclude({ ...rec, measure: null, screen: null, page: null })
   if (pre.length) { recs.push(fill(rec, pre)); continue } /* 라이선스 · 낱말로 이미 빠짐 — 받지 않음 */
