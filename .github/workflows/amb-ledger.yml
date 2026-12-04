@@ -1,0 +1,63 @@
+# 녹음 팩 v3 ⓐ-2 장면 소리 출처 · 장부 v2 (사람/클로드가 시작): 종류마다 Openverse + 위키미디어 공용 → 원본 페이지 라이선스 재확인 · 원본 sha256 · 측정 · YAMNet → amb-v3-ledger 가지
+name: amb-ledger
+on:
+  workflow_dispatch:
+    inputs:
+      kinds: { description: '종류(쉼표 · 비우면 12종류 모두)', required: false, default: '' }
+      max: { description: '종류마다 받을 원본 최대', required: false, default: '24' }
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      kinds: ${{ steps.k.outputs.kinds }}
+    steps:
+      - id: k
+        run: |
+          K="${{ github.event.inputs.kinds }}"; [ -z "$K" ] && K="waves,rain,wind,city,birds,stream,fire,thunder,insects,typing,paper,cups"
+          echo "kinds=$(echo "$K" | jq -R -c 'split(",")')" >> "$GITHUB_OUTPUT"
+  kind:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        kind: ${{ fromJson(needs.plan.outputs.kinds) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: models, path: models, sparse-checkout: "yamnet.onnx\nyamnet-classes.json", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: 도구
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          npm i --no-save --ignore-scripts onnxruntime-node@1.20.1
+      - name: 규칙 시험
+        run: node scripts/amb-rules.test.mjs
+      - name: 장부
+        timeout-minutes: 70
+        run: node scripts/amb-ledger.mjs out "${{ matrix.kind }}" "${{ github.event.inputs.max || '24' }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'ledger-${{ matrix.kind }}', path: out, if-no-files-found: warn }
+  merge:
+    needs: kind
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'ledger-*', path: parts }
+      - name: 합치기 · 올리기
+        run: |
+          mkdir -p out && for d in parts/*/; do cp -r "$d"/. out/; done
+          node scripts/amb-ledger-merge.mjs out
+          cp scripts/amb-rules.mjs scripts/amb-ledger.mjs out/
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          cd out && git init -q -b amb-v3-ledger && git add -A && git commit -q -m "장면 소리 출처 장부 v2 (녹음 팩 v3 ⓐ-2)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" amb-v3-ledger

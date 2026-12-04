@@ -34,3 +34,8 @@ Actions 탭 → **build-packs** → **Run workflow**. 로컬에서는 `node scri
 - 두 번째 실행부터는 이어서 모으기: 이미 있는 장면은 그대로 두고, 지난번 `gaps.json` 의 빈 칸 검색어로 더 모아요.
 - 저장소: 비밀값 `HF_TOKEN` + 입력 `hf_repo` 가 있으면 Hugging Face 데이터셋, 없으면 이 저장소의 가지(`scenes-r<회차>-<조각>`). 목록 · 빈 칸 보고서 · 하늘 도서관은 늘 `scenes` 가지.
 - (선택) 비밀값 `MAPILLARY_TOKEN`: Mapillary 거리 사진(CC BY-SA → SA 팩).
+
+## 장면 소리 출처 장부 v2 (녹음 팩 v3 ⓐ-2) — Actions → **amb-ledger**
+- 종류마다 Openverse(찾기 도구일 뿐) + 위키미디어 공용 → **원본 페이지에서 라이선스 문구를 다시 확인**(페이지 사본 `pages/*.html.gz` · sha256 · 날짜) → 원본 통째로 받아 sha256 → ffprobe · 측정(꼭대기 · 클리핑 · 대역 · 크기) → YAMNet(말소리 · 음악 · 그 종류 같음) → 제외 규칙 · 원본 등급(A 무손실 · B 손실 고음질 · C 안 씀) → `amb-v3-ledger` 가지(`ledger.json` · `report.md` · 검토용 사본 `review/` — 팩엔 안 씀).
+- 규칙 `scripts/amb-rules.mjs`(시험 `node scripts/amb-rules.test.mjs`): CC0 · PD 1순위 · CC BY 2순위 · SA · NC · ND · 샘플링+ · BBC · 소니스 · 픽사베이 제외 · 장부 빈칸 0.
+- 지난 팩(`amb` 가지 dbcd1057)은 프리사운드 미리 듣기 mp3 → 24 kHz 후보 → 팩으로 세 번 손실돼 12 kHz 위가 거의 없어요 — v3 팩은 원본에서 한 번만 인코딩해요.
