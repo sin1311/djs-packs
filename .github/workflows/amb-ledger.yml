@@ -56,7 +56,8 @@ jobs:
         with: { pattern: 'ledger-*', path: parts }
       - name: 합치기 · 올리기
         run: |
-          mkdir -p out && for d in parts/*/; do cp -r "$d"/. out/; done
+          mkdir -p out && (git clone -q --depth 1 -b amb-v3-ledger "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prev && rm -rf prev/.git && cp -r prev/. out/ || true) # 12-04: 일부 종류만 다시 돌려도 다른 종류 결과를 지킴
+          for d in parts/*/; do cp -r "$d"/. out/; done
           node scripts/amb-ledger-merge.mjs out
           cp scripts/amb-rules.mjs scripts/amb-ledger.mjs out/
           git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
