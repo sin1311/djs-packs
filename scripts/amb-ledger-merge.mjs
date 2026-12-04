@@ -2,12 +2,13 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import * as RU from './amb-rules.mjs'
-const D = process.argv[2] || 'ledger', kinds = {}, rows = []
+const D = process.argv[2] || 'ledger', P = process.argv[3] /* 앞 장부 폴더(있으면 이번 검색에서 빠진 옛 후보를 이어 실음) */, kinds = {}, rows = []
 for (const k of RU.KINDS) { const f = join(D, k + '.json'); if (!existsSync(f)) { rows.push(`| ${k} | 없음(작업 실패) | | | | | | |`); continue } const j = JSON.parse(readFileSync(f, 'utf8')); kinds[k] = j
+  const pf = P && join(P, k + '.json'); if (pf && existsSync(pf)) { const pj = JSON.parse(readFileSync(pf, 'utf8')), ids = new Set(j.recs.map((r) => r.id)), shas = new Set(j.recs.map((r) => r.download && r.download.sha256).filter((h) => /^[0-9a-f]{64}$/.test(h || ''))); let carried = 0; for (const r of pj.recs) if (!ids.has(r.id) && !(r.download && shas.has(r.download.sha256))) { j.recs.push({ ...r, carried_from: r.carried_from || pj.made }); carried++ } j.carried = carried } /* 12-04 인터넷 아카이브 검색이 실행마다 달라 새 항목 하나를 잃음 — 한 번 본 후보는 장부에서 사라지지 않게 */
   for (const r of j.recs) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && !r.download.same_as) { const keep = r.excluded.filter((w) => /^받기 실패|^같은 원본/.test(w)); r.excluded = [...keep, ...RU.exclude(r)] } /* 12-04 받은 원본은 지금 규칙으로 다시 판정(규칙을 고치면 옛 장부에도 바로 적용 · 닫힌 쪽 실패) */
   const ok = j.recs.filter((r) => !r.excluded.length), why = {}; for (const r of j.recs) for (const w of r.excluded.slice(0, 1)) { const key = w.replace(/[\d.]+.*$/, '').trim(); why[key] = (why[key] || 0) + 1 }
   const cv = RU.kindCoverage(j.recs.filter((r) => r.measure && r.measure.duration))
-  rows.push(`| ${k} | ${j.recs.length} | ${ok.length} | ${ok.filter((r) => r.grade === 'A').length} · ${ok.filter((r) => r.grade === 'B').length} | ${cv.sec}초 | ${cv.variety} | ${j.missing.length}${j.unseen_by_budget ? ` (시간 예산으로 못 본 후보 ${j.unseen_by_budget})` : ''}${j.unseen_by_max ? ` (받기 상한으로 못 본 후보 ${j.unseen_by_max})` : ''} | ${Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w, n]) => w + ' ' + n).join(' · ')} |`) }
+  rows.push(`| ${k} | ${j.recs.length} | ${ok.length} | ${ok.filter((r) => r.grade === 'A').length} · ${ok.filter((r) => r.grade === 'B').length} | ${cv.sec}초 | ${cv.variety} | ${j.missing.length}${j.unseen_by_budget ? ` (시간 예산으로 못 본 후보 ${j.unseen_by_budget})` : ''}${j.unseen_by_max ? ` (받기 상한으로 못 본 후보 ${j.unseen_by_max})` : ''}${j.carried ? ` (앞 장부에서 이어 실은 후보 ${j.carried})` : ''} | ${Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w, n]) => w + ' ' + n).join(' · ')} |`) }
 const IA = /^인터넷 아카이브/, held = [], one = [], allWhy = {}
 for (const [k, j] of Object.entries(kinds)) for (const r of j.recs) { if (!(r.measure && r.measure.duration)) continue
   for (const w of r.excluded) { const key = k + '|' + w.replace(/\(.*$/, '').replace(/[\d.]+.*$/, '').trim(); allWhy[key] = (allWhy[key] || 0) + 1 }

@@ -60,7 +60,8 @@ jobs:
         run: |
           mkdir -p out && (git clone -q --depth 1 -b amb-v3-ledger "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prev && rm -rf prev/.git && cp -r prev/. out/ || true) # 12-04: 일부 종류만 다시 돌려도 다른 종류 결과를 지킴
           for d in parts/*/; do cp -r "$d"/. out/; done
-          node scripts/amb-ledger-merge.mjs out
+          node scripts/amb-ledger-merge.mjs out prev
+          rm -rf prev
           cp scripts/amb-rules.mjs scripts/amb-ledger.mjs out/
           git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           cd out && git init -q -b amb-v3-ledger && git add -A && git commit -q -m "장면 소리 출처 장부 v2 (녹음 팩 v3 ⓐ-2)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" amb-v3-ledger
