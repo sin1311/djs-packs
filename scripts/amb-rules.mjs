@@ -4,8 +4,9 @@
 //  장부 v2 칸은 빈칸 0: 모르는 칸은 'unknown' 과 이유를 적고(빈 문자열 · null 금지), 추정 칸은 출처 'guess' 를 함께.
 
 export const KINDS = ['waves', 'rain', 'wind', 'city', 'birds', 'stream', 'fire', 'thunder', 'insects', 'typing', 'paper', 'cups']
-export const NEAR = ['typing', 'paper', 'cups'] /* 가까운 소리(짧은 녹음 · 모노 괜찮음 · 잔향 문턱 0.45초) */
-export const SUB_LOOSE = ['waves', 'thunder'] /* 초저역이 본래 큰 종류(바람 마이크 문턱 18 dB · 손 잡음 검사 안 함) */
+export const NEAR = ['typing', 'paper', 'cups'] /* 가까운 소리(모노 괜찮음 · 잔향 문턱은 더 엄격한 0.45초 — 12-04 사용자: 길이 등 다른 기준은 모든 종류 같게) */
+export const SUB_LOOSE = ['waves', 'thunder'] /* 초저역이 소리 자체인 종류 — 바람 마이크 문턱만 18 dB(두 외부 답 모두 종류별 문턱 권고 · 12 dB 면 진짜 천둥 · 파도가 다 빠짐) · 손 잡음 검사는 다른 종류와 같게(저역만 튀고 고역은 그대로인 것만 잡아 천둥 · 파도 부서짐은 안 걸림) */
+export const UNHEARD = ['stream', 'thunder', 'typing', 'paper'] /* 귀 비교 6 에 안 넣은 종류 — 자동은 그대로지만 재료 기준은 똑같이 엄격(12-04 사용자 · 예외 없음 · 시험) */
 
 /* 라이선스 이름 → 등급(1 = CC0 · PD / 2 = CC BY / 0 = 안 씀) */
 export function licenseTier(lic, ver = '') {
@@ -35,14 +36,15 @@ export function exclude(rec) {
   const tier = licenseTier(rec.license, rec.license_version); if (!tier) why.push('라이선스 안 씀: ' + rec.license)
   if (BANNED_PROVIDER.test(`${rec.provider || ''} ${rec.landing || ''} ${rec.url || ''}`)) why.push('안 쓰는 출처')
   if (/freesound/i.test(`${rec.provider || ''} ${rec.url || ''}`)) why.push('프리사운드 미리 듣기 — 자동 받기 안 함(웹 약관 · 손실 품질 — 외부 검토 12-04)')
+  if (/internet_archive|archive\.org/i.test(`${rec.provider || ''} ${rec.landing || ''}`) && !(rec.human && rec.human.rights_ok)) why.push('인터넷 아카이브 — 올린 사람의 라이선스 선언만 있고 보증 없음 · 사람이 녹음 권리를 확인하기 전엔 보류(지피티 12-04)')
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
   const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`
   const mw = words.match(MUSIC_WORDS); if (mw) why.push('음악 · 말 낱말: ' + mw[0])
   if (/derived|excerpt from|recorded (at|during) (a |the )?(concert|opera|performance)/i.test(rec.description || '')) why.push('공연 · 음악 녹음에서 잘라낸 것')
   const m = rec.measure
   if (m && m.duration != null) {
-    const near = NEAR.includes(rec.kind), minSec = near ? 20 : 45
-    if (m.duration < minSec) why.push(`너무 짧음 ${m.duration}초(${minSec}초 미만${near ? ' — 가까운 소리' : ' — 반복이 들림'})`)
+    const near = NEAR.includes(rec.kind)
+    if (m.duration < 45) why.push(`너무 짧음 ${m.duration}초(45초 미만 — 반복이 들림)`)
     if (m.clip_ratio > 0.001) why.push(`클리핑 ${(m.clip_ratio * 100).toFixed(2)} %`)
     if (m.bandwidth_hz < 16000) why.push(`대역 좁음 ${m.bandwidth_hz} Hz(16 kHz 미만 — 손실 원본 · 낮은 표본률)`)
     if (m.lufs < -60) why.push('거의 무음')
@@ -50,7 +52,7 @@ export function exclude(rec) {
     if (m.dropout_s >= 2) why.push(`중간 끊김 ${m.dropout_s}초`)
     const subLim = SUB_LOOSE.includes(rec.kind) ? 18 : 12
     if (m.r_sub_db != null && (m.r_sub_db > subLim || (!SUB_LOOSE.includes(rec.kind) && m.r_sub_db > 6 && m.sub_sd_db > 6))) why.push(`바람 마이크 잡음(초저역 비 ${m.r_sub_db} dB · 흔들림 ${m.sub_sd_db} dB)`)
-    if (m.handling_events > 0 && !SUB_LOOSE.includes(rec.kind)) why.push(`손 잡음(저역만 튐 ${m.handling_events}번)`)
+    if (m.handling_events > 0) why.push(`손 잡음(저역만 튐 ${m.handling_events}번)`)
     if (m.hum_db != null && (m.hum_db >= 10 || (m.hum_db >= 6 && m.hum_harm_db >= 6))) why.push(`전기 험 ${m.hum_f0} Hz +${m.hum_db} dB`)
     if (m.rt60_s != null && m.rt60_s > (near ? 0.45 : 0.7)) why.push(`잔향 김 RT60 ${m.rt60_s}초`)
     if (m.lib_tag) why.push('상용 라이브러리 · 권리 유보 흔적: ' + m.lib_tag)
