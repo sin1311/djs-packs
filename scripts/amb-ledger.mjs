@@ -59,8 +59,9 @@ for (const q of FILE ? [] : Q[KIND]) {
 /* 인터넷 아카이브(12-04 외부 검토 — 항목 메타데이터에 CC0 · 공유 저작물 · CC BY 가 적힌 것만 · 파일은 처리할 때 메타데이터에서 무손실 먼저) */
 const iaLic = (u) => /publicdomain\/zero/i.test(u) ? 'cc0' : /publicdomain\/mark/i.test(u) ? 'pdm' : /licenses\/by\/[\d.]+\/?$/i.test(u) ? 'by' : 'unknown:' + u
 for (const q of FILE ? [] : Q[KIND].slice(0, 4)) {
-  const ia = await get(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(`(${q}) AND mediatype:(audio) AND (licenseurl:(*publicdomain*) OR licenseurl:(*licenses/by/*))`)}&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=licenseurl&fl[]=subject&fl[]=description&rows=15&output=json`, { json: true }); await sleep(1500)
-  for (const d of (ia.v && ia.v.response && ia.v.response.docs) || []) { const arr = (v) => (Array.isArray(v) ? v : v ? [v] : []).map(String)
+  const ia = await get(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(`(${q}) AND mediatype:(audio)`)}&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=licenseurl&fl[]=subject&fl[]=description&rows=60&output=json`, { json: true }); await sleep(1500) /* 라이선스는 받은 뒤 걸러요(검색식 앞 별표가 안 먹어 12-04 첫 실행 후보 0) */
+  const docs = ((ia.v && ia.v.response && ia.v.response.docs) || []).filter((d) => /publicdomain|licenses\/by\/[\d.]+\/?$/i.test(String(d.licenseurl || ''))); console.log('archive', JSON.stringify(q), ia.err || `${((ia.v && ia.v.response && ia.v.response.docs) || []).length} → CC0 · PD · BY ${docs.length}`)
+  for (const d of docs) { const arr = (v) => (Array.isArray(v) ? v : v ? [v] : []).map(String)
     push({ via: 'archive', q, id: 'ia-' + d.identifier, ia: d.identifier, title: arr(d.title)[0] || d.identifier, creator: arr(d.creator)[0] || 'unknown', creator_url: '', provider: 'internet_archive', landing: `https://archive.org/details/${d.identifier}`, url: '', license: iaLic(arr(d.licenseurl)[0] || ''), license_version: (arr(d.licenseurl)[0] || '').match(/\/([\d.]+)\/?$/)?.[1] || '', license_url: arr(d.licenseurl)[0] || '', tags: arr(d.subject), description: arr(d.description).join(' ').replace(/<[^>]+>/g, ' ').slice(0, 400) }) }
 }
 async function iaFile(id) { /* 무손실(flac · wav · aiff) 먼저 · 160 MB 이하 */
