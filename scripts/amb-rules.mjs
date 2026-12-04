@@ -4,6 +4,8 @@
 //  장부 v2 칸은 빈칸 0: 모르는 칸은 'unknown' 과 이유를 적고(빈 문자열 · null 금지), 추정 칸은 출처 'guess' 를 함께.
 
 export const KINDS = ['waves', 'rain', 'wind', 'city', 'birds', 'stream', 'fire', 'thunder', 'insects', 'typing', 'paper', 'cups']
+export const NEAR = ['typing', 'paper', 'cups'] /* 가까운 소리(짧은 녹음 · 모노 괜찮음 · 잔향 문턱 0.45초) */
+export const SUB_LOOSE = ['waves', 'thunder'] /* 초저역이 본래 큰 종류(바람 마이크 문턱 18 dB · 손 잡음 검사 안 함) */
 
 /* 라이선스 이름 → 등급(1 = CC0 · PD / 2 = CC BY / 0 = 안 씀) */
 export function licenseTier(lic, ver = '') {
@@ -32,30 +34,42 @@ export function exclude(rec) {
   if (!KINDS.includes(rec.kind)) why.push('모르는 종류')
   const tier = licenseTier(rec.license, rec.license_version); if (!tier) why.push('라이선스 안 씀: ' + rec.license)
   if (BANNED_PROVIDER.test(`${rec.provider || ''} ${rec.landing || ''} ${rec.url || ''}`)) why.push('안 쓰는 출처')
+  if (/freesound/i.test(`${rec.provider || ''} ${rec.url || ''}`)) why.push('프리사운드 미리 듣기 — 자동 받기 안 함(웹 약관 · 손실 품질 — 외부 검토 12-04)')
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
   const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`
   const mw = words.match(MUSIC_WORDS); if (mw) why.push('음악 · 말 낱말: ' + mw[0])
   if (/derived|excerpt from|recorded (at|during) (a |the )?(concert|opera|performance)/i.test(rec.description || '')) why.push('공연 · 음악 녹음에서 잘라낸 것')
   const m = rec.measure
-  if (m) {
-    if (m.duration < 20) why.push(`너무 짧음 ${m.duration}초(20초 미만)`)
+  if (m && m.duration != null) {
+    const near = NEAR.includes(rec.kind), minSec = near ? 20 : 45
+    if (m.duration < minSec) why.push(`너무 짧음 ${m.duration}초(${minSec}초 미만${near ? ' — 가까운 소리' : ' — 반복이 들림'})`)
     if (m.clip_ratio > 0.001) why.push(`클리핑 ${(m.clip_ratio * 100).toFixed(2)} %`)
-    if (m.bandwidth_hz < 11000) why.push(`대역 좁음 ${m.bandwidth_hz} Hz(11 kHz 미만 — 손실 원본 · 낮은 표본률)`)
+    if (m.bandwidth_hz < 16000) why.push(`대역 좁음 ${m.bandwidth_hz} Hz(16 kHz 미만 — 손실 원본 · 낮은 표본률)`)
     if (m.lufs < -60) why.push('거의 무음')
+    if (m.stereo_r != null && m.stereo_r < 0) why.push(`좌우 위상 반전 r ${m.stereo_r}(모노로 합치면 사라짐)`)
+    if (m.dropout_s >= 2) why.push(`중간 끊김 ${m.dropout_s}초`)
+    const subLim = SUB_LOOSE.includes(rec.kind) ? 18 : 12
+    if (m.r_sub_db != null && (m.r_sub_db > subLim || (!SUB_LOOSE.includes(rec.kind) && m.r_sub_db > 6 && m.sub_sd_db > 6))) why.push(`바람 마이크 잡음(초저역 비 ${m.r_sub_db} dB · 흔들림 ${m.sub_sd_db} dB)`)
+    if (m.handling_events > 0 && !SUB_LOOSE.includes(rec.kind)) why.push(`손 잡음(저역만 튐 ${m.handling_events}번)`)
+    if (m.hum_db != null && (m.hum_db >= 10 || (m.hum_db >= 6 && m.hum_harm_db >= 6))) why.push(`전기 험 ${m.hum_f0} Hz +${m.hum_db} dB`)
+    if (m.rt60_s != null && m.rt60_s > (near ? 0.45 : 0.7)) why.push(`잔향 김 RT60 ${m.rt60_s}초`)
+    if (m.lib_tag) why.push('상용 라이브러리 · 권리 유보 흔적: ' + m.lib_tag)
+    if (sourceGrade(m) === 'C') why.push('원본 등급 C(손실 저음질)')
   }
   const s = rec.screen
   if (s) {
-    if (s.speech > 0.15) why.push(`말소리 ${s.speech.toFixed(2)}`)
-    if (s.music > 0.15) why.push(`음악 ${s.music.toFixed(2)}`)
+    if (s.speech > 0.05) why.push(`말소리 ${s.speech.toFixed(2)}`)
+    if (s.music > 0.05) why.push(`음악 ${s.music.toFixed(2)}`)
     if (s.own_share < 0.3) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
   }
   return why
 }
-/* 손실 원본 등급: 무손실 = A · 손실 128 kbps 이상 + 대역 15 kHz 이상 = B · 그 밖 = C(팩에 넣지 않음 — 비교용) */
+/* 원본 등급(12-04 엄격): A = 무손실 + 실제 대역 18 kHz 이상 / B = 무손실인데 대역 16 ~ 18 kHz(업샘플 의심) 또는 손실 160 kbps 이상 + 대역 16 kHz 이상 / C = 그 밖(팩에 안 씀 · 제외) */
 export function sourceGrade(m) {
-  if (!m) return 'unknown'
-  if (m.lossless) return 'A'
-  if ((m.bitrate_kbps || 0) >= 128 && (m.bandwidth_hz || 0) >= 15000) return 'B'
+  if (!m || m.duration == null) return 'unknown'
+  if (m.lossless && (m.bandwidth_hz || 0) >= 18000) return 'A'
+  if (m.lossless && (m.bandwidth_hz || 0) >= 16000) return 'B'
+  if ((m.bitrate_kbps || 0) >= 160 && (m.bandwidth_hz || 0) >= 16000) return 'B'
   return 'C'
 }
 /* 제목 · 꼬리표 · 설명에서 장소 규모 · 거리 · 실내외 · 밀도 추정(T10 메타데이터 — 모르면 unknown) */
@@ -81,5 +95,5 @@ export function missingKeys(rec) {
 export function kindCoverage(recs) {
   const ok = recs.filter((r) => !r.excluded.length), sec = ok.reduce((a, r) => a + ((r.measure && r.measure.duration) || 0), 0)
   const vars = ['inout', 'distance', 'scale', 'density'].map((k) => new Set(ok.map((r) => r.meta[k].v).filter((v) => v !== 'unknown')).size)
-  return { n: ok.length, sec: Math.round(sec), gradeA: ok.filter((r) => r.grade === 'A').length, variety: vars.reduce((a, b) => a + b, 0), ok60: sec >= 60 }
+  return { n: ok.length, sec: Math.round(sec), gradeA: ok.filter((r) => r.grade === 'A').length, stereo: ok.filter((r) => r.measure && r.measure.channels >= 2).length, variety: vars.reduce((a, b) => a + b, 0), ok60: sec >= 60, ok120: sec >= 120 } /* 12-04 엄격: 종류마다 통과 원본 120초 이상을 목표(외부 검토 — 45 ~ 90초 넘는 원본 · 반복 방지) */
 }
