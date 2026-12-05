@@ -6,7 +6,7 @@
 //  ⑥ 검토용 사본(모노 Opus 48 kbps · 45초 — 사람 귀 · 다시 검사용 · 팩엔 안 씀: 팩은 원본에서 한 번만 인코딩 — T6)
 //  지난 팩 v2 교훈(12-04 ⓐ-1): 프리사운드 미리 듣기 mp3 → 24 kHz Opus 후보 → 팩 Opus 로 세 번 손실 · 12 kHz 위가 없음 → 원본 우선 · 대역 검사.
 //  실행: node scripts/amb-ledger.mjs <출력 폴더> <종류> [최대 후보=24]   (Node 20 · ffmpeg · onnxruntime-node · models/yamnet.onnx · 인터넷)
-import { mkdirSync, writeFileSync, readFileSync, existsSync, rmSync, statSync } from 'node:fs'
+import { mkdirSync, writeFileSync, readFileSync, existsSync, rmSync, statSync, readdirSync } from 'node:fs'
 import { execFileSync, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { gzipSync } from 'node:zlib'
@@ -73,14 +73,14 @@ async function iaFile(id) { /* 무손실(flac · wav · aiff) 먼저 · 160 MB �
   const pick = fs.find((f) => /flac|wav|aiff/i.test(f.format)) || fs.find((f) => /ogg/i.test(f.format)) || fs.find((f) => /mp3/i.test(f.format))
   return pick ? { url: `https://archive.org/download/${id}/${pick.name.split('/').map(encodeURIComponent).join('/')}`, file: pick.name, format: pick.format, files: fs.length } : { err: '오디오 파일 없음' }
 }
-/* 12-05 ⓐ-2b 손으로 고른 출처(앱 저장소 SCENE_REAL_SYNTH 8-9): ① BigSoundBank — 한 사람(Joseph SARDIN)이 녹음해 소리마다 CC0 로 낸 곳 · 무손실 FLAC 원본 ② 미국 국립공원관리청 소리 목록 — 목록 페이지에 "공유 저작물" 문구 · 크레딧이 NPS 만인 것만 그 근거가 닿음(공동 크레딧은 사람 확인). 검색 · 페이지는 2초 간격 */
+/* 12-05 ⓐ-2b 손으로 고른 출처(앱 저장소 SCENE_REAL_SYNTH 8-9): ① BigSoundBank — 한 사람(Joseph SARDIN)이 녹음해 소리마다 CC0 로 낸 곳 · 페이지만 확인(robots.txt 가 소리 파일 /UPLOAD/ 를 모든 로봇에 막음 · ai.txt 학습 금지 → 파일은 사람이 받음) ② 미국 국립공원관리청 소리 목록 — 목록 페이지에 "공유 저작물" 문구 · 크레딧이 NPS 만인 것만 그 근거가 닿음(공동 크레딧은 사람 확인). 검색 · 페이지는 2초 간격 */
 const NPS_PAGE = { waves: /ocean|surf|wave|soundscape/, rain: /rain|soundscape/, wind: /wind|soundscape/, city: /city|traffic/, birds: /dawnchorus|birdchorus|soundscape/, stream: /stream|creek|river|soundscape/, fire: /fire|soundscape/, thunder: /thunder|soundscape/, insects: /cricket|grasshopper|cicada|insect|soundscape/ }
 const NPS_RE = { waves: /\bocean|\bsurf\b|\bwaves?\b/i, rain: /\brain/i, wind: /\bwind\b/i, city: /traffic|\bcity\b|\bstreet\b/i, birds: /dawn ?chorus|bird ?chorus|birdsong|\bbirds\b/i, stream: /stream|creek|brook|river|trickl|waterfall/i, fire: /\bfire\b|woodstove|campfire|flames/i, thunder: /thunder/i, insects: /cricket|cicada|insect|grasshopper|katydid/i }
 const CUR = { bsb: 0, nps: 0, nps_pages: 0, errors: [] }
 if (!FILE && process.env.CURATED !== 'no') {
   mkdirSync(join(OUT, 'pages'), { recursive: true })
   for (const q of Q[KIND]) { const r = await get('https://bigsoundbank.com/search?q=' + encodeURIComponent(q)); await sleep(2000); if (r.err) { CUR.errors.push('bsb ' + q + ' ' + r.err); continue }
-    for (const m of r.v.matchAll(/<h2[^>]*>\s*<a href='\/([a-z0-9-]+-s(\d+))\.html'>([^<]+)<\/a>/gi)) { const n = cands.length; push({ via: 'bsb', q, id: 'bsb-' + m[2], title: m[3].trim(), creator: 'Joseph SARDIN', creator_url: 'https://bigsoundbank.com/about.html', provider: 'bigsoundbank', landing: `https://bigsoundbank.com/${m[1]}.html`, url: '', license: 'cc0', license_version: '1.0', license_url: 'https://bigsoundbank.com/licenses.html', tags: [q], description: '' }); CUR.bsb += cands.length - n } }
+    for (const m of r.v.matchAll(/href='\/([a-z0-9-]+-s(\d+))\.html'[^>]*>(?!more\b)([^<]{2,120})</gi)) { const n = cands.length; push({ via: 'bsb', q, id: 'bsb-' + m[2], title: m[3].trim(), creator: 'Joseph SARDIN', creator_url: 'https://bigsoundbank.com/about.html', provider: 'bigsoundbank', landing: `https://bigsoundbank.com/${m[1]}.html`, url: '', license: 'cc0', license_version: '1.0', license_url: 'https://bigsoundbank.com/licenses.html', tags: [q], description: '' }); CUR.bsb += cands.length - n } }
   if (NPS_PAGE[KIND]) { const pages = new Map()
     for (const [i, [u, re]] of [['https://www.nps.gov/subjects/sound/gallery.htm', /\/subjects\/sound\/sounds-[a-z0-9_-]+\.htm/g], ['https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm', /\/yell\/learn\/photosmultimedia\/sounds-[a-z0-9_-]+\.htm/g]].entries()) {
       const r = await get(u); await sleep(2000); if (r.err) { CUR.errors.push('nps ' + u + ' ' + r.err); continue }
@@ -171,6 +171,9 @@ for (const c of order) {
     else lo = RU.licenseOnPage(pg.v, rec.tier)
     writeFileSync(join(OUT, 'pages', rec.id + '.html.gz'), gzipSync(pg.v)); rec.page = lo.ok ? { ok: true, sha256: h, excerpt: lo.excerpt, at: TODAY, copy: `pages/${rec.id}.html.gz` } : { ok: false, why: lo.why, sha256: h, at: TODAY, copy: `pages/${rec.id}.html.gz` } }
   if (!rec.page.ok) { recs.push(fill(rec, RU.exclude(rec))); continue }
+  if (c.via === 'bsb') { rec.no_training = true; const num = rec.id.slice(4), MD2 = process.env.MANUAL_DIR || 'amb-manual', mf = existsSync(MD2) ? readdirSync(MD2).find((f) => new RegExp('(^|[^0-9])0*' + +num + '\\.(flac|wav|aiff?)$', 'i').test(f)) : '' /* 사람이 페이지에서 받아 amb-manual/<번호>.flac 로 넣은 파일 */
+    if (mf) { const b = readFileSync(join(MD2, mf)); rec.manual_file = { name: mf, by: 'human', note: '사람이 빅사운드뱅크 페이지에서 받음(로봇 받기 아님)' }; await measureInto(rec, c, { v: b, type: 'audio/' + mf.split('.').pop() }); continue }
+    rec.download = { sha256: 'none', why: '자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사' }; recs.push(fill(rec, ['사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨'])); continue } /* 12-05: 페이지는 열려 있고 파일만 막힘 — 파일 주소 · 기술 정보만 적고 받지 않음 */
   if (c.ia) { const r = await iaFile(c.ia); if (r.err) { rec.download = { sha256: 'none', why: r.err }; recs.push(fill(rec, ['받기 실패 ' + r.err])); continue } c.url = rec.url = r.url; rec.ia_file = { name: r.file, format: r.format, audio_files: r.files } }
   const dl = await get(c.url, { bin: true }); if (dl.err) { if (/HTTP (429|5\d\d)/.test(dl.err)) { later.push([c, rec]); continue } rec.download = { sha256: 'none', why: dl.err }; recs.push(fill(rec, ['받기 실패 ' + dl.err])); continue }
   await measureInto(rec, c, dl)
