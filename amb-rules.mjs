@@ -1,0 +1,145 @@
+// 녹음 팩 v3 ⓐ-2 장면 소리 출처 규칙(순수 함수 — 시험 scripts/amb-rules.test.mjs). 앱 저장소 docs/research/SCENE_REAL_SYNTH_1204.md 8장 T10 · T16 · DATA_RIGHTS 12-04 줄.
+//  1순위 CC0 · 공유 저작물(PD · PDM) / 2순위 CC BY(크레딧 · 수정 사실 표시) / 제외: SA · NC · ND · 샘플링+ · BBC · 소니스 · 픽사베이 · 음악 녹음에서 잘라낸 것.
+//  Openverse 는 찾기 도구일 뿐 — 원본 페이지에서 라이선스 문구를 다시 확인해야 통과(페이지 사본 · 날짜를 장부에).
+//  장부 v2 칸은 빈칸 0: 모르는 칸은 'unknown' 과 이유를 적고(빈 문자열 · null 금지), 추정 칸은 출처 'guess' 를 함께.
+
+export const KINDS = ['waves', 'rain', 'wind', 'city', 'birds', 'stream', 'fire', 'thunder', 'insects', 'typing', 'paper', 'cups']
+export const NEAR = ['typing', 'paper', 'cups'] /* 가까운 소리(모노 괜찮음 · 잔향 문턱은 더 엄격한 0.45초 — 12-04 사용자: 길이 등 다른 기준은 모든 종류 같게) */
+export const SUB_LOOSE = ['waves', 'thunder'] /* 초저역이 소리 자체인 종류 — 바람 마이크 문턱만 18 dB(두 외부 답 모두 종류별 문턱 권고 · 12 dB 면 진짜 천둥 · 파도가 다 빠짐) · 손 잡음 검사는 다른 종류와 같게(저역만 튀고 고역은 그대로인 것만 잡아 천둥 · 파도 부서짐은 안 걸림) */
+export const UNHEARD = ['stream', 'thunder', 'typing', 'paper'] /* 귀 비교 6 에 안 넣은 종류 — 자동은 그대로지만 재료 기준은 똑같이 엄격(12-04 사용자 · 예외 없음 · 시험) */
+
+/* 라이선스 이름 → 등급(1 = CC0 · PD / 2 = CC BY / 0 = 안 씀) */
+export function licenseTier(lic, ver = '') {
+  const l = String(lic || '').toLowerCase().replace(/[\s_]+/g, '-')
+  if (/^(cc0|cc-zero|publicdomain-zero|pdm|pd|public-domain|publicdomain|public-domain-mark)/.test(l)) return 1
+  if (/(^|-)(nc|nd|sa)(-|$)|sampling|noncommercial|noderiv|sharealike|gfdl|gpl/.test(l)) return 0
+  if (/^(by|cc-by)$/.test(l) || /^cc-by(-\d)/.test(l) || l === 'cc-by') return 2
+  return 0
+}
+/* 원본 페이지 글에서 라이선스를 찾음 — 페이지에 그 라이선스가 실제로 적혀 있어야 통과 */
+export function licenseOnPage(text, tier) {
+  const t = String(text || '')
+  const pd = /creativecommons\.org\/publicdomain\/zero\/1\.0|creativecommons\.org\/publicdomain\/mark\/1\.0|\bCC0\b|Creative Commons 0|Public domain|public domain/i
+  const by = /creativecommons\.org\/licenses\/by\/[1-4]\.0|\bCC BY [1-4]\.0\b|Attribution [1-4]\.0/i
+  const bad = /creativecommons\.org\/licenses\/by-(nc|nd|sa)|Noncommercial|NonCommercial|ShareAlike|NoDerivs|Sampling\+/
+  const m = tier === 1 ? t.match(pd) : tier === 2 ? t.match(by) : null
+  if (!m) return { ok: false, why: '페이지에 라이선스 문구 없음' }
+  if (tier === 2 && bad.test(t)) return { ok: false, why: '페이지에 BY 와 함께 SA · NC · ND 문구' }
+  const i = Math.max(0, m.index - 80); return { ok: true, excerpt: t.slice(i, m.index + m[0].length + 80).replace(/\s+/g, ' ').trim() }
+}
+/* 12-05 ⓐ-2b 손으로 고른 출처 — 사이트마다 라이선스가 적힌 자리를 정확히 봄(꼬리말 "CC0" 같은 사이트 전체 문구로는 통과 안 함) */
+const untag = (h) => String(h || '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ')
+/* BigSoundBank 소리 페이지: 그 소리의 "License CC0 (public domain)" 줄 · 지은이(사이트는 한 사람 Joseph SARDIN 이 녹음 — 다른 이름이면 사람 확인) · 원본 파일 주소(무손실 FLAC · WAV 먼저) */
+export function bsbPage(html) {
+  const t = untag(html), lic = t.match(/License\s+CC0 \(public domain\)\s*:\s*Free and royalty-free/i), au = (t.match(/Author\s*:\s*([^:]{2,60}?)\s+Sound number/i) || [])[1] || ''
+  const urls = [...new Set((String(html || '').match(/https:\/\/bigsoundbank\.com\/UPLOAD\/[a-z-]+\/\d+\.(?:flac|wav|mp3)/gi) || []))]
+  const pick = urls.find((u) => /\.flac$/i.test(u)) || urls.find((u) => /\.wav$/i.test(u)) || ''
+  const tech = {}; for (const k of ['Length', 'UCS Category', 'Type', 'Channels', 'Conditions', 'Realism', 'Sampling Rate', 'Bit Depth', 'Equipment']) { const m = t.match(new RegExp(k + '\\s*:\\s*(.{1,60}?)\\s+(?:Length|UCS Category|Type|Channels|Conditions|Realism|Sampling Rate|Bit Depth|Equipment|Author)\\s*:')); if (m) tech[k] = m[1].trim() }
+  if (!lic) return { ok: false, why: '그 소리의 CC0 줄 없음(사이트 꼬리말만으로는 통과 안 함)', author: au, url: pick, tech }
+  if (!pick) return { ok: false, why: '무손실 원본 주소 없음', author: au, url: '', tech }
+  const i = Math.max(0, lic.index - 60); return { ok: true, excerpt: t.slice(i, lic.index + lic[0].length + 60).trim(), author: au, url: pick, tech, hold: /^joseph sardin$/i.test(au) ? '' : '지은이가 Joseph SARDIN 이 아님(' + (au || '모름') + ')' }
+}
+/* 미국 국립공원관리청(NPS) 소리 페이지: 오디오 하나마다 제목 · 설명 · 크레딧 · 날짜. 공유 저작물 근거는 목록 페이지 문구(연방 공무원 저작물) — 크레딧이 NPS 만일 때만 그 근거가 닿음 */
+export function npsBlocks(html) {
+  const out = [], s = String(html || ''), re = /<source\s+src="(https:\/\/www\.nps\.gov\/[^"]+\.mp3)"/gi; let m
+  while ((m = re.exec(s))) {
+    const before = s.slice(Math.max(0, m.index - 1500), m.index), after = s.slice(m.index, m.index + 12000)
+    const h3 = [...before.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)].pop(), cap = after.match(/<div class="left">[\s\S]*?<p>([\s\S]*?)<\/p>/i), cr = after.match(/Credit \/ Author:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/i), dt = after.match(/Date created:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/i)
+    if (out.some((b) => b.url === m[1])) continue
+    out.push({ url: m[1], file: m[1].split('/').pop(), title: untag(h3 ? h3[1] : '').trim(), caption: untag(cap ? cap[1] : '').trim(), credit: untag(cr ? cr[1] : '').trim(), date: untag(dt ? dt[1] : '').trim() })
+  }
+  return out
+}
+export const npsCreditOk = (c) => /^NPS(?:\s*\/\s*[A-Za-z][A-Za-z .'-]{1,40})?$/.test(String(c || '').trim()) /* "NPS" · "NPS/Neal Herbert" 만 — "NPS & MSU Acoustic Atlas" 같은 공동 · 외부 크레딧은 사람 확인 */
+export const npsStatementOk = (text) => /recorded in the park and are in the public domain|files are in the public domain/i.test(untag(text))
+/* 상용 라이브러리 · 권리 유보 흔적(파일 메타데이터) — 12-05: 옛 검사는 꼬리표 전체에서 대소문자 무시로 찾아 XMP 의 16진 ID(…3bbc4…)를 BBC 로 봄(21개 오탐 · NPS 산불 녹음 하나가 이것만으로 빠짐) → 낱말 경계로(16진 ID 속 글자는 안 걸림) */
+export const libTagText = (t) => (String(t || '').match(/\b(BBC|Sound Ideas|Hollywood Edge|Pro Sound Effects|Boom Library|Sonniss|Soundsnap|Zapsplat|Epidemic Sound|All Rights Reserved)\b/i) || [''])[0]
+export function libTag(tags) { return libTagText(Object.values(tags || {}).map((v) => String(v)).join(' | ')) } /* XMP 도 봄(그 안의 dc:rights "All rights reserved" 는 진짜 신호 — 12-05 처음 고침에서 XMP 를 통째로 빼 하나를 놓침) · 16진 ID 는 낱말 경계로 안 걸림 */
+const BANNED_PROVIDER = /bbc|sonniss|pixabay|zapsplat|soundsnap|epidemic/i
+const MUSIC_WORDS = /\b(music|song|loop|beat|melod|piano|guitar|synth|drum|sing|vocal|voice|speech|talk|narrat|podcast|radio|tv|announc|chant|choir|crowd|applause|concert)\w*/i
+/* 제외 규칙 — 이유 목록(빈 목록 = 통과). rec 는 장부 칸(측정 칸이 없으면 그 검사는 건너뜀) */
+export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 뒤 마지막 판정(받기 전 미리 걸러 보기는 final: false) */
+  const why = []
+  if (!KINDS.includes(rec.kind)) why.push('모르는 종류')
+  const tier = licenseTier(rec.license, rec.license_version); if (!tier) why.push('라이선스 안 씀: ' + rec.license)
+  if (BANNED_PROVIDER.test(`${rec.provider || ''} ${rec.landing || ''} ${rec.url || ''}`)) why.push('안 쓰는 출처')
+  if (/freesound/i.test(`${rec.provider || ''} ${rec.url || ''}`)) why.push('프리사운드 미리 듣기 — 자동 받기 안 함(웹 약관 · 손실 품질 — 외부 검토 12-04)')
+  if (/internet_archive|archive\.org/i.test(`${rec.provider || ''} ${rec.landing || ''}`) && !(rec.human && rec.human.rights_ok)) why.push('인터넷 아카이브 — 올린 사람의 라이선스 선언만 있고 보증 없음 · 사람이 녹음 권리를 확인하기 전엔 보류(지피티 12-04)')
+  const prov = `${rec.description || ''} ${rec.creator || ''} ${rec.title || ''}` /* 12-04 인터넷 아카이브에 다시 올린 사본(설명에 원래 출처가 적힘) */
+  if (/freesound/i.test(prov)) why.push('프리사운드 사본(다른 곳에 다시 올린 것 — 프리사운드는 서면 허락 전엔 안 씀)')
+  if (/^\d{3,7}(?:__?| )[a-z0-9][\w.-]*(?:__?| )\S/i.test(rec.title || '') && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — 제목이 프리사운드 받은 파일 이름 꼴(번호 · 올린 이 · 이름) · 올린 이가 녹음한 사람인지 확인 전엔 보류')
+  if (/pixabay|mixkit|zapsplat|soundsnap|epidemic sound|envato|audiojungle|storyblocks/i.test(prov)) why.push('안 쓰는 출처의 사본(픽사베이 · 믹스킷 등 — 단독 재배포 금지 약관)')
+  if (/sunset editorial|usc cinema|sound ideas|hollywood edge|bbc sound effects|sonniss|boom library|pro sound effects/i.test(prov)) why.push('효과음 라이브러리 사본(권리 사슬 불명)')
+  if (rec.hold && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — ' + rec.hold)
+  if (rec.human && rec.human.rights_ok === false) why.push('사람 확인: 권리 안 됨 — ' + String(rec.human.evidence || '').slice(0, 80))
+  if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
+  if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')
+  const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`
+  const mw = words.match(MUSIC_WORDS); if (mw) why.push('음악 · 말 낱말: ' + mw[0])
+  if (/derived|excerpt from|recorded (at|during) (a |the )?(concert|opera|performance)/i.test(rec.description || '')) why.push('공연 · 음악 녹음에서 잘라낸 것')
+  const m = rec.measure
+  if (m && m.duration != null) {
+    const near = NEAR.includes(rec.kind)
+    if (m.duration < 45) why.push(`너무 짧음 ${m.duration}초(45초 미만 — 반복이 들림)`)
+    if (m.clip_ratio > 0.001) why.push(`클리핑 ${(m.clip_ratio * 100).toFixed(2)} %`)
+    if (m.bandwidth_hz < 16000) why.push(`대역 좁음 ${m.bandwidth_hz} Hz(16 kHz 미만 — 손실 원본 · 낮은 표본률)`)
+    if (m.lufs < -60) why.push('거의 무음')
+    if (m.stereo_r != null && m.stereo_r < 0) why.push(`좌우 위상 반전 r ${m.stereo_r}(모노로 합치면 사라짐)`)
+    if (m.dropout_s >= 2) why.push(`중간 끊김 ${m.dropout_s}초`)
+    const subLim = SUB_LOOSE.includes(rec.kind) ? 18 : 12
+    if (m.r_sub_db != null && (m.r_sub_db > subLim || (!SUB_LOOSE.includes(rec.kind) && m.r_sub_db > 6 && m.sub_sd_db > 6))) why.push(`바람 마이크 잡음(초저역 비 ${m.r_sub_db} dB · 흔들림 ${m.sub_sd_db} dB)`)
+    if (m.handling_events > 0) why.push(`손 잡음(저역만 튐 ${m.handling_events}번)`)
+    if (m.hum_db != null && (m.hum_db >= 10 || (m.hum_db >= 6 && m.hum_harm_db >= 6))) why.push(`전기 험 ${m.hum_f0} Hz +${m.hum_db} dB`)
+    if (m.rt60_s != null && m.rt60_s > (near ? 0.45 : 0.7)) why.push(`잔향 김 RT60 ${m.rt60_s}초`)
+    if (m.lib_tag) why.push('상용 라이브러리 · 권리 유보 흔적: ' + m.lib_tag)
+    if (sourceGrade(m) === 'C') why.push('원본 등급 C(손실 저음질)')
+  }
+  const s = rec.screen
+  if (s) {
+    if (s.speech > 0.05) why.push(`말소리 ${s.speech.toFixed(2)}`)
+    if (s.music > 0.05) why.push(`음악 ${s.music.toFixed(2)}`)
+    if (s.own_share < 0.3) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
+  }
+  /* 12-04 닫힌 쪽으로 실패: 통과는 받고 · 재고 · 기계 귀를 거치고 · 등급 A · B 일 때만(전엔 MIDI 파일이 측정 실패로 빈 채 통과함) */
+  if (final && !why.length) {
+    if (!(rec.download && /^[0-9a-f]{64}$/.test(rec.download.sha256 || ''))) why.push('원본을 받지 못함(통과 못 함)')
+    else if (!(m && m.duration != null)) why.push('측정 실패(통과 못 함): ' + ((m && m.why) || '측정값 없음').slice(0, 80))
+    else if (!(s && s.own_share != null)) why.push('기계 귀를 거치지 못함(통과 못 함)')
+    else if (!['A', 'B'].includes(sourceGrade(m))) why.push('원본 등급 모름(통과 못 함)')
+  }
+  return why
+}
+/* 원본 등급(12-04 엄격): A = 무손실 + 실제 대역 18 kHz 이상 / B = 무손실인데 대역 16 ~ 18 kHz(업샘플 의심) 또는 손실 스테레오 160 kbps · 모노 96 kbps 이상 + 대역 16 kHz 이상 / C = 그 밖(팩에 안 씀 · 제외) */
+export function sourceGrade(m) {
+  if (!m || m.duration == null) return 'unknown'
+  if (m.lossless && (m.bandwidth_hz || 0) >= 18000) return 'A'
+  if (m.lossless && (m.bandwidth_hz || 0) >= 16000) return 'B'
+  const need = (m.channels || 2) >= 2 ? 160 : 96 /* 12-04: 채널당 같은 품질선 — 스테레오 160k = 채널당 80k 인데 모노에 160k 를 요구하면 모노만 두 배 엄격(위키미디어 모노 Vorbis 110k · 대역 20 kHz 키보드 녹음이 C 로 빠짐) · 모노는 채널당 80 보다 엄격한 96 */
+  if ((m.bitrate_kbps || 0) >= need && (m.bandwidth_hz || 0) >= 16000) return 'B'
+  return 'C'
+}
+/* 제목 · 꼬리표 · 설명에서 장소 규모 · 거리 · 실내외 · 밀도 추정(T10 메타데이터 — 모르면 unknown) */
+export function guessMeta(rec) {
+  const t = `${rec.title || ''} ${(rec.tags || []).join(' ')} ${rec.description || ''}`.toLowerCase(), g = (v) => ({ v, src: 'guess' }), u = (why) => ({ v: 'unknown', src: why })
+  const inout = /indoor|inside|interior|room|kitchen|cafe|café|office|library|window|roof|tent|car interior/.test(t) ? g('indoor') : /outdoor|outside|forest|beach|field|park|street|garden|mountain|river|shore|meadow|jungle|lake/.test(t) ? g('outdoor') : u('제목 · 설명에 실내외 낱말 없음')
+  const distance = /close|close-up|closeup|near|contact|detail|macro|on the mic/.test(t) ? g('near') : /distant|far|faraway|background|in the distance|from afar/.test(t) ? g('far') : u('제목 · 설명에 거리 낱말 없음')
+  const scale = /huge|vast|stadium|valley|open sea|wide|big city|downtown/.test(t) ? g('large') : /small|tiny|cup|desk|room|kitchen|creek|brook/.test(t) ? g('small') : u('제목 · 설명에 규모 낱말 없음')
+  const density = /heavy|dense|busy|downpour|storm|crowded|rush|loud|strong/.test(t) ? g('dense') : /light|gentle|soft|sparse|calm|quiet|distant|occasional|drizzle/.test(t) ? g('sparse') : u('제목 · 설명에 밀도 낱말 없음')
+  return { inout, distance, scale, density }
+}
+/* 장부 v2 한 줄의 꼭 있어야 할 칸 — 빈 문자열 · null · undefined 면 빠진 칸 */
+export const LEDGER_KEYS = ['kind', 'id', 'title', 'creator', 'provider', 'landing', 'url', 'license', 'license_url', 'tier', 'page', 'download', 'measure', 'grade', 'meta', 'screen', 'excluded', 'checked_at']
+export function missingKeys(rec) {
+  const bad = []
+  for (const k of LEDGER_KEYS) { const v = rec[k]; if (v === undefined || v === null || v === '') bad.push(k) }
+  if (rec.page && rec.page.ok === false && !rec.page.why) bad.push('page.why')
+  if (rec.page && rec.page.ok && (!rec.page.sha256 || !rec.page.excerpt || !rec.page.at)) bad.push('page.sha256|excerpt|at')
+  if (rec.meta) for (const [k, o] of Object.entries(rec.meta)) if (!o || !o.v || !o.src) bad.push('meta.' + k)
+  return bad
+}
+/* 종류마다 고른 녹음이 T10 을 채우나: 원본 총길이 60초 이상 · 녹음 수 · 성격 다양성(실내외 · 거리 · 규모 · 밀도 값 종류 수) */
+export function kindCoverage(recs) {
+  const ok = recs.filter((r) => !r.excluded.length), sec = ok.reduce((a, r) => a + ((r.measure && r.measure.duration) || 0), 0)
+  const vars = ['inout', 'distance', 'scale', 'density'].map((k) => new Set(ok.map((r) => r.meta[k].v).filter((v) => v !== 'unknown')).size)
+  return { n: ok.length, sec: Math.round(sec), gradeA: ok.filter((r) => r.grade === 'A').length, stereo: ok.filter((r) => r.measure && r.measure.channels >= 2).length, variety: vars.reduce((a, b) => a + b, 0), ok60: sec >= 60, ok120: sec >= 120 } /* 12-04 엄격: 종류마다 통과 원본 120초 이상을 목표(외부 검토 — 45 ~ 90초 넘는 원본 · 반복 방지) */
+}
