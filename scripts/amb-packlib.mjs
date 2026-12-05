@@ -53,7 +53,7 @@ export function neighborTable(segs, { max = 8, min = 2 } = {}) { const t = {}
   segs.forEach((a, i) => { const c = segs.map((b, j) => [j, i === j ? Infinity : joinCost(a.state.e, b.state.s)]).filter(([, v]) => v < Infinity).sort((p, q) => p[1] - q[1] || p[0] - q[0]); const good = c.filter(([, v]) => v <= JOIN_OK); t[i] = (good.length >= min ? good : c.slice(0, min)).slice(0, max).map(([j, v]) => [j, v]) })
   return t }
 /* ⓐ-4 재생 묶음(앱이 받는 파일): 종류마다 구간 일부만 약 64초(HEURISTIC — 저사양 메모리: 48 kHz 스테레오 16비트 64초 = 약 12 MB · 전부 받으면 종류당 30 MB 넘음)
-   12-05 외부 검토 답 1(앱 docs/research/review/AMB_SUBSET_TRADEOFF_ANSWER_1_1205.md · 판정 SCENE_REAL_SYNTH 8-15): 원본 다양성보다 이음이 먼저(다른 녹음 사이 이음은 룸톤 · 음색이 튐 — 실측 키보드 원본 넷 섞으면 구간 여섯 중 셋이 좋은 이음 0)
+   12-05 외부 검토 제미나이 답(앱 docs/research/review/AMB_SUBSET_TRADEOFF_ANSWER_GEMINI_1205.md · 판정 SCENE_REAL_SYNTH 8-15): 원본 다양성보다 이음이 먼저(다른 녹음 사이 이음은 룸톤 · 음색이 튐 — 실측 키보드 원본 넷 섞으면 구간 여섯 중 셋이 좋은 이음 0)
    → 가장 긴 원본 하나에서만 고름(같으면 기계 귀 평균 · 이름 순) · 그 원본이 PLAY_ONE_MIN 초보다 짧으면 예전처럼 섞음(새 원본 +2)
    고르기(결정적): 기계 귀 점수가 가장 높은 구간에서 시작 → 이미 고른 구간과 이음 좋음(JOIN_OK 안 · 양쪽 방향)마다 +0.5 · 기계 귀 점수 → 가장 높은 것(같으면 앞 번호) · 합이 예산에 닿으면 멈춤 · 시간 순 */
 export const PLAY_SEC = 64, PLAY_ONE_MIN = 32 /* HEURISTIC — 한 원본이 이만큼 있으면 섞지 않음(구간 12 ~ 20초 두 개 이상) */
