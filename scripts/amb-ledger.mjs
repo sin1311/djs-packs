@@ -33,7 +33,7 @@ const Q = {
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms)), sha = (b) => createHash('sha256').update(b).digest('hex')
 let gap = 0 /* 12-04 첫 엄격 실행에서 위키미디어 받기 104개가 429 · 5xx 로 "다시 해도 실패" — 서버가 말한 만큼(Retry-After) 기다리고 · 받기 사이 간격을 늘림 */
-async function get(u, { json = false, bin = false, max = 160e6 } = {}) {
+async function get(u, { json = false, bin = false, max = 800e6 } = {}) { /* 12-04 160 MB → 800 MB: 긴 무손실 원본(키보드 771초 WAV 272 MB)을 크기 때문에 놓쳤음 · 측정은 앞 180초만이라 메모리는 그대로 */
   let last = ''
   for (let k = 0; k < 5; k++) {
     try { if (bin && gap) await sleep(gap)
@@ -69,7 +69,7 @@ for (const q of FILE ? [] : Q[KIND].slice(0, 4)) {
 }
 async function iaFile(id) { /* 무손실(flac · wav · aiff) 먼저 · 160 MB 이하 */
   const md = await get(`https://archive.org/metadata/${id}`, { json: true }); if (md.err) return { err: md.err }
-  const fs = (md.v.files || []).filter((f) => +f.size <= 160e6 && /flac|wav|aiff|ogg|mp3/i.test(f.format || ''))
+  const fs = (md.v.files || []).filter((f) => +f.size <= 800e6 && /flac|wav|aiff|ogg|mp3/i.test(f.format || ''))
   const pick = fs.find((f) => /flac|wav|aiff/i.test(f.format)) || fs.find((f) => /ogg/i.test(f.format)) || fs.find((f) => /mp3/i.test(f.format))
   return pick ? { url: `https://archive.org/download/${id}/${pick.name.split('/').map(encodeURIComponent).join('/')}`, file: pick.name, format: pick.format, files: fs.length } : { err: '오디오 파일 없음' }
 }
