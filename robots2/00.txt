@@ -1,0 +1,62 @@
+https://bigsoundbank.com/robots.txt
+
+# Robots.txt optimisé pour bigsoundbank.com
+# Stratégie IA : les fichiers audio sont hors d'atteinte (Disallow: /UPLOAD/
+# s'applique à tous les robots, IA comprises). Le contenu des pages et la
+# boutique restent ouverts : on veut être trouvé, cité et visité.
+# Le détail de cette politique est expliqué aux IA dans /ai.txt (voir ai.php).
+# Dernière mise à jour: 2026-04-16
+
+# Configuration par défaut pour tous les robots
+# ATTENTION : une ligne Disallow bloque TOUT ce qui commence par ce texte.
+# « Disallow: /test » bloquait aussi /testsetavis/ (20 pages pourtant listées
+# dans le sitemap). Toujours écrire le chemin complet d'un fichier.
+User-agent: *
+Disallow: /contact
+Disallow: /errors/
+Disallow: /gestion/
+Disallow: /mentions
+Disallow: /mentions-legales
+Disallow: /legal-notice
+Disallow: /test.php
+Disallow: /test.html
+Disallow: /UPLOAD/
+Disallow: /modules/
+Disallow: /admin/
+Disallow: /widgets/
+
+# Autoriser Google AdSense
+User-agent: Mediapartners-Google
+Disallow:
+
+# Autoriser Google Images
+User-agent: Googlebot-Image
+Allow: /
+
+# Autoriser Google News
+User-agent: Googlebot-News
+Allow: /
+
+# Bloquer uniquement les robots parasites (low-value crawlers)
+# Ahrefs, Semrush, Cocolyze et Majestic sont autorisés : utiles pour analyser
+# son propre SEO et permettre l'analyse des backlinks par des tiers (outreach).
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: Exabot
+Disallow: /
+
+User-agent: MauiBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+# Sitemaps
+Sitemap: https://bigsoundbank.com/sitemap.xml
+Sitemap: https://bigsoundbank.com/sitemap_bsb.xml
+Sitemap: https://bigsoundbank.com/sitemap_boutique_bsb.xml
+Sitemap: https://bigsoundbank.com/sitemap_news_bsb.xml

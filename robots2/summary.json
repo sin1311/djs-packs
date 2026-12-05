@@ -1,0 +1,28 @@
+[
+ {
+  "url": "https://bigsoundbank.com/robots.txt",
+  "status": 200,
+  "final": "https://bigsoundbank.com/robots.txt",
+  "type": "text/plain; charset=UTF-8",
+  "length": null,
+  "text_len": 1709
+ },
+ {
+  "url": "https://www.nps.gov/robots.txt",
+  "status": 200,
+  "final": "https://www.nps.gov/robots.txt",
+  "type": "text/plain",
+  "length": "178",
+  "text_len": 178
+ },
+ {
+  "url": "https://bigsoundbank.com/search?q=wind",
+  "status": 200,
+  "final": "https://bigsoundbank.com/search?q=wind",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "43 Free Wind Sound Effects — Download WAV & MP3",
+  "links": 89,
+  "text_len": 9361
+ }
+]
