@@ -42,6 +42,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   if (/^\d{3,7}(?:__?| )[a-z0-9][\w.-]*(?:__?| )\S/i.test(rec.title || '') && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — 제목이 프리사운드 받은 파일 이름 꼴(번호 · 올린 이 · 이름) · 올린 이가 녹음한 사람인지 확인 전엔 보류')
   if (/pixabay|mixkit|zapsplat|soundsnap|epidemic sound|envato|audiojungle|storyblocks/i.test(prov)) why.push('안 쓰는 출처의 사본(픽사베이 · 믹스킷 등 — 단독 재배포 금지 약관)')
   if (/sunset editorial|usc cinema|sound ideas|hollywood edge|bbc sound effects|sonniss|boom library|pro sound effects/i.test(prov)) why.push('효과음 라이브러리 사본(권리 사슬 불명)')
+  if (rec.human && rec.human.rights_ok === false) why.push('사람 확인: 권리 안 됨 — ' + String(rec.human.evidence || '').slice(0, 80))
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
   if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')
   const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`

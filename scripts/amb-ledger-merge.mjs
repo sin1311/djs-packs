@@ -2,9 +2,11 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import * as RU from './amb-rules.mjs'
+const HU = (() => { try { return JSON.parse(readFileSync(new URL('./amb-human.json', import.meta.url), 'utf8')).records || {} } catch { return {} } })() /* 12-05 사람 권리 확인 기록 */
 const D = process.argv[2] || 'ledger', P = process.argv[3] /* 앞 장부 폴더(있으면 이번 검색에서 빠진 옛 후보를 이어 실음) */, kinds = {}, rows = []
 for (const k of RU.KINDS) { const f = join(D, k + '.json'); if (!existsSync(f)) { rows.push(`| ${k} | 없음(작업 실패) | | | | | | |`); continue } const j = JSON.parse(readFileSync(f, 'utf8')); kinds[k] = j
   const pf = P && join(P, k + '.json'); if (pf && existsSync(pf)) { const pj = JSON.parse(readFileSync(pf, 'utf8')), ids = new Set(j.recs.map((r) => r.id)), shas = new Set(j.recs.map((r) => r.download && r.download.sha256).filter((h) => /^[0-9a-f]{64}$/.test(h || ''))); let carried = 0; for (const r of pj.recs) if (!ids.has(r.id) && !(r.download && shas.has(r.download.sha256))) { j.recs.push({ ...r, carried_from: r.carried_from || pj.made }); carried++ } j.carried = carried } /* 12-04 인터넷 아카이브 검색이 실행마다 달라 새 항목 하나를 잃음 — 한 번 본 후보는 장부에서 사라지지 않게 */
+  for (const r of j.recs) if (HU[r.id]) r.human = HU[r.id]
   for (const r of j.recs) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && !r.download.same_as) { const keep = r.excluded.filter((w) => /^받기 실패|^같은 원본/.test(w)); r.excluded = [...keep, ...RU.exclude(r)] } /* 12-04 받은 원본은 지금 규칙으로 다시 판정(규칙을 고치면 옛 장부에도 바로 적용 · 닫힌 쪽 실패) */
   const ok = j.recs.filter((r) => !r.excluded.length), why = {}; for (const r of j.recs) for (const w of r.excluded.slice(0, 1)) { const key = w.replace(/[\d.]+.*$/, '').trim(); why[key] = (why[key] || 0) + 1 }
   const cv = RU.kindCoverage(j.recs.filter((r) => r.measure && r.measure.duration))

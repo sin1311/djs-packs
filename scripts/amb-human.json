@@ -1,0 +1,10 @@
+{
+  "format": "djs-amb-human/1",
+  "note": "사람 권리 확인 기록(녹음 팩 v3 ⓐ-2). 장부를 합칠 때 같은 id 원본에 rec.human 으로 붙고 지금 규칙으로 다시 판정함. rights_ok=true 면 보류(인터넷 아카이브 · 프리사운드 이름 꼴)가 풀리고, false 면 제외. 개인 정보는 적지 않음.",
+  "records": {
+    "ia-img-20200518-0500324": { "rights_ok": true, "at": "2026-12-05", "who": "사용자 결정(권장안)", "evidence": "작성자 Tobiáš Potočný = 올린 계정 Tobias Potocny · CC0 1.0 · 녹음 장소 · 시각 설명(페이지 사본 pages/ia-img-20200518-0500324.html.gz)" },
+    "ia-grills-diferents-collserola": { "rights_ok": true, "at": "2026-12-05", "who": "사용자 확인", "evidence": "작성자 Albert Murillo · 올린 계정 Espacio Sonante 소개에 'Vinculado al blog [espacio sonante] de Albert Murillo'(사용자가 계정 페이지 확인) · CC0 1.0 · 1인칭 녹음 설명" },
+    "wm-117675662": { "rights_ok": true, "at": "2026-12-05", "who": "사용자 결정(권장안)", "evidence": "원작자 Dustin_Davis 가 프리사운드 399603 에 CC0 로 올림 · 위키미디어 공용 사본(옮긴 이 Victorgrigas) 페이지에 출처 · CC0 · 'Recorded on a Rode Nt1. No edits.' · 우리는 프리사운드에서 받지 않고 위키미디어 사본을 씀(CC0 는 사본에서도 유효)" },
+    "ia-4thStreetBridge": { "rights_ok": false, "at": "2026-12-05", "who": "사용자 결정(권장안)", "evidence": "효과음 회사 계정(FreeToUseSounds)이 2017년 녹음에 Public Domain Mark 1.0 — PDM 은 권리 포기(CC0)가 아님 · 회사 사이트 약관 불명" }
+  }
+}
