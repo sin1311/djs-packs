@@ -1,0 +1,46 @@
+// 녹음 팩 v3 ⓐ-3 팩 공장 순수 함수 시험: node scripts/amb-packlib.test.mjs
+import * as P from './amb-packlib.mjs'
+let pass = 0, fail = 0; const ok = (n, c, x = '') => { c ? pass++ : fail++; console.log((c ? 'PASS ' : 'FAIL ') + n + (x !== '' ? '  → ' + x : '')) }
+const SR = 48000, rnd = (s) => () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296 - 0.5 }
+const noise = (sec, g = 0.1, seed = 1) => { const r = rnd(seed), x = new Float32Array(sec * SR); for (let i = 0; i < x.length; i++) x[i] = r() * 2 * g; return x }
+const tone = (sec, f, g = 0.3) => Float32Array.from({ length: sec * SR }, (_, i) => g * Math.sin((2 * Math.PI * f * i) / SR))
+/* 상태 */
+const a = P.stats([tone(1, 1000)], SR, 0, SR), b = P.stats([tone(1, 8000)], SR, 0, SR), n1 = noise(1), st = P.stats([n1, n1.map((v) => -v)], SR, 0, SR), st2 = P.stats([n1, n1], SR, 0, SR)
+ok('상태: 1 kHz 소리 중심 ≈ 1 kHz · 8 kHz 는 높은 띠 · 크기 · 좌우 상관(같음 1 · 반전 −1) · 모노는 상관 없음', Math.abs(a.centroid_hz - 1000) < 120 && b.b3_db[2] > -1 && Math.abs(a.rms_db - (20 * Math.log10(0.3 / Math.SQRT2))) < 0.3 && st.lr_corr < -0.99 && st2.lr_corr > 0.99 && a.lr_corr === null, JSON.stringify(a))
+/* 사건 밀도 · 골 */
+const clicks = new Float32Array(4 * SR).fill(0.001); for (let t = 0.25; t < 4; t += 0.5) for (let i = 0; i < 480; i++) clicks[Math.round(t * SR) + i] = 0.5
+const e = P.env10(clicks, SR)
+ok('사건 밀도: 0.5초마다 딸깍 → 초당 2 · 조용한 바닥은 0', Math.abs(P.eventsPerSec(e, 0, e.length) - 2) < 0.3 && P.eventsPerSec(P.env10(noise(2, 0.05), SR), 0, 200) < 1, P.eventsPerSec(e, 0, e.length))
+const wav = Float32Array.from({ length: 10 * SR }, (_, i) => (0.05 + 0.45 * (0.5 + 0.5 * Math.sin((2 * Math.PI * i) / (4 * SR)))) * Math.sin(i * 0.37))
+const tr = P.troughNear(P.env10(wav, SR), SR, 5 * SR, 2) / SR
+ok('골 찾기: 4초 주기 파도 꼴에서 5초 근처 가장 조용한 곳 = 7초(±2초 안 · 사인 골 3 · 7초)', Math.abs(tr - 7) < 0.15 || Math.abs(tr - 3) < 0.15, tr)
+/* 창 점수 · 고르기 */
+ok('창 점수: 말소리 · 음악 창 하나라도 · 그 종류 50 % 미만 · 넘침 · 무음이면 못 씀 · 중간 크기에 가까울수록 높음', P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -6, rms_db: -30 }, -30).ok && !P.winScore({ own: 0.9, speech: 0.02, music: 0, peak_db: -6, rms_db: -30 }, -30).ok && !P.winScore({ own: 0.4, speech: 0, music: 0, peak_db: -6, rms_db: -30 }, -30).ok && !P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -0.1, rms_db: -30 }, -30).ok && P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -6, rms_db: -30 }, -30).score > P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -6, rms_db: -42 }, -30).score)
+const W = Array.from({ length: 20 }, (_, k) => ({ i: k * 8 * SR, ok: k !== 3, score: k === 3 ? 9 : 1 - k / 100 }))
+const pk = P.pickSegments(W, 16 * SR, SR, 64)
+ok('구간 고르기: 예산 64초 = 16초 구간 4개 · 못 쓰는 창 안 고름 · 서로 1.5 구간 이상 떨어짐 · 시간 순', pk.length === 4 && !pk.some((w) => w.i === 3 * 8 * SR) && pk.every((w, j) => !j || w.i - pk[j - 1].i >= 24 * SR), pk.map((w) => w.i / SR).join(','))
+const al = P.allocate([{ grade: 'A', availSec: 500 }, { grade: 'B', availSec: 500 }, { grade: 'B', availSec: 20 }], 120)
+ok('예산 나누기: A 는 B 의 두 배 무게 · 쓸 수 있는 길이를 넘지 않고 남는 몫은 다른 원본에 · 합 = 120', al[2] <= 20 && al[0] > al[1] && al.reduce((x, y) => x + y, 0) === 120, al.join(','))
+/* 이웃 표 · 조각 */
+const S = (rms, cen) => ({ rms_db: rms, centroid_hz: cen, b3_db: [-10, -3, -8], lr_corr: 0.3, bal_db: 0, events_per_s: 1 })
+const segs = [{ t0: 0, len: 16, src: 'a', state: { s: S(-30, 2000), e: S(-30, 2000) } }, { t0: 16, len: 16, src: 'a', state: { s: S(-31, 2100), e: S(-31, 2100) } }, { t0: 32, len: 16, src: 'b', state: { s: S(-12, 6000), e: S(-12, 6000) } }]
+const nt = P.neighborTable(segs)
+ok('이웃 표: 크기 · 밝기가 비슷한 구간끼리 먼저 · 자기 자신 없음 · 최소 2개(먼 것도 비용과 함께)', nt[0][0][0] === 1 && nt[0].every(([j]) => j !== 0) && nt[2].length === 2 && P.joinCost(S(-30, 2000), S(-30, 2000)) === 0 && P.joinCost(S(-30, 2000), S(-12, 6000)) > P.JOIN_OK, JSON.stringify(nt))
+const gr = P.grainsFrom(segs)
+ok('지금 엔진용 조각: 16개까지 · 2.6초 · 구간 경계를 넘지 않음 · 구간마다 고르게', gr.length === 16 && gr.every((g) => { const s = segs[g.seg]; return g.len === 2.6 && g.t0 >= s.t0 && g.t0 + g.len <= s.t0 + s.len + 1e-6 }) && (() => { const c = [0, 1, 2].map((i) => gr.filter((g) => g.seg === i).length); return Math.max(...c) - Math.min(...c) <= 1 })(), gr.length)
+/* 대역 · 스펙트럼 거리 · 격자 */
+const wn = noise(2, 0.2, 7), lp = new Float32Array(wn.length); { let y = 0; for (let i = 0; i < wn.length; i++) { y += 0.15 * (wn[i] - y); lp[i] = y } }
+const spW = P.avgSpec(wn, 0, wn.length), spL = P.avgSpec(lp, 0, lp.length)
+ok('대역 · 거리: 흰 잡음 대역 24 kHz 근처 · 같은 소리 거리 0 · 저역 통과는 거리 큼', P.bandwidth(spW, SR) >= 23000 && P.lsd(spW, spW, SR) === 0 && P.lsd(spW, spL, SR) > 6, P.bandwidth(spW, SR) + ' / ' + P.lsd(spW, spL, SR))
+const g = P.gridChoose([{ kbps: 64, lsd_db: 2.1, bw_hz: 12000 }, { kbps: 96, lsd_db: 1.0, bw_hz: 20000 }, { kbps: 128, lsd_db: 0.5, bw_hz: 20000 }, { kbps: 160, lsd_db: 0.3, bw_hz: 20000 }], 20000)
+ok('격자 고르기(두 단): 기본 = 1.2 dB 안 + 대역 유지 중 가장 낮은 96 · 고품질 = 0.6 dB 안 128 · 다 못 넘으면 가장 높은 것', g.std === 96 && g.hq === 128 && P.gridChoose([{ kbps: 32, lsd_db: 3, bw_hz: 8000 }, { kbps: 48, lsd_db: 2, bw_hz: 9000 }], 20000).std === 48, JSON.stringify(g))
+/* 권리 근거 · 검사 */
+const nps = P.rightsBasis({ license: 'pd', provider: 'nps_gov', license_url: 'https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm', title: 'Dawn Chorus', creator: 'NPS/Neal Herbert' })
+ok('권리 근거: CC0 · PDM 공식 주소 · NPS 는 미국 정부 저작물 + "National Park Service" 크레딧 · BY 는 크레딧 필수 · 모르는 것 · NC 는 null', P.rightsBasis({ license: 'cc0' }).basis === 'cc0' && P.rightsBasis({ license: 'pdm' }).license_url.includes('publicdomain/mark') && nps.basis === 'us-gov-pd' && nps.credit_requested === 'National Park Service' && P.rightsBasis({ license: 'by', license_version: '4.0', license_url: 'https://creativecommons.org/licenses/by/4.0/', title: 't', creator: 'c', landing: 'l' }).credit_required && P.rightsBasis({ license: 'by-nc' }) === null && P.rightsBasis({ license: 'pd', provider: 'internet_archive', license_url: 'x' }) === null)
+const src = (id, basis = 'cc0') => ({ id, basis, orig_sha256: 'a'.repeat(64) })
+const M = { format: 'djs-amb/2', kinds: { stream: { file: 'stream.ogg', sha256: 'b'.repeat(64), channels: 2, grains: [{ t0: 0, len: 2.6 }], segments: [{ src: 'x' }], sources: [src('x')] } } }
+const bad = JSON.parse(JSON.stringify(M)); bad.kinds.stream.sources[0].basis = 'by'
+const bad2 = JSON.parse(JSON.stringify(M)); bad2.kinds.stream.segments[0].src = 'y'
+ok('매니페스트 v2 검사: 통과 · BY 인데 크레딧 없음 · 구간 출처가 출처 목록에 없음 · 형식 v1 · 모르는 종류 → 거절', P.checkPack(M, ['stream']).ok && !P.checkPack(bad).ok && !P.checkPack(bad2).ok && !P.checkPack({ ...M, format: 'djs-amb/1' }).ok && !P.checkPack(M, ['rain']).ok, P.checkPack(M).bad.join())
+ok('설정: 근접 = 키보드 · 종이 · 찻잔(모노) · 파도 · 천둥은 골에서 · 구간 8 ~ 25초 · 예산 120 / 240 · 팩 안 −26 LUFS · −2 dBTP', P.NEAR.join() === 'typing,paper,cups' && P.EVENTY.includes('waves') && Object.values(P.SEG).every((s) => s >= 8 && s <= 25) && P.BUDGET.target === 120 && P.PACK_LUFS === -26 && P.PACK_TP === -2)
+console.log(`\n${pass} PASS / ${fail} FAIL`); process.exit(fail ? 1 : 0)

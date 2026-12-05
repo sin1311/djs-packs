@@ -1,0 +1,40 @@
+# 녹음 팩 v3 ⓐ-3 팩 공장(사람/클로드가 시작): 장부(amb-v3-ledger)에서 통과한 원본만 → 팩 v3(djs-amb/2) → amb-v3 가지의 amb3/ (강제 덮어쓰기 안 함 — 앱이 커밋을 고정해 받으므로 옛 커밋을 지키려고 위에 쌓음)
+name: amb-pack
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: models, path: models, sparse-checkout: "yamnet.onnx\nyamnet-classes.json", sparse-checkout-cone-mode: false }
+      - uses: actions/checkout@v4
+        with: { ref: amb-v3-ledger, path: ledger }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: 도구
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          npm i --no-save --ignore-scripts onnxruntime-node@1.20.1
+      - name: 시험
+        run: node scripts/amb-rules.test.mjs && node scripts/amb-packlib.test.mjs
+      - name: 사람이 받은 원본(릴리스 amb-manual)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: mkdir -p amb-manual && (gh release download amb-manual -R "${{ github.repository }}" -D amb-manual -p '*.flac' -p '*.wav' -p '*.aif*' --clobber || echo '릴리스 없음 · 건너뜀')
+      - name: 팩 만들기
+        run: LEDGER_COMMIT="$(git -C ledger rev-parse HEAD)" node --max-old-space-size=6144 scripts/amb-pack.mjs ledger out
+      - name: 올리기(amb-v3 · 위에 쌓음)
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$U" amb-v3 >/dev/null; then git clone -q -b amb-v3 "$U" pub; else git init -q -b amb-v3 pub; fi
+          rm -rf pub/amb3 && mkdir -p pub/amb3 && cp -r out/. pub/amb3/
+          cd pub && git add -A && git commit -q -m "장면 소리 팩 v3 (djs-amb/2 · 녹음 팩 v3 ⓐ-3)" && git push -q "$U" amb-v3 && git log -1 --format='팩 커밋 %H'
+          sha256sum amb3/manifest.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: amb-pack, path: out, if-no-files-found: warn }
