@@ -14,11 +14,11 @@
  "kinds": {
   "birds": {
    "file": "birds.ogg",
-   "sha256": "999975a66b137145d3f8c7f0e961833953f1b6bc6f07ab10c9cc7c6d41b17ada",
+   "sha256": "c17d80610af5693929d5c31a52cdcb7445f17df858405fe820f6769d9ca31700",
    "bytes": 1143684,
    "kbps": 64,
    "file_hq": "birds.hq.ogg",
-   "sha256_hq": "4a95981b16f2bb24e66df488610602f1c53c476510ba23a4ed251135dcc72081",
+   "sha256_hq": "9a7f4e01c59bf605b1cbf9d438feaa4f34da412606d719add418b6a8e2c760b8",
    "bytes_hq": 1705840,
    "kbps_hq": 96,
    "channels": 2,
@@ -414,12 +414,12 @@
     ],
     "3": [
      [
-      4,
-      2.116
-     ],
-     [
       6,
       2.811
+     ],
+     [
+      7,
+      4.366
      ]
     ],
     "4": [
@@ -438,8 +438,8 @@
       1.36
      ],
      [
-      4,
-      1.373
+      6,
+      2.81
      ]
     ],
     "6": [
@@ -448,8 +448,8 @@
       2.021
      ],
      [
-      4,
-      2.481
+      7,
+      3.633
      ]
     ],
     "7": [
@@ -583,8 +583,8 @@
    ],
    "play": {
     "file": "birds.play.ogg",
-    "sha256": "9b90219aeffb39e42f9c7a6317cc206235cc45ed9dc9ed2f6d5a1909d0137a4c",
-    "bytes": 468445,
+    "sha256": "b3a589790f064d8f972ea2d4543cee4529e16c35818e2f231e0cee15efa7733d",
+    "bytes": 468447,
     "kbps": 64,
     "sec": 64,
     "segs": [
@@ -663,12 +663,12 @@
   },
   "stream": {
    "file": "stream.ogg",
-   "sha256": "6dc785f23885f1bedb2e94b8329be2b584983e3c1f184c6880468c621e951c80",
+   "sha256": "1b4ceabe0f66528a141621e7993b60488cc979f47fe021d358dff6f6178f7112",
    "bytes": 1027978,
    "kbps": 64,
    "file_hq": "stream.hq.ogg",
-   "sha256_hq": "47b6f02e36e0e72a8a8f7b2708db0d70165b6d34beb2639c297d5bb1d28c30d6",
-   "bytes_hq": 2796006,
+   "sha256_hq": "7751e5c28f57d3b21fd4600cbd14745209dd551a51808724f3e5c247da1a2850",
+   "bytes_hq": 2796007,
    "kbps_hq": 160,
    "channels": 2,
    "near": false,
@@ -1078,22 +1078,6 @@
     ],
     "1": [
      [
-      9,
-      1.21
-     ],
-     [
-      7,
-      1.289
-     ],
-     [
-      10,
-      1.405
-     ],
-     [
-      6,
-      1.446
-     ],
-     [
       4,
       1.447
      ],
@@ -1108,39 +1092,15 @@
       0.674
      ],
      [
-      10,
-      0.679
-     ],
-     [
       4,
       0.728
      ],
      [
-      5,
-      0.889
-     ],
-     [
-      7,
-      0.995
-     ],
-     [
-      8,
-      0.995
-     ],
-     [
       3,
       1.116
-     ],
-     [
-      6,
-      1.473
      ]
     ],
     "3": [
-     [
-      10,
-      0.202
-     ],
      [
       4,
       0.46
@@ -1148,48 +1108,12 @@
      [
       1,
       0.6
-     ],
-     [
-      5,
-      0.886
-     ],
-     [
-      8,
-      0.943
-     ],
-     [
-      7,
-      0.988
      ]
     ],
     "4": [
      [
-      7,
-      0.409
-     ],
-     [
-      9,
-      0.986
-     ],
-     [
-      5,
-      1.033
-     ],
-     [
-      6,
-      1.044
-     ],
-     [
       3,
       1.204
-     ],
-     [
-      8,
-      1.247
-     ],
-     [
-      10,
-      1.44
      ],
      [
       2,
@@ -1445,7 +1369,7 @@
    ],
    "play": {
     "file": "stream.play.ogg",
-    "sha256": "bd2095cb4ca7430796ac976d7904321fda6e6004fd5bc36caad115b005c0c1a4",
+    "sha256": "11d514f7a795bfcc0fbd165f927e85456ab3419ac0a6bda6763ffd990ca954e0",
     "bytes": 380323,
     "kbps": 64,
     "sec": 64,
@@ -1521,12 +1445,12 @@
   },
   "fire": {
    "file": "fire.ogg",
-   "sha256": "59bba8c99ebc8a84786164f80ad3114e00f10a9f8a22f8efdfc5a35059d31c19",
-   "bytes": 516582,
+   "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
+   "bytes": 516584,
    "kbps": 128,
    "file_hq": "fire.hq.ogg",
-   "sha256_hq": "4423086558cf934719f1754a0315229729e429f589f040cbc627c261f451ca81",
-   "bytes_hq": 650403,
+   "sha256_hq": "351c08dae82c03f2207d677f639cdf1d3ac994e18d773d89a1bc383cbde11fb0",
+   "bytes_hq": 650407,
    "kbps_hq": 160,
    "channels": 2,
    "near": false,
@@ -1698,8 +1622,8 @@
    ],
    "play": {
     "file": "fire.play.ogg",
-    "sha256": "59bba8c99ebc8a84786164f80ad3114e00f10a9f8a22f8efdfc5a35059d31c19",
-    "bytes": 516582,
+    "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
+    "bytes": 516584,
     "kbps": 128,
     "sec": 32.87,
     "segs": [
@@ -1743,11 +1667,11 @@
   },
   "insects": {
    "file": "insects.ogg",
-   "sha256": "a57b6b448b785db2f10847b95776e9d9516c892a327fb1ccfc7d02eb61a713a8",
+   "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
    "bytes": 776254,
    "kbps": 128,
    "file_hq": "insects.hq.ogg",
-   "sha256_hq": "e870ec8f8cfe3df420b16acef7e2ae6da62e546cba4a68a89f2cd89973fc9595",
+   "sha256_hq": "9c7cc211076137e24235697ce93b2617c12f3978d2158de892080ea505e5060c",
    "bytes_hq": 947532,
    "kbps_hq": 160,
    "channels": 2,
@@ -2042,7 +1966,7 @@
    ],
    "play": {
     "file": "insects.play.ogg",
-    "sha256": "a57b6b448b785db2f10847b95776e9d9516c892a327fb1ccfc7d02eb61a713a8",
+    "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
     "bytes": 776254,
     "kbps": 128,
     "sec": 64,
@@ -2099,11 +2023,11 @@
   },
   "typing": {
    "file": "typing.ogg",
-   "sha256": "112bed4e8b6969390130e3b66e0c23ad11b1272dd140d18a5d120459c807c67b",
+   "sha256": "6f26b7a4358197e76462ee84083f3b7e7eb6e4c049bc0fcb1049175e67dc0169",
    "bytes": 681923,
    "kbps": 32,
    "file_hq": "typing.hq.ogg",
-   "sha256_hq": "0c5219904ba3f1c514ccb6ade45d82133d40ce6a1c8d5bd71c41bf43a056cade",
+   "sha256_hq": "db7fe5d934a1b96f5244bb6c0c5c57754abbdd44e53e8760c361a048f53b9ca5",
    "bytes_hq": 1060607,
    "kbps_hq": 48,
    "channels": 1,
@@ -2578,8 +2502,8 @@
       2.004
      ],
      [
-      7,
-      2.539
+      3,
+      3.622
      ]
     ],
     "1": [
@@ -2588,8 +2512,8 @@
       1.437
      ],
      [
-      7,
-      2.391
+      0,
+      2.571
      ]
     ],
     "2": [
@@ -2614,12 +2538,12 @@
     ],
     "4": [
      [
-      10,
-      13.704
+      0,
+      15.273
      ],
      [
-      6,
-      14.57
+      3,
+      18.152
      ]
     ],
     "5": [
@@ -2803,7 +2727,7 @@
    ],
    "play": {
     "file": "typing.play.ogg",
-    "sha256": "f140e58156334b0ded4bbc7b4369ed1ee0c544aac0ba7179dba44c53bcfb2c13",
+    "sha256": "d2b9d67fabb4c504172acbfac0df181694a7501193e86653e990acbbdae0ccf3",
     "bytes": 288020,
     "kbps": 32,
     "sec": 68.6,
