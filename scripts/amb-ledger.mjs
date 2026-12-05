@@ -142,7 +142,7 @@ function measure(f, probe) {
     for (let i = 0; i + L2 <= E.length; i += 8) { if (E[i] < floor + 20) continue; let em = 0; for (let j = 0; j < L2; j++) em += E[i + j] / L2; let sxy = 0, sxx = 0, syy = 0; for (let j = 0; j < L2; j++) { const dt = tt[j] - tm, de = E[i + j] - em; sxy += dt * de; sxx += dt * dt; syy += de * de } const slope = sxy / sxx, r2 = (sxy * sxy) / (sxx * syy + 1e-30); if (slope < 0 && r2 >= 0.9) sl.push(slope) }
     if (sl.length >= 20) rt60 = +(-60 / pct(sl, 0.1)).toFixed(2) }
   /* 메타데이터 흔적(상용 효과음 라이브러리 · 권리 유보 문구) */
-  const tags = JSON.stringify({ ...(probe.format.tags || {}), ...(st.tags || {}) }), lib = (tags.match(/BBC|Sound Ideas|Hollywood Edge|Pro Sound Effects|Boom Library|Sonniss|Soundsnap|Zapsplat|Epidemic|All Rights Reserved/i) || [''])[0]
+  const tags = JSON.stringify({ ...(probe.format.tags || {}), ...(st.tags || {}) }), lib = RU.libTag({ ...(probe.format.tags || {}), ...(st.tags || {}) })
   const lu = spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-t', '180', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }), I = +((lu.stderr || '').match(/I:\s+(-?[\d.]+) LUFS\s*\n\s*Threshold/) || [])[1]
   const codec = st.codec_name || 'unknown', lossless = /^(pcm_|flac|alac|wavpack|ape|tta)/.test(codec)
   return { codec, sr: srO, channels: ch, bitrate_kbps: Math.round((+st.bit_rate || +probe.format.bit_rate || 0) / 1000), duration: +(+probe.format.duration || 0).toFixed(1), lossless, peak_dbfs: +(20 * Math.log10(pk + 1e-9)).toFixed(1), clip_ratio: +(cl / Math.max(1, x.length)).toFixed(5), bandwidth_hz: bw, lufs: Number.isFinite(I) ? I : -99,
@@ -155,7 +155,7 @@ const recs = [], W = join(OUT, 'work'); mkdirSync(W, { recursive: true }); mkdir
 const order = cands.map((c, i) => [c, (c.via === 'openverse' ? 1 : 0) + (RU.licenseTier(c.license) === 1 ? 0 : 2) + i / 1000]).sort((a, b) => a[1] - b[1]).map(([c]) => c) /* 위키미디어 · 인터넷 아카이브(원본 파일) · CC0 먼저 */
 const BUDGET = +(process.env.BUDGET_MIN || 58) * 60000; let unseen = 0, unseenMax = 0 /* 12-04 시냇물 후보 141개로 70분 시간 끝에 걸려 결과를 잃음 — 예산이 끝나면 지금까지를 적고 멈춤 */
 const later = [], PREV = process.env.PREV_LEDGER, done = new Set(); let resumed = 0 /* 12-04 이어 하기: 앞 장부에서 이미 받아 잰 후보는 건너뜀(합칠 때 앞 장부에서 이어 실고 지금 규칙으로 다시 판정) — 상한에 걸린 종류를 처음부터 다시 받지 않게 */
-if (PREV && existsSync(PREV)) { try { for (const r of JSON.parse(readFileSync(PREV, 'utf8')).recs || []) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && r.measure && r.measure.duration != null) done.add(r.id) } catch (e) { console.log('앞 장부 못 읽음', String(e).slice(0, 80)) } console.log(KIND, '앞 장부에서 받아 잰 후보', done.size) }
+if (PREV && existsSync(PREV)) { try { for (const r of JSON.parse(readFileSync(PREV, 'utf8')).recs || []) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && r.measure && r.measure.duration != null && !r.measure.lib_tag) done.add(r.id) } /* 12-05 옛 라이브러리 흔적 검출(16진 ID 속 "bbc")에 걸린 원본은 다시 받아 잼 */ catch (e) { console.log('앞 장부 못 읽음', String(e).slice(0, 80)) } console.log(KIND, '앞 장부에서 받아 잰 후보', done.size) }
 for (const c of order) {
   if (done.has(c.id)) { resumed++; continue }
   if (Date.now() - T0 > BUDGET) { unseen++; continue }

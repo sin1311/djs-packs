@@ -52,6 +52,9 @@ export function npsBlocks(html) {
 }
 export const npsCreditOk = (c) => /^NPS(?:\s*\/\s*[A-Za-z][A-Za-z .'-]{1,40})?$/.test(String(c || '').trim()) /* "NPS" · "NPS/Neal Herbert" 만 — "NPS & MSU Acoustic Atlas" 같은 공동 · 외부 크레딧은 사람 확인 */
 export const npsStatementOk = (text) => /recorded in the park and are in the public domain|files are in the public domain/i.test(untag(text))
+/* 상용 라이브러리 · 권리 유보 흔적(파일 메타데이터) — 12-05: 옛 검사는 꼬리표 전체에서 대소문자 무시로 찾아 XMP 의 16진 ID(…3bbc4…)를 BBC 로 봄(21개 오탐 · NPS 산불 녹음 하나가 이것만으로 빠짐) → XMP · 바이너리(priv) 칸은 빼고 낱말 경계로 */
+export const libTagText = (t) => (String(t || '').match(/\b(BBC|Sound Ideas|Hollywood Edge|Pro Sound Effects|Boom Library|Sonniss|Soundsnap|Zapsplat|Epidemic Sound|All Rights Reserved)\b/i) || [''])[0]
+export function libTag(tags) { return libTagText(Object.entries(tags || {}).filter(([k]) => !/priv|xmp/i.test(k)).map(([, v]) => String(v)).join(' | ')) }
 const BANNED_PROVIDER = /bbc|sonniss|pixabay|zapsplat|soundsnap|epidemic/i
 const MUSIC_WORDS = /\b(music|song|loop|beat|melod|piano|guitar|synth|drum|sing|vocal|voice|speech|talk|narrat|podcast|radio|tv|announc|chant|choir|crowd|applause|concert)\w*/i
 /* 제외 규칙 — 이유 목록(빈 목록 = 통과). rec 는 장부 칸(측정 칸이 없으면 그 검사는 건너뜀) */
