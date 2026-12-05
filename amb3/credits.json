@@ -21,6 +21,8 @@
    "orig_sha256": "e730f8ccfa978ff0c714a82dd94134d60fcb268ee2bf0e66a0691f1f84e3d7aa",
    "grade": "B",
    "channels_orig": 1,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -7.6,
    "lossy_orig": true,
    "no_training": false,
    "page_copy": "pages/nps-yell-YELLDawnChorus.html.gz"
@@ -41,6 +43,8 @@
    "orig_sha256": "d85e9ce8293e4e1303ca9d81a144e69a4c6807b2c752e3bdaac7062443f0244f",
    "grade": "B",
    "channels_orig": 2,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -15.2,
    "lossy_orig": true,
    "no_training": false,
    "human_check": {
@@ -67,9 +71,33 @@
    "orig_sha256": "8c31cac7af13098fe4fa580aa8945dd49cab0d635a571f797a351b8de3e8a9ba",
    "grade": "B",
    "channels_orig": 2,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -19.3,
    "lossy_orig": true,
    "no_training": false,
    "page_copy": "pages/nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101.html.gz"
+  },
+  {
+   "kind": "stream",
+   "id": "wm-38317953",
+   "title": "Snowmelt flowing into lake at Okanagan Mountain Provincial Park.flac",
+   "creator": "Extemporalist",
+   "landing": "https://commons.wikimedia.org/wiki/File:Snowmelt_flowing_into_lake_at_Okanagan_Mountain_Provincial_Park.flac",
+   "provider": "wikimedia_commons",
+   "license": "cc0",
+   "license_version": "0",
+   "basis": "cc0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "credit_required": false,
+   "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+   "orig_sha256": "b38162da639293226a87830e9485e42d99b8947f35cdc2df152c01a4d064df65",
+   "grade": "A",
+   "channels_orig": 2,
+   "bits_orig": 16,
+   "peak_dbfs_orig": -40,
+   "lossy_orig": false,
+   "no_training": false,
+   "page_copy": "pages/wm-38317953.html.gz"
   },
   {
    "kind": "fire",
@@ -89,6 +117,8 @@
    "orig_sha256": "15d698e6620f17e027b07b96f3dde2632f0e2dbf6d224dc939a6e86010d149d1",
    "grade": "B",
    "channels_orig": 2,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -0.8,
    "lossy_orig": true,
    "no_training": false,
    "page_copy": "pages/nps-yell-YELLMapleFire20160814T04ms3.html.gz"
@@ -109,6 +139,8 @@
    "orig_sha256": "c72b32459513131e09c3968497547d4266de057173f1627dc42e4584d5cc6853",
    "grade": "A",
    "channels_orig": 2,
+   "bits_orig": 16,
+   "peak_dbfs_orig": -11.7,
    "lossy_orig": false,
    "no_training": false,
    "human_check": {
@@ -133,6 +165,8 @@
    "orig_sha256": "f735b322d0f53e6f890cc56694fa70a903d4cb7835e1977612db651315681725",
    "grade": "A",
    "channels_orig": 2,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -18,
    "lossy_orig": false,
    "no_training": false,
    "human_check": {
@@ -157,6 +191,8 @@
    "orig_sha256": "ebe85fcea1198ef09d24df3ba5672e3a372c2eb145313dcf75f5dbbe9843eb27",
    "grade": "B",
    "channels_orig": 1,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -8.2,
    "lossy_orig": true,
    "no_training": false,
    "page_copy": "pages/wm-23993190.html.gz"
@@ -177,6 +213,8 @@
    "orig_sha256": "e7936ebcd27221127a6bc0676b5e3201cd0b69ca7ae148acf07acbf901b6a7a1",
    "grade": "B",
    "channels_orig": 1,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -12.8,
    "lossy_orig": true,
    "no_training": false,
    "page_copy": "pages/wm-23993201.html.gz"
@@ -197,6 +235,8 @@
    "orig_sha256": "e7f0bbad87e89a557c87ed4e40b667c4d5b124a0379746b576ab85226b959219",
    "grade": "B",
    "channels_orig": 1,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -11,
    "lossy_orig": true,
    "no_training": false,
    "page_copy": "pages/wm-23998943.html.gz"
