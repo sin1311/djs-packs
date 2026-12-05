@@ -1,0 +1,82 @@
+[
+ {
+  "url": "https://www.nps.gov/subjects/sound/sounds-rain.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/subjects/sound/sounds-rain.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "45212",
+  "title": "Sound Gallery - Rain - Natural Sounds (U.S. National Park Service)",
+  "links": 43,
+  "text_len": 1957
+ },
+ {
+  "url": "https://www.nps.gov/subjects/sound/sounds-thunder.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/subjects/sound/sounds-thunder.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "45117",
+  "title": "Sound Library - Thunder - Natural Sounds (U.S. National Park Service)",
+  "links": 43,
+  "text_len": 1984
+ },
+ {
+  "url": "https://www.nps.gov/subjects/sound/sounds-stream.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/subjects/sound/sounds-stream.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "44946",
+  "title": "Sound Gallery - Stream - Natural Sounds (U.S. National Park Service)",
+  "links": 43,
+  "text_len": 1925
+ },
+ {
+  "url": "https://www.nps.gov/subjects/sound/sounds-ocean.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/subjects/sound/sounds-ocean.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "45026",
+  "title": "Sound Gallery - Ocean - Natural Sounds (U.S. National Park Service)",
+  "links": 43,
+  "text_len": 1947
+ },
+ {
+  "url": "https://www.nps.gov/subjects/sound/sounds-crickets.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/subjects/sound/sounds-crickets.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "45144",
+  "title": "Sound Gallery - Crickets - Natural Sounds (U.S. National Park Service)",
+  "links": 43,
+  "text_len": 2056
+ },
+ {
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "51286",
+  "title": "Sound Library - Fire - Yellowstone National Park (U.S. National Park Service)",
+  "links": 42,
+  "text_len": 3770
+ },
+ {
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-soundscapes.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-soundscapes.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "96804",
+  "title": "Sound Library - Soundscapes - Yellowstone National Park (U.S. National Park Service)",
+  "links": 41,
+  "text_len": 4811
+ },
+ {
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-dawnchorus.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-dawnchorus.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "41704",
+  "title": "Sound Library - Dawn Chorus - Yellowstone National Park (U.S. National Park Service)",
+  "links": 45,
+  "text_len": 1850
+ }
+]
