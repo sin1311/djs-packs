@@ -581,6 +581,35 @@
      "src": "ia-img-20200518-0500324"
     }
    ],
+   "play": {
+    "file": "birds.play.ogg",
+    "sha256": "93ecc893744943bd034b6c9fd988ebd50693821d342cc282b6cf1fcee630f148",
+    "bytes": 453024,
+    "kbps": 64,
+    "sec": 64,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 16
+     },
+     {
+      "i": 2,
+      "t0": 16,
+      "len": 16
+     },
+     {
+      "i": 3,
+      "t0": 32,
+      "len": 16
+     },
+     {
+      "i": 5,
+      "t0": 48,
+      "len": 16
+     }
+    ]
+   },
    "sources": [
     {
      "id": "nps-yell-YELLDawnChorus",
@@ -1414,6 +1443,35 @@
      "src": "wm-38317953"
     }
    ],
+   "play": {
+    "file": "stream.play.ogg",
+    "sha256": "b0fef3842edc49b6b3b28747fdc7c8cb0af80d264e8678c9a0cd1a67987594fe",
+    "bytes": 386936,
+    "kbps": 64,
+    "sec": 64,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 16
+     },
+     {
+      "i": 1,
+      "t0": 16,
+      "len": 16
+     },
+     {
+      "i": 2,
+      "t0": 32,
+      "len": 16
+     },
+     {
+      "i": 3,
+      "t0": 48,
+      "len": 16
+     }
+    ]
+   },
    "sources": [
     {
      "id": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101",
@@ -1638,6 +1696,25 @@
      "src": "nps-yell-YELLMapleFire20160814T04ms3"
     }
    ],
+   "play": {
+    "file": "fire.play.ogg",
+    "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
+    "bytes": 516584,
+    "kbps": 128,
+    "sec": 32.87,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 16.52
+     },
+     {
+      "i": 1,
+      "t0": 16.52,
+      "len": 16.35
+     }
+    ]
+   },
    "sources": [
     {
      "id": "nps-yell-YELLMapleFire20160814T04ms3",
@@ -1963,6 +2040,35 @@
      "src": "ia-grills-diferents-collserola"
     }
    ],
+   "play": {
+    "file": "insects.play.ogg",
+    "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
+    "bytes": 776254,
+    "kbps": 128,
+    "sec": 64,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 16
+     },
+     {
+      "i": 1,
+      "t0": 16,
+      "len": 16
+     },
+     {
+      "i": 2,
+      "t0": 32,
+      "len": 16
+     },
+     {
+      "i": 3,
+      "t0": 48,
+      "len": 16
+     }
+    ]
+   },
    "sources": [
     {
      "id": "ia-grills-diferents-collserola",
@@ -2695,6 +2801,45 @@
      "src": "wm-23998943"
     }
    ],
+   "play": {
+    "file": "typing.play.ogg",
+    "sha256": "23960e7abb36f2df2a2887e02f2387fb7526c901bb93790b723367a96d9a6253",
+    "bytes": 317947,
+    "kbps": 32,
+    "sec": 78.87,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 13.72
+     },
+     {
+      "i": 2,
+      "t0": 13.72,
+      "len": 13
+     },
+     {
+      "i": 4,
+      "t0": 26.72,
+      "len": 15.51
+     },
+     {
+      "i": 6,
+      "t0": 42.23,
+      "len": 13.43
+     },
+     {
+      "i": 9,
+      "t0": 55.66,
+      "len": 10.14
+     },
+     {
+      "i": 10,
+      "t0": 65.8,
+      "len": 13.07
+     }
+    ]
+   },
    "sources": [
     {
      "id": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",

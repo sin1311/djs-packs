@@ -2,7 +2,7 @@
 
 - 만든 곳: djs-packs `scripts/amb-pack.mjs` · 장부 `amb-v3-ledger` d4bf960b72a1ca0eb28de35c8790947413bf79c0
 - 종류: birds · stream · fire · insects · typing (나머지 종류는 앱이 합성으로)
-- 파일: 종류마다 `<종류>.ogg`(기본) · `<종류>.hq.ogg`(고품질) — Opus VBR 48 kHz · 메타데이터 없음
+- 파일: 종류마다 `<종류>.ogg`(기본 · 모든 구간) · `<종류>.hq.ogg`(고품질) · `<종류>.play.ogg`(앱이 받는 재생 묶음 — 구간 일부 약 64초 · 기본 비트레이트) — Opus VBR 48 kHz · 메타데이터 없음
 - **권리는 소리마다 다름** — `credits.json` · `licenses/README.md`. 이 팩이 통째로 앱 라이선스를 따르는 것이 아님.
 - 검증: `SHA256SUMS` · 매니페스트의 파일 sha256 · 원본 sha256(장부와 같은지 받을 때 확인)
 - 같은 이름 파일을 새 내용으로 바꾸지 않음 — 앱은 커밋을 고정해 받음(새 판 = 새 커밋)
