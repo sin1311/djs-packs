@@ -50,15 +50,15 @@ for (const kind of RU.KINDS) {
     else { const d = await get(r.url); await sleep(1500); if (d.err) { fails.push(`${kind} ${r.id}: 받기 실패 ${d.err}`); continue } buf = d.v }
     if (sha(buf) !== r.download.sha256) { fails.push(`${kind} ${r.id}: 원본 sha256 이 장부와 다름(안 씀)`); continue }
     const tf = join(W, r.id.replace(/[^\w.-]/g, '_')); writeFileSync(tf, buf)
-    const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-of', 'json', tf], { encoding: 'utf8' })), sc = +((probe.streams.find((s) => s.codec_type === 'audio') || {}).channels || 1)
+    const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-of', 'json', tf], { encoding: 'utf8' })), ast = probe.streams.find((s) => s.codec_type === 'audio') || {}, sc = +(ast.channels || 1), bits = +(ast.bits_per_raw_sample || 0) || (/s32|flt|dbl/.test(ast.sample_fmt || '') ? 24 : /s16/.test(ast.sample_fmt || '') ? 16 : 0)
     const C = near ? 1 : Math.min(2, sc), ch = decode(tf, C, SR, ['-af', 'highpass=f=20']), x16 = decode(tf, 1, 16000, ['-af', 'highpass=f=20'])[0], m = P.mono(ch), e = P.env10(m, SR), wins = []
     for (let i = 0; i + segN <= ch[0].length; i += segN >> 1) { const s = P.stats(ch, SR, i, segN, e), y = await ear(x16.subarray(Math.floor(i / 3), Math.floor((i + segN) / 3)), kind); wins.push({ i, ...s, ...y }) }
     const med = [...wins.map((w) => w.rms_db)].sort((a, b) => a - b)[Math.floor(wins.length / 2)] ?? -40
     for (const w of wins) Object.assign(w, P.winScore(w, med))
     const okN = wins.filter((w) => w.ok).length; rmSync(tf)
-    console.log(kind, r.id, `채널 ${C} · ${(ch[0].length / SR).toFixed(0)}초 살핌 · 창 ${wins.length} · 쓸 수 있음 ${okN}`)
+    console.log(kind, r.id, `채널 ${C} · ${bits || '?'}비트 · 피크 ${(r.measure || {}).peak_dbfs} dBFS · ${(ch[0].length / SR).toFixed(0)}초 살핌 · 창 ${wins.length} · 쓸 수 있음 ${okN} · 가운데 크기 ${med.toFixed(1)} dB`)
     if (!okN) { fails.push(`${kind} ${r.id}: 쓸 수 있는 구간 0(말소리 · 음악 창 · 그 종류 50 % 미만)`); continue }
-    srcs.push({ r, rb, ch, e, wins, grade: r.grade, availSec: Math.floor(okN / 3 + 1) * segSec })
+    srcs.push({ r, rb, ch, e, wins, bits, grade: r.grade, availSec: Math.floor(okN / 3 + 1) * segSec })
   }
   if (!srcs.length) { console.log(kind, '쓸 원본 없음'); continue }
   const C = near ? 1 : Math.max(...srcs.map((s) => s.ch.length)), alloc = P.allocate(srcs, Math.min(P.BUDGET.max, TOTAL)), parts = [], segs = []; let t = 0
@@ -72,11 +72,11 @@ for (const kind of RU.KINDS) {
   for (const s of segs) { const i0 = Math.round(s.t0 * SR), n = Math.round(s.len * SR), h = Math.round(0.5 * SR); s.state = { s: P.stats(all, SR, i0, h, eAll), e: P.stats(all, SR, i0 + n - h, h, eAll) } }
   const nb = P.neighborTable(segs), grains = P.grainsFrom(segs), spO = P.avgSpec(monoAll, 0, monoAll.length), bwO = P.bandwidth(spO, SR), rows = []
   for (const kb of C === 2 ? [64, 96, 128, 160] : [32, 48, 64, 96]) { const of = join(W, `${kind}.${kb}.ogg`); enc(raw, C, kb, of); const d = P.mono(decode(of, C, SR)), sp = P.avgSpec(d, 0, Math.min(d.length, monoAll.length)), bytes = readFileSync(of).length
-    rows.push({ kbps: kb, lsd_db: P.lsd(spO, sp, SR), bw_hz: P.bandwidth(sp, SR), bytes }); grid.push(`| ${kind} | ${kb} | ${rows.at(-1).lsd_db} | ${rows.at(-1).bw_hz} | ${bwO} | ${Math.round(bytes / 1024 / (tot / SR / 60))} |`) }
+    rows.push({ kbps: kb, lsd_db: P.lsd(spO, sp, SR, 2048, 2000, P.lsdTop(bwO)), bw_hz: P.bandwidth(sp, SR), bytes }); grid.push(`| ${kind} | ${kb} | ${rows.at(-1).lsd_db} | ${rows.at(-1).bw_hz} | ${bwO} | ${Math.round(bytes / 1024 / (tot / SR / 60))} |`) }
   const ch2 = P.gridChoose(rows, bwO), fs = { std: `${kind}.ogg`, hq: `${kind}.hq.ogg` }
   writeFileSync(join(OUT, fs.std), readFileSync(join(W, `${kind}.${ch2.std}.ogg`))); writeFileSync(join(OUT, fs.hq), readFileSync(join(W, `${kind}.${ch2.hq}.ogg`)))
   const bStd = readFileSync(join(OUT, fs.std)), bHq = readFileSync(join(OUT, fs.hq)), used = new Set(segs.map((s) => s.src))
-  const sources = srcs.filter((s) => used.has(s.r.id)).map((s) => ({ id: s.r.id, title: s.r.title, creator: s.r.creator, landing: s.r.landing, provider: s.r.provider, license: s.r.license, license_version: s.r.license_version || '', ...s.rb, orig_sha256: s.r.download.sha256, grade: s.r.grade, channels_orig: (s.r.measure || {}).channels || 'unknown', lossy_orig: !((s.r.measure || {}).lossless), no_training: !!s.r.no_training, human_check: s.r.human ? { rights_ok: s.r.human.rights_ok, at: s.r.human.at } : undefined, page_copy: (s.r.page || {}).copy || 'unknown' }))
+  const sources = srcs.filter((s) => used.has(s.r.id)).map((s) => ({ id: s.r.id, title: s.r.title, creator: s.r.creator, landing: s.r.landing, provider: s.r.provider, license: s.r.license, license_version: s.r.license_version || '', ...s.rb, orig_sha256: s.r.download.sha256, grade: s.r.grade, channels_orig: (s.r.measure || {}).channels || 'unknown', bits_orig: s.bits || 'unknown', peak_dbfs_orig: (s.r.measure || {}).peak_dbfs ?? 'unknown', lossy_orig: !((s.r.measure || {}).lossless), no_training: !!s.r.no_training, human_check: s.r.human ? { rights_ok: s.r.human.rights_ok, at: s.r.human.at } : undefined, page_copy: (s.r.page || {}).copy || 'unknown' }))
   for (const s of sources) credits.push({ kind, ...s })
   const st = st95(monoAll), play = +(P.TARGET_DB[kind] - st).toFixed(2)
   pack.kinds[kind] = { file: fs.std, sha256: sha(bStd), bytes: bStd.length, kbps: ch2.std, file_hq: fs.hq, sha256_hq: sha(bHq), bytes_hq: bHq.length, kbps_hq: ch2.hq, channels: C, near, sec: +(tot / SR).toFixed(2), lufs: L1.I, tp_db: L1.TP, play_gain_db: play, target_db: P.TARGET_DB[kind], seg_len: segSec, segments: segs, neighbors: nb, grains, sources }

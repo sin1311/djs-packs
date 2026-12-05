@@ -37,7 +37,7 @@ export function stats(ch, sr, i0, n, e = null) {
 /* 골 찾기: 표본 i 근처(±r 초)에서 10 ms 크기가 가장 낮은 곳 */
 export function troughNear(e, sr, i, r) { const k = Math.round(i / (sr / 100)), R = Math.round(r * 100); let best = k, bv = Infinity; for (let j = Math.max(0, k - R); j <= Math.min(e.length - 1, k + R); j++) if (e[j] < bv) { bv = e[j]; best = j } return best * Math.round(sr / 100) }
 /* 창 점수(높을수록 좋음): 기계 귀 그 종류 − 말소리 · 음악 · 원본 중간 크기에서 먼 정도 · 꼭대기 넘침. 말소리 · 음악 창이 하나라도 있거나 그 종류 50 % 미만이면 못 씀 */
-export function winScore(w, medDb) { const ok = w.speech === 0 && w.music === 0 && w.own >= 0.5 && w.peak_db < -0.5 && w.rms_db > -60; return { ok, score: +(w.own - Math.abs(w.rms_db - medDb) / 12 - (w.peak_db > -3 ? 0.2 : 0)).toFixed(4) } }
+export function winScore(w, medDb) { const ok = w.speech === 0 && w.music === 0 && w.own >= 0.5 && w.peak_db < -0.5 && w.rms_db > medDb - 24 && w.rms_db > -90; /* 무음 = 그 원본 가운데 크기보다 24 dB 아래(절대 −60 이면 조용히 녹음한 좋은 원본이 통째로 빠짐 — 12-05 시냇물 A · 피크 −40 dBFS) */ return { ok, score: +(w.own - Math.abs(w.rms_db - medDb) / 12 - (w.peak_db > -3 ? 0.2 : 0)).toFixed(4) } }
 /* 구간 고르기: 점수 높은 순 · 겹치지 않게 · 서로 반 구간 이상 떨어지게 · 예산(초)까지 → 시간 순 */
 export function pickSegments(wins, segN, sr, budgetSec) { const out = [], need = Math.max(1, Math.floor((budgetSec * sr) / segN))
   for (const w of [...wins].filter((x) => x.ok).sort((a, b) => b.score - a.score || a.i - b.i)) { if (out.length >= need) break; if (out.every((p) => Math.abs(p.i - w.i) >= segN * 1.5)) out.push(w) }
@@ -59,8 +59,10 @@ export function grainsFrom(segs, { len = GRAIN, max = GRAINS_MAX } = {}) { const
 /* 실제 대역: 4 ~ 8 kHz 평균보다 50 dB 안쪽인 가장 높은 500 Hz 띠(장부와 같은 정의) */
 export function bandwidth(sp, sr, N = 2048) { const bin = sr / N, band = (f0, f1) => { let s = 0, c = 0; for (let k = Math.ceil(f0 / bin); k <= Math.min(sp.length - 1, Math.floor(f1 / bin)); k++) { s += sp[k]; c++ } return c ? s / c : 0 }
   const ref = db(band(4000, 8000)); let bw = 0; for (let f = 500; f + 500 <= sr / 2; f += 500) if (db(band(f, f + 500)) > ref - 50) bw = f + 500; return bw }
-/* 긴 구간 평균 스펙트럼 거리(dB · 2 ~ 18 kHz) — 정렬이 필요 없음(Opus 지연 무관) */
-export function lsd(spA, spB, sr, N = 2048, f0 = 2000, f1 = 18000) { const bin = sr / N; let s = 0, c = 0; for (let k = Math.ceil(f0 / bin); k <= Math.min(spA.length - 1, Math.floor(f1 / bin)); k++) { const d = db(spA[k]) - db(spB[k]); s += d * d; c++ } return +Math.sqrt(s / Math.max(1, c)).toFixed(3) }
+/* 긴 구간 평균 스펙트럼 거리(dB · 2 ~ 18 kHz) — 정렬이 필요 없음(Opus 지연 무관) · 원본 꼭대기보다 70 dB 아래는 바닥으로 묶음(빈 띠의 잡음 채움이 거리를 부풀리지 않게) */
+export function lsd(spA, spB, sr, N = 2048, f0 = 2000, f1 = 18000) { const bin = sr / N, k0 = Math.ceil(f0 / bin), k1 = Math.min(spA.length - 1, Math.floor(f1 / bin)); let top = -Infinity; for (let k = k0; k <= k1; k++) top = Math.max(top, db(spA[k])); const fl = top - 70; let s = 0, c = 0; for (let k = k0; k <= k1; k++) { const d = Math.max(fl, db(spA[k])) - Math.max(fl, db(spB[k])); s += d * d; c++ } return +Math.sqrt(s / Math.max(1, c)).toFixed(3) }
+/* 거리 재는 위 끝 = 18 kHz 와 원본 대역 −1 kHz 중 낮은 쪽(원본이 16.5 kHz 에서 끊긴 MP3 면 Opus 가 빈 곳을 잡음으로 채워 거리가 20 dB 로 부풂 — 12-05) */
+export const lsdTop = (origBw) => Math.max(4000, Math.min(18000, origBw - 1000))
 /* 격자 고르기(T6 VBR 두 단): 기본 = 스펙트럼 거리 1.2 dB 안 + 대역 유지(원본 · 16 kHz 중 낮은 쪽 −500 Hz) 중 가장 낮은 비트레이트 / 고품질 = 0.6 dB 안 + 18 kHz 유지 — HEURISTIC · 귀 비교 7 로 확정 */
 export function gridChoose(rows, origBw) { const s = [...rows].sort((a, b) => a.kbps - b.kbps), top = s[s.length - 1]
   const std = s.find((r) => r.lsd_db <= 1.2 && r.bw_hz >= Math.min(origBw, 16000) - 500) || top, hq = s.find((r) => r.kbps >= std.kbps && r.lsd_db <= 0.6 && r.bw_hz >= Math.min(origBw, 18000) - 500) || top

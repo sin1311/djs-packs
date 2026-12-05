@@ -32,6 +32,10 @@ ok('지금 엔진용 조각: 16개까지 · 2.6초 · 구간 경계를 넘지 �
 const wn = noise(2, 0.2, 7), lp = new Float32Array(wn.length); { let y = 0; for (let i = 0; i < wn.length; i++) { y += 0.15 * (wn[i] - y); lp[i] = y } }
 const spW = P.avgSpec(wn, 0, wn.length), spL = P.avgSpec(lp, 0, lp.length)
 ok('대역 · 거리: 흰 잡음 대역 24 kHz 근처 · 같은 소리 거리 0 · 저역 통과는 거리 큼', P.bandwidth(spW, SR) >= 23000 && P.lsd(spW, spW, SR) === 0 && P.lsd(spW, spL, SR) > 6, P.bandwidth(spW, SR) + ' / ' + P.lsd(spW, spL, SR))
+/* 대역 끊긴 원본(16.5 kHz MP3) + 위를 잡음으로 채운 사본 → 원본 대역 안에서만 재면 거리 작음 */
+const cut = P.avgSpec(lp, 0, lp.length), fill = Float64Array.from(cut, (v, k) => (k * SR / 2048 > 16500 ? v + 1e-6 : v)), cut2 = Float64Array.from(cut, (v, k) => (k * SR / 2048 > 16500 ? 0 : v)), fill2 = Float64Array.from(cut2, (v, k) => (k * SR / 2048 > 16500 ? 1e-5 : v))
+ok('대역 끊긴 원본: 빈 띠의 잡음 채움은 원본 대역 −1 kHz 까지만 재면 거리 0 · 18 kHz 까지 재면 큼 · 위 끝은 4 ~ 18 kHz', P.lsd(cut2, fill2, SR, 2048, 2000, P.lsdTop(16500)) === 0 && P.lsd(cut2, fill2, SR) > 3 && P.lsdTop(24000) === 18000 && P.lsdTop(16500) === 15500 && P.lsdTop(3000) === 4000, P.lsd(cut2, fill2, SR) + ' / ' + P.lsd(cut, fill, SR))
+ok('창 점수: 조용히 녹음한 원본(가운데 −62 dB)도 쓸 수 있음 · 그 원본 가운데보다 24 dB 넘게 작은 창은 무음', P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -40, rms_db: -62 }, -62).ok && !P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -40, rms_db: -90 }, -62).ok && !P.winScore({ own: 0.9, speech: 0, music: 0, peak_db: -10, rms_db: -55 }, -30).ok)
 const g = P.gridChoose([{ kbps: 64, lsd_db: 2.1, bw_hz: 12000 }, { kbps: 96, lsd_db: 1.0, bw_hz: 20000 }, { kbps: 128, lsd_db: 0.5, bw_hz: 20000 }, { kbps: 160, lsd_db: 0.3, bw_hz: 20000 }], 20000)
 ok('격자 고르기(두 단): 기본 = 1.2 dB 안 + 대역 유지 중 가장 낮은 96 · 고품질 = 0.6 dB 안 128 · 다 못 넘으면 가장 높은 것', g.std === 96 && g.hq === 128 && P.gridChoose([{ kbps: 32, lsd_db: 3, bw_hz: 8000 }, { kbps: 48, lsd_db: 2, bw_hz: 9000 }], 20000).std === 48, JSON.stringify(g))
 /* 권리 근거 · 검사 */
