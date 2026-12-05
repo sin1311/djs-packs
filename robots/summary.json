@@ -1,0 +1,36 @@
+[
+ {
+  "url": "https://bigsoundbank.com/robots.txt",
+  "status": 200,
+  "final": "https://bigsoundbank.com/robots.txt",
+  "type": "text/plain; charset=UTF-8",
+  "length": null
+ },
+ {
+  "url": "https://www.nps.gov/robots.txt",
+  "status": 200,
+  "final": "https://www.nps.gov/robots.txt",
+  "type": "text/plain",
+  "length": "178"
+ },
+ {
+  "url": "https://bigsoundbank.com/search?q=rain&p=2",
+  "status": 200,
+  "final": "https://bigsoundbank.com/search?q=rain&p=2",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "19 Free Rain Sound Effects — Download WAV & MP3",
+  "links": 66,
+  "text_len": 5874
+ },
+ {
+  "url": "https://bigsoundbank.com/licenses.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com/licenses.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Royalty-Free Sound License (CC0-like)",
+  "links": 41,
+  "text_len": 5698
+ }
+]
