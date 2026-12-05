@@ -6,6 +6,7 @@ on:
       kinds: { description: '종류(쉼표 · 비우면 12종류 모두)', required: false, default: '' }
       max: { description: '종류마다 받을 원본 최대', required: false, default: '200' }
       fresh: { description: '처음부터(yes = 앞 장부에서 받아 잰 후보도 다시 받아 잼 · 측정 방법을 바꿨을 때)', required: false, default: '' }
+      sources: { description: '출처(비우면 모두 · curated = 손으로 고른 출처만 — 나머지는 합칠 때 앞 장부에서 이어 실음)', required: false, default: '' }
       budget: { description: '종류마다 시간 예산(분 · 끝나면 지금까지를 적고 남은 후보 수를 셈 · 최대 320)', required: false, default: '58' }
 permissions:
   contents: write
@@ -45,7 +46,7 @@ jobs:
         run: git fetch -q --depth 1 origin amb-v3-ledger && git show "FETCH_HEAD:${{ matrix.kind }}.json" > prev-ledger.json || rm -f prev-ledger.json
       - name: 장부
         timeout-minutes: 335
-        env: { BUDGET_MIN: "${{ github.event.inputs.budget || '58' }}", PREV_LEDGER: prev-ledger.json }
+        env: { BUDGET_MIN: "${{ github.event.inputs.budget || '58' }}", PREV_LEDGER: prev-ledger.json, SOURCES: "${{ github.event.inputs.sources }}" }
         run: node scripts/amb-ledger.mjs out "${{ matrix.kind }}" "${{ github.event.inputs.max || '200' }}"
       - uses: actions/upload-artifact@v4
         if: always()
