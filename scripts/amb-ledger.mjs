@@ -135,8 +135,10 @@ if (FILE) { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-s
 const recs = [], W = join(OUT, 'work'); mkdirSync(W, { recursive: true }); mkdirSync(join(OUT, 'pages'), { recursive: true }); mkdirSync(join(OUT, 'review', KIND), { recursive: true })
 const order = cands.map((c, i) => [c, (c.via === 'openverse' ? 1 : 0) + (RU.licenseTier(c.license) === 1 ? 0 : 2) + i / 1000]).sort((a, b) => a[1] - b[1]).map(([c]) => c) /* 위키미디어 · 인터넷 아카이브(원본 파일) · CC0 먼저 */
 const BUDGET = +(process.env.BUDGET_MIN || 58) * 60000; let unseen = 0, unseenMax = 0 /* 12-04 시냇물 후보 141개로 70분 시간 끝에 걸려 결과를 잃음 — 예산이 끝나면 지금까지를 적고 멈춤 */
-const later = []
+const later = [], PREV = process.env.PREV_LEDGER, done = new Set(); let resumed = 0 /* 12-04 이어 하기: 앞 장부에서 이미 받아 잰 후보는 건너뜀(합칠 때 앞 장부에서 이어 실고 지금 규칙으로 다시 판정) — 상한에 걸린 종류를 처음부터 다시 받지 않게 */
+if (PREV && existsSync(PREV)) { try { for (const r of JSON.parse(readFileSync(PREV, 'utf8')).recs || []) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && r.measure && r.measure.duration != null) done.add(r.id) } catch (e) { console.log('앞 장부 못 읽음', String(e).slice(0, 80)) } console.log(KIND, '앞 장부에서 받아 잰 후보', done.size) }
 for (const c of order) {
+  if (done.has(c.id)) { resumed++; continue }
   if (Date.now() - T0 > BUDGET) { unseen++; continue }
   if (recs.filter((r) => r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '')).length >= MAX) { unseenMax++; continue } /* 실제로 받은 원본만 셈(미리 빠진 후보 · 받기 실패는 안 셈) · 12-04 상한에 걸린 뒤 남은 후보도 셈(전엔 말없이 멈춤) */
   const rec = { kind: KIND, ...c, tier: RU.licenseTier(c.license, c.license_version), checked_at: TODAY }
@@ -173,5 +175,5 @@ function fill(rec, why) { /* 빈칸 0: 못 잰 칸은 이유를 적은 값으로
 }
 rmSync(W, { recursive: true, force: true })
 const miss = recs.map((r) => [r.id, RU.missingKeys(r)]).filter(([, m]) => m.length)
-writeFileSync(join(OUT, KIND + '.json'), JSON.stringify({ format: 'djs-amb-ledger/2', made: TODAY, kind: KIND, queries: Q[KIND], rules: 'scripts/amb-rules.mjs', coverage: RU.kindCoverage(recs.filter((r) => r.measure && r.measure.duration)), missing: miss, unseen_by_budget: unseen, unseen_by_max: unseenMax, recs }, null, 1))
-console.log(KIND, '장부', recs.length, '통과', recs.filter((r) => !r.excluded.length).length, '빈칸', miss.length, '시간 예산으로 못 본 후보', unseen, '받기 상한으로 못 본 후보', unseenMax)
+writeFileSync(join(OUT, KIND + '.json'), JSON.stringify({ format: 'djs-amb-ledger/2', made: TODAY, kind: KIND, queries: Q[KIND], rules: 'scripts/amb-rules.mjs', coverage: RU.kindCoverage(recs.filter((r) => r.measure && r.measure.duration)), missing: miss, unseen_by_budget: unseen, unseen_by_max: unseenMax, resumed_skip: resumed, recs }, null, 1))
+console.log(KIND, '장부', recs.length, '통과', recs.filter((r) => !r.excluded.length).length, '빈칸', miss.length, '시간 예산으로 못 본 후보', unseen, '받기 상한으로 못 본 후보', unseenMax, '앞 장부에서 이어 받은 후보', resumed)

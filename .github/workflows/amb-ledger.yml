@@ -5,6 +5,7 @@ on:
     inputs:
       kinds: { description: '종류(쉼표 · 비우면 12종류 모두)', required: false, default: '' }
       max: { description: '종류마다 받을 원본 최대', required: false, default: '200' }
+      fresh: { description: '처음부터(yes = 앞 장부에서 받아 잰 후보도 다시 받아 잼 · 측정 방법을 바꿨을 때)', required: false, default: '' }
       budget: { description: '종류마다 시간 예산(분 · 끝나면 지금까지를 적고 남은 후보 수를 셈 · 최대 320)', required: false, default: '58' }
 permissions:
   contents: write
@@ -39,9 +40,12 @@ jobs:
           npm i --no-save --ignore-scripts onnxruntime-node@1.20.1
       - name: 규칙 시험
         run: node scripts/amb-rules.test.mjs
+      - name: 앞 장부(이어 하기)
+        if: github.event.inputs.fresh != 'yes'
+        run: git fetch -q --depth 1 origin amb-v3-ledger && git show "FETCH_HEAD:${{ matrix.kind }}.json" > prev-ledger.json || rm -f prev-ledger.json
       - name: 장부
         timeout-minutes: 335
-        env: { BUDGET_MIN: "${{ github.event.inputs.budget || '58' }}" }
+        env: { BUDGET_MIN: "${{ github.event.inputs.budget || '58' }}", PREV_LEDGER: prev-ledger.json }
         run: node scripts/amb-ledger.mjs out "${{ matrix.kind }}" "${{ github.event.inputs.max || '200' }}"
       - uses: actions/upload-artifact@v4
         if: always()
