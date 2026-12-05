@@ -142,7 +142,7 @@ for (const c of order) {
   if (Date.now() - T0 > BUDGET) { unseen++; continue }
   if (recs.filter((r) => r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '')).length >= MAX) { unseenMax++; continue } /* 실제로 받은 원본만 셈(미리 빠진 후보 · 받기 실패는 안 셈) · 12-04 상한에 걸린 뒤 남은 후보도 셈(전엔 말없이 멈춤) */
   const rec = { kind: KIND, ...c, tier: RU.licenseTier(c.license, c.license_version), checked_at: TODAY }
-  const pre = RU.exclude({ ...rec, measure: null, screen: null, page: null }, { final: false }).filter((w) => !/^인터넷 아카이브/.test(w)) /* 아카이브 보류는 받아서 재 둠 — 품질이 되는 것만 사람 권리 확인 목록으로 */
+  const pre = RU.exclude({ ...rec, measure: null, screen: null, page: null }, { final: false }).filter((w) => !/^인터넷 아카이브|^사람 확인 필요/.test(w)) /* 아카이브 · 사람 확인 보류는 받아서 재 둠 — 품질이 되는 것만 사람 권리 확인 목록으로 */
   if (pre.length) { recs.push(fill(rec, pre)); continue } /* 라이선스 · 낱말로 이미 빠짐 — 받지 않음 */
   const pg = await get(c.landing); await sleep(1200)
   if (pg.err) rec.page = { ok: false, why: '페이지 못 엶 ' + pg.err, at: TODAY }
