@@ -1,0 +1,42 @@
+[
+ {
+  "url": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Summer Rain on Terrace — Free Download WAV & MP3 | BigSoundBank",
+  "links": 58,
+  "text_len": 4782
+ },
+ {
+  "url": "https://bigsoundbank.com/categories.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com/categories.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "UCS Categories (Universal Category System)",
+  "links": 119,
+  "text_len": 8864
+ },
+ {
+  "url": "https://bigsoundbank.com/search?CatID=AMBForst",
+  "status": 200,
+  "final": "https://bigsoundbank.com/search?CatID=AMBForst",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "18 Free AMBForst Sound Effects — Download WAV & MP3",
+  "links": 54,
+  "text_len": 6679
+ },
+ {
+  "url": "https://bigsoundbank.com/advanced-search.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com/advanced-search.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Advanced Sound Search",
+  "links": 34,
+  "text_len": 3271
+ }
+]
