@@ -37,6 +37,10 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   if (BANNED_PROVIDER.test(`${rec.provider || ''} ${rec.landing || ''} ${rec.url || ''}`)) why.push('안 쓰는 출처')
   if (/freesound/i.test(`${rec.provider || ''} ${rec.url || ''}`)) why.push('프리사운드 미리 듣기 — 자동 받기 안 함(웹 약관 · 손실 품질 — 외부 검토 12-04)')
   if (/internet_archive|archive\.org/i.test(`${rec.provider || ''} ${rec.landing || ''}`) && !(rec.human && rec.human.rights_ok)) why.push('인터넷 아카이브 — 올린 사람의 라이선스 선언만 있고 보증 없음 · 사람이 녹음 권리를 확인하기 전엔 보류(지피티 12-04)')
+  const prov = `${rec.description || ''} ${rec.creator || ''} ${rec.title || ''}` /* 12-04 인터넷 아카이브에 다시 올린 사본(설명에 원래 출처가 적힘) */
+  if (/freesound/i.test(prov)) why.push('프리사운드 사본(다른 곳에 다시 올린 것 — 프리사운드는 서면 허락 전엔 안 씀)')
+  if (/pixabay|mixkit|zapsplat|soundsnap|epidemic sound|envato|audiojungle|storyblocks/i.test(prov)) why.push('안 쓰는 출처의 사본(픽사베이 · 믹스킷 등 — 단독 재배포 금지 약관)')
+  if (/sunset editorial|usc cinema|sound ideas|hollywood edge|bbc sound effects|sonniss|boom library|pro sound effects/i.test(prov)) why.push('효과음 라이브러리 사본(권리 사슬 불명)')
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
   if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')
   const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`
