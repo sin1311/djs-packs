@@ -73,6 +73,9 @@ export function playSubset(segs, nb, budget = PLAY_SEC, { ok = JOIN_OK } = {}) {
   const ch = []; let best = pool[0]; for (const i of pool) if ((segs[i].own || 0) > (segs[best].own || 0)) best = i; ch.push(best); let sum = segs[best].len
   while (sum < budget && ch.length < pool.length) { let bj = -1, bsc = -Infinity; for (const j of pool) { if (ch.includes(j)) continue; const sc = (one != null || ch.some((c) => segs[c].src === segs[j].src) ? 0 : 2) + 0.5 * ch.filter((c) => good(c, j) || good(j, c)).length + (segs[j].own || 0); if (sc > bsc) { bsc = sc; bj = j } } ch.push(bj); sum += segs[bj].len }
   return ch.sort((a, b) => a - b) }
+/* 12-05 재생 묶음 이웃(외부 답 2 "좋은 이음이 없는 구간은 아무 데로가 아니라 정해 둔 전환 길로"): 앱 엔진은 묶음 안 이웃만 씀(ambbank segMask — 묶음 밖은 버림)
+   → 묶음 구간의 이웃 = 묶음 안에서만 다시 잰 표(좋은 이음 · 없으면 가장 가까운 둘) · 묶음 밖 구간은 예전 표 그대로 · 번호는 전체 구간 번호 */
+export function playNeighbors(segs, pIdx, nb) { const out = { ...nb }, t = neighborTable(pIdx.map((i) => segs[i])); for (const [a, l] of Object.entries(t)) out[pIdx[+a]] = l.map(([b, v]) => [pIdx[b], v]); return out }
 /* 지금 엔진용 조각: 구간 안에서만(경계를 넘지 않게) · 구간마다 고르게 돌아가며 · 16개까지 */
 export function grainsFrom(segs, { len = GRAIN, max = GRAINS_MAX } = {}) { const out = [], per = segs.map((s) => Math.max(0, Math.floor((s.len - 0.2) / len))); let r = 0
   while (out.length < max && per.some((p, i) => p > r)) { segs.forEach((s, i) => { if (out.length < max && per[i] > r) { const n = per[i], off = ((s.len - n * len) / 2) + r * len; out.push({ t0: +(s.t0 + off).toFixed(4), len, seg: i, src: s.src }) } }); r++ }
