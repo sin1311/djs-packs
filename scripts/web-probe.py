@@ -1,6 +1,8 @@
-# 웹 살펴보기(녹음 팩 v3 ⓐ-2b): 주소 목록을 받아 상태 · 머리 · 본문 글 · 링크를 out/<이름>/ 에 저장. 실행: python3 scripts/web-probe.py <이름> <주소...>
+# 웹 살펴보기(녹음 팩 v3 ⓐ-2b): 주소 목록을 받아 상태 · 머리 · 본문 글 · 링크를 out/<이름>/ 에 저장. 실행: PNAME=이름 PURLS='주소 …' python3 scripts/web-probe.py (입력은 셸에 넣지 않고 환경 변수로)
 import sys, os, re, json, html, gzip, urllib.request, urllib.parse
-name, urls = sys.argv[1], sys.argv[2:]
+name = os.environ.get('PNAME') or sys.argv[1]; urls = os.environ.get('PURLS', '').split() or sys.argv[2:]
+if not re.fullmatch(r'[A-Za-z0-9_-]+', name): sys.exit('이름은 영문 · 숫자 · _ · - 만')
+urls = [u for u in urls if re.match(r'https?://', u)]
 out = os.path.join('out', name); os.makedirs(out, exist_ok=True)
 UA = 'djs-amb-ledger/2 (open-source research; github.com/sin1311/djs-packs)'
 summary = []

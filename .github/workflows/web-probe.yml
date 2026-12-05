@@ -14,11 +14,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: 받기
-        run: python3 scripts/web-probe.py "${{ github.event.inputs.name }}" ${{ github.event.inputs.urls }}
+        env: { PNAME: "${{ github.event.inputs.name }}", PURLS: "${{ github.event.inputs.urls }}" }
+        run: python3 scripts/web-probe.py
       - name: 올리기
+        env: { PNAME: "${{ github.event.inputs.name }}" }
         run: |
+          case "$PNAME" in *[!A-Za-z0-9_-]*|"") echo "이름은 영문 · 숫자 · _ · - 만"; exit 1;; esac
           git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           (git clone -q --depth 1 -b probe "$R" p || (mkdir p && cd p && git init -q -b probe))
-          rm -rf "p/${{ github.event.inputs.name }}" && cp -r "out/${{ github.event.inputs.name }}" p/
-          cd p && git add -A && git commit -q -m "살펴보기 ${{ github.event.inputs.name }}" && git push -q "$R" HEAD:probe
+          rm -rf "p/$PNAME" && cp -r "out/$PNAME" p/
+          cd p && git add -A && git commit -q -m "살펴보기 $PNAME" && git push -q "$R" HEAD:probe
