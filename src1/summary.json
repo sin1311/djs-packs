@@ -1,0 +1,100 @@
+[
+ {
+  "url": "https://bigsoundbank.com/",
+  "status": 200,
+  "final": "https://bigsoundbank.com/",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Free Sound Effects Library - 3,500+ Royalty-Free Sounds",
+  "links": 67,
+  "text_len": 4418
+ },
+ {
+  "url": "https://bigsoundbank.com/search?q=rain",
+  "status": 200,
+  "final": "https://bigsoundbank.com/search?q=rain",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "19 Free Rain Sound Effects — Download WAV & MP3",
+  "links": 66,
+  "text_len": 5874
+ },
+ {
+  "url": "https://bigsoundbank.com/droits.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com:443/licenses.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Royalty-Free Sound License (CC0-like)",
+  "links": 42,
+  "text_len": 5698
+ },
+ {
+  "url": "https://www.nps.gov/subjects/sound/gallery.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/subjects/sound/gallery.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "68183",
+  "title": "Sound Gallery - Natural Sounds (U.S. National Park Service)",
+  "links": 116,
+  "text_len": 4842
+ },
+ {
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+  "status": 200,
+  "final": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+  "type": "text/html;charset=UTF-8",
+  "length": "56891",
+  "title": "Sound Library - Yellowstone National Park (U.S. National Park Service)",
+  "links": 108,
+  "text_len": 4618
+ },
+ {
+  "url": "https://www.nps.gov/subjects/sound/sounds-birds.htm",
+  "status": 504,
+  "final": "https://www.nps.gov/subjects/sound/sounds-birds.htm",
+  "type": "text/html",
+  "title": "504 Gateway Time-out",
+  "links": 0,
+  "text_len": 41
+ },
+ {
+  "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean",
+  "status": 200,
+  "final": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+  "type": "text/html; charset=utf-8",
+  "length": null,
+  "title": "Mammals: Sounds in the Ocean | NOAA Fisheries",
+  "links": 248,
+  "text_len": 16030
+ },
+ {
+  "url": "https://opengameart.org/art-search-advanced?keys=rain+ambience&field_art_type_tid%5B%5D=13&field_art_license_tid%5B%5D=4",
+  "status": 200,
+  "final": "https://opengameart.org/art-search-advanced?keys=rain+ambience&field_art_type_tid%5B%5D=13&field_art_license_tid%5B%5D=4",
+  "type": "text/html; charset=utf-8",
+  "length": null,
+  "title": "Search Art | OpenGameArt.org",
+  "links": 62,
+  "text_len": 2264
+ },
+ {
+  "url": "https://soundbible.com/free-sound-effects-1.html",
+  "status": 200,
+  "final": "https://soundbible.com/free-sound-effects-1.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Free Sound Effects Page 1 | SoundBible.com",
+  "links": 39,
+  "text_len": 2015
+ },
+ {
+  "url": "https://www.pmel.noaa.gov/acoustics/sounds",
+  "status": 403,
+  "final": "https://www.pmel.noaa.gov/acoustics/sounds",
+  "type": "text/html; charset=iso-8859-1",
+  "title": "403 Forbidden",
+  "links": 0,
+  "text_len": 117
+ }
+]
