@@ -27,6 +27,31 @@ export function licenseOnPage(text, tier) {
   if (tier === 2 && bad.test(t)) return { ok: false, why: '페이지에 BY 와 함께 SA · NC · ND 문구' }
   const i = Math.max(0, m.index - 80); return { ok: true, excerpt: t.slice(i, m.index + m[0].length + 80).replace(/\s+/g, ' ').trim() }
 }
+/* 12-05 ⓐ-2b 손으로 고른 출처 — 사이트마다 라이선스가 적힌 자리를 정확히 봄(꼬리말 "CC0" 같은 사이트 전체 문구로는 통과 안 함) */
+const untag = (h) => String(h || '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ')
+/* BigSoundBank 소리 페이지: 그 소리의 "License CC0 (public domain)" 줄 · 지은이(사이트는 한 사람 Joseph SARDIN 이 녹음 — 다른 이름이면 사람 확인) · 원본 파일 주소(무손실 FLAC · WAV 먼저) */
+export function bsbPage(html) {
+  const t = untag(html), lic = t.match(/License\s+CC0 \(public domain\)\s*:\s*Free and royalty-free/i), au = (t.match(/Author\s*:\s*([^:]{2,60}?)\s+Sound number/i) || [])[1] || ''
+  const urls = [...new Set((String(html || '').match(/https:\/\/bigsoundbank\.com\/UPLOAD\/[a-z-]+\/\d+\.(?:flac|wav|mp3)/gi) || []))]
+  const pick = urls.find((u) => /\.flac$/i.test(u)) || urls.find((u) => /\.wav$/i.test(u)) || ''
+  const tech = {}; for (const k of ['Length', 'UCS Category', 'Type', 'Channels', 'Conditions', 'Realism', 'Sampling Rate', 'Bit Depth', 'Equipment']) { const m = t.match(new RegExp(k + '\\s*:\\s*(.{1,60}?)\\s+(?:Length|UCS Category|Type|Channels|Conditions|Realism|Sampling Rate|Bit Depth|Equipment|Author)\\s*:')); if (m) tech[k] = m[1].trim() }
+  if (!lic) return { ok: false, why: '그 소리의 CC0 줄 없음(사이트 꼬리말만으로는 통과 안 함)', author: au, url: pick, tech }
+  if (!pick) return { ok: false, why: '무손실 원본 주소 없음', author: au, url: '', tech }
+  const i = Math.max(0, lic.index - 60); return { ok: true, excerpt: t.slice(i, lic.index + lic[0].length + 60).trim(), author: au, url: pick, tech, hold: /^joseph sardin$/i.test(au) ? '' : '지은이가 Joseph SARDIN 이 아님(' + (au || '모름') + ')' }
+}
+/* 미국 국립공원관리청(NPS) 소리 페이지: 오디오 하나마다 제목 · 설명 · 크레딧 · 날짜. 공유 저작물 근거는 목록 페이지 문구(연방 공무원 저작물) — 크레딧이 NPS 만일 때만 그 근거가 닿음 */
+export function npsBlocks(html) {
+  const out = [], s = String(html || ''), re = /<source\s+src="(https:\/\/www\.nps\.gov\/[^"]+\.mp3)"/gi; let m
+  while ((m = re.exec(s))) {
+    const before = s.slice(Math.max(0, m.index - 1500), m.index), after = s.slice(m.index, m.index + 12000)
+    const h3 = [...before.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)].pop(), cap = after.match(/<div class="left">[\s\S]*?<p>([\s\S]*?)<\/p>/i), cr = after.match(/Credit \/ Author:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/i), dt = after.match(/Date created:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/i)
+    if (out.some((b) => b.url === m[1])) continue
+    out.push({ url: m[1], file: m[1].split('/').pop(), title: untag(h3 ? h3[1] : '').trim(), caption: untag(cap ? cap[1] : '').trim(), credit: untag(cr ? cr[1] : '').trim(), date: untag(dt ? dt[1] : '').trim() })
+  }
+  return out
+}
+export const npsCreditOk = (c) => /^NPS(?:\s*\/\s*[A-Za-z][A-Za-z .'-]{1,40})?$/.test(String(c || '').trim()) /* "NPS" · "NPS/Neal Herbert" 만 — "NPS & MSU Acoustic Atlas" 같은 공동 · 외부 크레딧은 사람 확인 */
+export const npsStatementOk = (text) => /recorded in the park and are in the public domain|files are in the public domain/i.test(untag(text))
 const BANNED_PROVIDER = /bbc|sonniss|pixabay|zapsplat|soundsnap|epidemic/i
 const MUSIC_WORDS = /\b(music|song|loop|beat|melod|piano|guitar|synth|drum|sing|vocal|voice|speech|talk|narrat|podcast|radio|tv|announc|chant|choir|crowd|applause|concert)\w*/i
 /* 제외 규칙 — 이유 목록(빈 목록 = 통과). rec 는 장부 칸(측정 칸이 없으면 그 검사는 건너뜀) */
@@ -42,6 +67,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   if (/^\d{3,7}(?:__?| )[a-z0-9][\w.-]*(?:__?| )\S/i.test(rec.title || '') && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — 제목이 프리사운드 받은 파일 이름 꼴(번호 · 올린 이 · 이름) · 올린 이가 녹음한 사람인지 확인 전엔 보류')
   if (/pixabay|mixkit|zapsplat|soundsnap|epidemic sound|envato|audiojungle|storyblocks/i.test(prov)) why.push('안 쓰는 출처의 사본(픽사베이 · 믹스킷 등 — 단독 재배포 금지 약관)')
   if (/sunset editorial|usc cinema|sound ideas|hollywood edge|bbc sound effects|sonniss|boom library|pro sound effects/i.test(prov)) why.push('효과음 라이브러리 사본(권리 사슬 불명)')
+  if (rec.hold && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — ' + rec.hold)
   if (rec.human && rec.human.rights_ok === false) why.push('사람 확인: 권리 안 됨 — ' + String(rec.human.evidence || '').slice(0, 80))
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
   if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')

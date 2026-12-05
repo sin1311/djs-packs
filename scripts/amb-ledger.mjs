@@ -49,9 +49,9 @@ async function get(u, { json = false, bin = false, max = 800e6 } = {}) { /* 12-0
   return { err: '다시 해도 실패(' + last + ')' }
 }
 /* ① 찾기 */
-const cands = [], seen = new Set()
+const cands = [], seen = new Set(), ONLY_CUR = process.env.SOURCES === 'curated' /* 12-05 손으로 고른 출처만(나머지는 합칠 때 앞 장부에서 이어 실음) */
 const push = (c) => { const key = c.landing || c.url; if (!key || seen.has(key)) return; seen.add(key); cands.push(c) }
-for (const q of FILE ? [] : Q[KIND]) {
+for (const q of FILE || ONLY_CUR ? [] : Q[KIND]) {
   const ov = await get(`https://api.openverse.org/v1/audio/?q=${encodeURIComponent(q)}&license=cc0,pdm,by&source=wikimedia_audio&page_size=20&mature=false`, { json: true }); await sleep(4000)
   for (const it of (ov.v && ov.v.results) || []) push({ via: 'openverse', q, id: 'ov-' + it.id, title: it.title || '', creator: it.creator || 'unknown', creator_url: it.creator_url || '', provider: it.provider || it.source || 'unknown', landing: it.foreign_landing_url || '', url: it.url || '', license: it.license || '', license_version: it.license_version || '', license_url: it.license_url || '', tags: (it.tags || []).map((t) => t.name), description: '', duration_hint: (it.duration || 0) / 1000 })
   const cm = await get(`https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${encodeURIComponent(q + ' filetype:audio')}&prop=imageinfo&iiprop=url|mime|size|sha1|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|ImageDescription|Categories`, { json: true }); await sleep(1500)
@@ -61,7 +61,7 @@ for (const q of FILE ? [] : Q[KIND]) {
 }
 /* 인터넷 아카이브(12-04 외부 검토 — 항목 메타데이터에 CC0 · 공유 저작물 · CC BY 가 적힌 것만 · 파일은 처리할 때 메타데이터에서 무손실 먼저) */
 const iaLic = (u) => /publicdomain\/zero/i.test(u) ? 'cc0' : /publicdomain\/mark/i.test(u) ? 'pdm' : /licenses\/by\/[\d.]+\/?$/i.test(u) ? 'by' : 'unknown:' + u
-for (const q of FILE ? [] : Q[KIND].slice(0, 4)) {
+for (const q of FILE || ONLY_CUR ? [] : Q[KIND].slice(0, 4)) {
   const ia = await get(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(`(${q}) AND mediatype:(audio)`)}&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=licenseurl&fl[]=subject&fl[]=description&rows=500&sort[]=downloads+desc&sort[]=identifier+asc&output=json`, { json: true }); await sleep(1500) /* 12-04 순서 고정(내려받기 많은 순 · 같으면 이름) · 500개(전엔 60개 · 순서 없음 → 실행마다 후보가 달라져 새 항목 하나를 잃음) · 라이선스는 받은 뒤 걸러요(검색식 앞 별표가 안 먹어 12-04 첫 실행 후보 0) */
   const docs = ((ia.v && ia.v.response && ia.v.response.docs) || []).filter((d) => /publicdomain|licenses\/by\/[\d.]+\/?$/i.test(String(d.licenseurl || ''))); console.log('archive', JSON.stringify(q), ia.err || `${((ia.v && ia.v.response && ia.v.response.docs) || []).length} → CC0 · PD · BY ${docs.length}`)
   for (const d of docs) { const arr = (v) => (Array.isArray(v) ? v : v ? [v] : []).map(String)
@@ -72,6 +72,25 @@ async function iaFile(id) { /* 무손실(flac · wav · aiff) 먼저 · 160 MB �
   const fs = (md.v.files || []).filter((f) => +f.size <= 800e6 && /flac|wav|aiff|ogg|mp3/i.test(f.format || ''))
   const pick = fs.find((f) => /flac|wav|aiff/i.test(f.format)) || fs.find((f) => /ogg/i.test(f.format)) || fs.find((f) => /mp3/i.test(f.format))
   return pick ? { url: `https://archive.org/download/${id}/${pick.name.split('/').map(encodeURIComponent).join('/')}`, file: pick.name, format: pick.format, files: fs.length } : { err: '오디오 파일 없음' }
+}
+/* 12-05 ⓐ-2b 손으로 고른 출처(앱 저장소 SCENE_REAL_SYNTH 8-9): ① BigSoundBank — 한 사람(Joseph SARDIN)이 녹음해 소리마다 CC0 로 낸 곳 · 무손실 FLAC 원본 ② 미국 국립공원관리청 소리 목록 — 목록 페이지에 "공유 저작물" 문구 · 크레딧이 NPS 만인 것만 그 근거가 닿음(공동 크레딧은 사람 확인). 검색 · 페이지는 2초 간격 */
+const NPS_PAGE = { waves: /ocean|surf|wave|soundscape/, rain: /rain|soundscape/, wind: /wind|soundscape/, city: /city|traffic/, birds: /dawnchorus|birdchorus|soundscape/, stream: /stream|creek|river|soundscape/, fire: /fire|soundscape/, thunder: /thunder|soundscape/, insects: /cricket|grasshopper|cicada|insect|soundscape/ }
+const NPS_RE = { waves: /\bocean|\bsurf\b|\bwaves?\b/i, rain: /\brain/i, wind: /\bwind\b/i, city: /traffic|\bcity\b|\bstreet\b/i, birds: /dawn ?chorus|bird ?chorus|birdsong|\bbirds\b/i, stream: /stream|creek|brook|river|trickl|waterfall/i, fire: /\bfire\b|woodstove|campfire|flames/i, thunder: /thunder/i, insects: /cricket|cicada|insect|grasshopper|katydid/i }
+const CUR = { bsb: 0, nps: 0, nps_pages: 0, errors: [] }
+if (!FILE && process.env.CURATED !== 'no') {
+  mkdirSync(join(OUT, 'pages'), { recursive: true })
+  for (const q of Q[KIND]) { const r = await get('https://bigsoundbank.com/search?q=' + encodeURIComponent(q)); await sleep(2000); if (r.err) { CUR.errors.push('bsb ' + q + ' ' + r.err); continue }
+    for (const m of r.v.matchAll(/<h2[^>]*>\s*<a href='\/([a-z0-9-]+-s(\d+))\.html'>([^<]+)<\/a>/gi)) { const n = cands.length; push({ via: 'bsb', q, id: 'bsb-' + m[2], title: m[3].trim(), creator: 'Joseph SARDIN', creator_url: 'https://bigsoundbank.com/about.html', provider: 'bigsoundbank', landing: `https://bigsoundbank.com/${m[1]}.html`, url: '', license: 'cc0', license_version: '1.0', license_url: 'https://bigsoundbank.com/licenses.html', tags: [q], description: '' }); CUR.bsb += cands.length - n } }
+  if (NPS_PAGE[KIND]) { const pages = new Map()
+    for (const [i, [u, re]] of [['https://www.nps.gov/subjects/sound/gallery.htm', /\/subjects\/sound\/sounds-[a-z0-9_-]+\.htm/g], ['https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm', /\/yell\/learn\/photosmultimedia\/sounds-[a-z0-9_-]+\.htm/g]].entries()) {
+      const r = await get(u); await sleep(2000); if (r.err) { CUR.errors.push('nps ' + u + ' ' + r.err); continue }
+      const ok = RU.npsStatementOk(r.v), h = sha(r.v), copy = `pages/nps-statement-${i}.html.gz`; writeFileSync(join(OUT, copy), gzipSync(r.v))
+      const t = r.v.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '), at = t.search(/public domain/i), st = { url: u, ok, sha256: h, copy, at: TODAY, excerpt: at < 0 ? '' : t.slice(Math.max(0, at - 120), at + 140).trim() }
+      for (const m of r.v.matchAll(re)) { const pu = 'https://www.nps.gov' + m[0]; if (NPS_PAGE[KIND].test(m[0]) && !pages.has(pu)) pages.set(pu, st) } }
+    for (const [pu, st] of pages) { const r = await get(pu); await sleep(2000); CUR.nps_pages++; if (r.err) { CUR.errors.push('nps ' + pu + ' ' + r.err); continue }
+      for (const b of RU.npsBlocks(r.v)) { if (!NPS_RE[KIND].test(`${b.title} ${b.caption} ${b.file}`) || cands.some((x) => x.url === b.url)) continue
+        push({ via: 'nps', q: pu.split('/').pop(), id: 'nps-' + b.file.replace(/\.mp3$/i, ''), title: (b.title + (b.caption ? ' — ' + b.caption : '')).slice(0, 200), creator: b.credit || 'unknown', creator_url: '', provider: 'nps_gov', landing: pu + '#' + b.file, url: b.url, license: st.ok ? 'pd' : 'unknown:목록 페이지 공유 저작물 문구 없음', license_version: '', license_url: st.url, tags: [KIND], description: b.caption.slice(0, 400), nps: { statement: st, credit: b.credit, date: b.date || 'unknown' } }); CUR.nps++ } } }
+  console.log(KIND, '손으로 고른 출처 후보', JSON.stringify(CUR))
 }
 console.log(KIND, '후보', cands.length)
 /* 기계 귀 준비 */
@@ -146,7 +165,11 @@ for (const c of order) {
   if (pre.length) { recs.push(fill(rec, pre)); continue } /* 라이선스 · 낱말로 이미 빠짐 — 받지 않음 */
   const pg = await get(c.landing); await sleep(1200)
   if (pg.err) rec.page = { ok: false, why: '페이지 못 엶 ' + pg.err, at: TODAY }
-  else { const lo = RU.licenseOnPage(pg.v, rec.tier), h = sha(pg.v); writeFileSync(join(OUT, 'pages', rec.id + '.html.gz'), gzipSync(pg.v)); rec.page = lo.ok ? { ok: true, sha256: h, excerpt: lo.excerpt, at: TODAY, copy: `pages/${rec.id}.html.gz` } : { ok: false, why: lo.why, sha256: h, at: TODAY, copy: `pages/${rec.id}.html.gz` } }
+  else { const h = sha(pg.v); let lo
+    if (c.via === 'bsb') { lo = RU.bsbPage(pg.v); if (lo.ok) { c.url = rec.url = lo.url; rec.bsb = { author: lo.author || 'unknown', tech: lo.tech }; if (lo.hold) rec.hold = lo.hold } } /* 그 소리의 CC0 줄 · 무손실 원본 주소를 페이지에서 */
+    else if (c.via === 'nps') { const b = RU.npsBlocks(pg.v).find((x) => x.url === c.url); lo = !b ? { ok: false, why: '페이지에 그 오디오 없음' } : !c.nps.statement.ok ? { ok: false, why: '목록 페이지에 공유 저작물 문구 없음' } : { ok: true, excerpt: `${c.nps.statement.excerpt} | 이 소리 Credit / Author: ${b.credit || '없음'}` }; if (b && !RU.npsCreditOk(b.credit)) rec.hold = `크레딧에 NPS 밖 이름(${b.credit || '없음'}) — 공동 · 외부 녹음이면 연방 공유 저작물 근거가 다 닿지 않음` }
+    else lo = RU.licenseOnPage(pg.v, rec.tier)
+    writeFileSync(join(OUT, 'pages', rec.id + '.html.gz'), gzipSync(pg.v)); rec.page = lo.ok ? { ok: true, sha256: h, excerpt: lo.excerpt, at: TODAY, copy: `pages/${rec.id}.html.gz` } : { ok: false, why: lo.why, sha256: h, at: TODAY, copy: `pages/${rec.id}.html.gz` } }
   if (!rec.page.ok) { recs.push(fill(rec, RU.exclude(rec))); continue }
   if (c.ia) { const r = await iaFile(c.ia); if (r.err) { rec.download = { sha256: 'none', why: r.err }; recs.push(fill(rec, ['받기 실패 ' + r.err])); continue } c.url = rec.url = r.url; rec.ia_file = { name: r.file, format: r.format, audio_files: r.files } }
   const dl = await get(c.url, { bin: true }); if (dl.err) { if (/HTTP (429|5\d\d)/.test(dl.err)) { later.push([c, rec]); continue } rec.download = { sha256: 'none', why: dl.err }; recs.push(fill(rec, ['받기 실패 ' + dl.err])); continue }
@@ -175,5 +198,5 @@ function fill(rec, why) { /* 빈칸 0: 못 잰 칸은 이유를 적은 값으로
 }
 rmSync(W, { recursive: true, force: true })
 const miss = recs.map((r) => [r.id, RU.missingKeys(r)]).filter(([, m]) => m.length)
-writeFileSync(join(OUT, KIND + '.json'), JSON.stringify({ format: 'djs-amb-ledger/2', made: TODAY, kind: KIND, queries: Q[KIND], rules: 'scripts/amb-rules.mjs', coverage: RU.kindCoverage(recs.filter((r) => r.measure && r.measure.duration)), missing: miss, unseen_by_budget: unseen, unseen_by_max: unseenMax, resumed_skip: resumed, recs }, null, 1))
+writeFileSync(join(OUT, KIND + '.json'), JSON.stringify({ format: 'djs-amb-ledger/2', made: TODAY, kind: KIND, queries: Q[KIND], rules: 'scripts/amb-rules.mjs', coverage: RU.kindCoverage(recs.filter((r) => r.measure && r.measure.duration)), missing: miss, unseen_by_budget: unseen, unseen_by_max: unseenMax, resumed_skip: resumed, curated: CUR, recs }, null, 1))
 console.log(KIND, '장부', recs.length, '통과', recs.filter((r) => !r.excluded.length).length, '빈칸', miss.length, '시간 예산으로 못 본 후보', unseen, '받기 상한으로 못 본 후보', unseenMax, '앞 장부에서 이어 받은 후보', resumed)

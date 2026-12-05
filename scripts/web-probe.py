@@ -24,5 +24,7 @@ for i, u in enumerate(urls):
         open(os.path.join(out, f'{i:02d}.links'), 'w').write('\n'.join(links))
         rec.update(title=(re.search(r'<title[^>]*>(.*?)</title>', t, re.S) or [None, ''])[1].strip()[:200], links=len(links), text_len=len(text))
         with gzip.open(os.path.join(out, f'{i:02d}.html.gz'), 'wb') as g: g.write(body)
+    elif t and ('text' in (rec.get('type') or '') or 'json' in (rec.get('type') or '')):  # 12-05 robots.txt · JSON 같은 글도 남김
+        open(os.path.join(out, f'{i:02d}.txt'), 'w').write(u + '\n\n' + t[:200000]); rec.update(text_len=len(t))
     summary.append(rec); print(json.dumps(rec, ensure_ascii=False))
 json.dump(summary, open(os.path.join(out, 'summary.json'), 'w'), ensure_ascii=False, indent=1)
