@@ -1,0 +1,24 @@
+# 웹 살펴보기(녹음 팩 v3 ⓐ-2b · 클로드가 시작): 세션 컨테이너가 못 여는 출처 페이지를 받아 probe 가지에 저장(상태 · 글 · 링크)
+name: web-probe
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: '저장 폴더 이름', required: true }
+      urls: { description: '주소(빈칸으로 나눔)', required: true }
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 받기
+        run: python3 scripts/web-probe.py "${{ github.event.inputs.name }}" ${{ github.event.inputs.urls }}
+      - name: 올리기
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          (git clone -q --depth 1 -b probe "$R" p || (mkdir p && cd p && git init -q -b probe))
+          rm -rf "p/${{ github.event.inputs.name }}" && cp -r "out/${{ github.event.inputs.name }}" p/
+          cd p && git add -A && git commit -q -m "살펴보기 ${{ github.event.inputs.name }}" && git push -q "$R" HEAD:probe
