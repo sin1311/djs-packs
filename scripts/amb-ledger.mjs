@@ -155,7 +155,7 @@ const recs = [], W = join(OUT, 'work'); mkdirSync(W, { recursive: true }); mkdir
 const order = cands.map((c, i) => [c, (c.via === 'openverse' ? 1 : 0) + (RU.licenseTier(c.license) === 1 ? 0 : 2) + i / 1000]).sort((a, b) => a[1] - b[1]).map(([c]) => c) /* 위키미디어 · 인터넷 아카이브(원본 파일) · CC0 먼저 */
 const BUDGET = +(process.env.BUDGET_MIN || 58) * 60000; let unseen = 0, unseenMax = 0 /* 12-04 시냇물 후보 141개로 70분 시간 끝에 걸려 결과를 잃음 — 예산이 끝나면 지금까지를 적고 멈춤 */
 const later = [], PREV = process.env.PREV_LEDGER, done = new Set(); let resumed = 0 /* 12-04 이어 하기: 앞 장부에서 이미 받아 잰 후보는 건너뜀(합칠 때 앞 장부에서 이어 실고 지금 규칙으로 다시 판정) — 상한에 걸린 종류를 처음부터 다시 받지 않게 */
-if (PREV && existsSync(PREV)) { try { for (const r of JSON.parse(readFileSync(PREV, 'utf8')).recs || []) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && r.measure && r.measure.duration != null && !r.measure.lib_tag) done.add(r.id) } /* 12-05 옛 라이브러리 흔적 검출(16진 ID 속 "bbc")에 걸린 원본은 다시 받아 잼 */ catch (e) { console.log('앞 장부 못 읽음', String(e).slice(0, 80)) } console.log(KIND, '앞 장부에서 받아 잰 후보', done.size) }
+if (PREV && existsSync(PREV)) { try { for (const r of JSON.parse(readFileSync(PREV, 'utf8')).recs || []) if (r.download && /^[0-9a-f]{64}$/.test(r.download.sha256 || '') && r.measure && r.measure.duration != null && !r.measure.lib_tag && !(process.env.REMEASURE_XMP && /XMP/.test(r.measure.tags_text || ''))) done.add(r.id) } /* 12-05 옛 라이브러리 흔적 검출(16진 ID 속 "bbc")에 걸린 원본은 다시 받아 잼 */ catch (e) { console.log('앞 장부 못 읽음', String(e).slice(0, 80)) } console.log(KIND, '앞 장부에서 받아 잰 후보', done.size) }
 for (const c of order) {
   if (done.has(c.id)) { resumed++; continue }
   if (Date.now() - T0 > BUDGET) { unseen++; continue }
