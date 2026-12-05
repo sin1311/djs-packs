@@ -52,6 +52,13 @@ export const JOIN_OK = 1.5 /* HEURISTIC — ⓐ-4 귀 비교(이음 A/B)로 다�
 export function neighborTable(segs, { max = 8, min = 2 } = {}) { const t = {}
   segs.forEach((a, i) => { const c = segs.map((b, j) => [j, i === j ? Infinity : joinCost(a.state.e, b.state.s)]).filter(([, v]) => v < Infinity).sort((p, q) => p[1] - q[1] || p[0] - q[0]); const good = c.filter(([, v]) => v <= JOIN_OK); t[i] = (good.length >= min ? good : c.slice(0, min)).slice(0, max).map(([j, v]) => [j, v]) })
   return t }
+/* ⓐ-4 재생 묶음(앱이 받는 파일): 종류마다 구간 일부만 약 64초(HEURISTIC — 저사양 메모리: 48 kHz 스테레오 16비트 64초 = 약 12 MB · 전부 받으면 종류당 30 MB 넘음)
+   고르기(결정적): 기계 귀 점수가 가장 높은 구간에서 시작 → 새 원본이면 +2 · 이미 고른 구간과 이음 좋음(JOIN_OK 안 · 양쪽 방향)마다 +0.5 · 기계 귀 점수 → 가장 높은 것(같으면 앞 번호) · 합이 예산에 닿으면 멈춤 · 시간 순 */
+export const PLAY_SEC = 64
+export function playSubset(segs, nb, budget = PLAY_SEC) { const n = segs.length, tot = segs.reduce((a, s) => a + s.len, 0); if (tot <= budget + 1e-6) return segs.map((_, i) => i)
+  const good = (a, b) => (nb[a] || []).some(([j, v]) => j === b && v <= JOIN_OK), ch = []; let best = 0; for (let i = 1; i < n; i++) if ((segs[i].own || 0) > (segs[best].own || 0)) best = i; ch.push(best); let sum = segs[best].len
+  while (sum < budget && ch.length < n) { let bj = -1, bs = -Infinity; for (let j = 0; j < n; j++) { if (ch.includes(j)) continue; const sc = (ch.some((c) => segs[c].src === segs[j].src) ? 0 : 2) + 0.5 * ch.filter((c) => good(c, j) || good(j, c)).length + (segs[j].own || 0); if (sc > bs) { bs = sc; bj = j } } ch.push(bj); sum += segs[bj].len }
+  return ch.sort((a, b) => a - b) }
 /* 지금 엔진용 조각: 구간 안에서만(경계를 넘지 않게) · 구간마다 고르게 돌아가며 · 16개까지 */
 export function grainsFrom(segs, { len = GRAIN, max = GRAINS_MAX } = {}) { const out = [], per = segs.map((s) => Math.max(0, Math.floor((s.len - 0.2) / len))); let r = 0
   while (out.length < max && per.some((p, i) => p > r)) { segs.forEach((s, i) => { if (out.length < max && per[i] > r) { const n = per[i], off = ((s.len - n * len) / 2) + r * len; out.push({ t0: +(s.t0 + off).toFixed(4), len, seg: i, src: s.src }) } }); r++ }
@@ -86,5 +93,6 @@ export function checkPack(m, kinds) { const bad = []
     if (!(o.sources || []).length) bad.push(k + ' 출처 없음')
     for (const s of o.sources || []) { if (!['cc0', 'pdm', 'us-gov-pd', 'by'].includes(s.basis)) bad.push(k + ' 권리 근거 ' + s.id); if (s.basis === 'by' && !s.credit_text) bad.push(k + ' BY 크레딧 ' + s.id); if (!/^[0-9a-f]{64}$/.test(s.orig_sha256 || '')) bad.push(k + ' 원본 sha ' + s.id) }
     const ids = new Set((o.sources || []).map((s) => s.id)); for (const g of o.segments || []) if (!ids.has(g.src)) bad.push(k + ' 구간 출처 ' + g.src)
+    { const pl = o.play, S = o.segments || []; if (!pl || !pl.file || !/^[0-9a-f]{64}$/.test(pl.sha256 || '') || !(pl.segs || []).length || pl.segs.length > 16) bad.push(k + ' 재생 묶음'); else { let t = 0; for (const q of pl.segs) { if (!S[q.i] || Math.abs(S[q.i].len - q.len) > 0.011 || Math.abs(q.t0 - t) > 0.011) bad.push(k + ' 재생 구간 ' + q.i); t += q.len } if (!(pl.sec >= t - 0.02)) bad.push(k + ' 재생 길이') } } /* ⓐ-4 재생 묶음: 구간 번호가 있고 · 길이 같음 · 이어 붙인 자리 그대로 · 16개 이하(앱 은행 구역 = 16 × 종류 + 번호) */
   }
   return { ok: !bad.length, bad } }
