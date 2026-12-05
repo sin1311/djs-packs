@@ -59,9 +59,19 @@ export function neighborTable(segs, { max = 8, min = 2 } = {}) { const t = {}
 export const PLAY_SEC = 64, PLAY_ONE_MIN = 32 /* HEURISTIC — 한 원본이 이만큼 있으면 섞지 않음(구간 12 ~ 20초 두 개 이상) */
 export function playSrc(segs, min = PLAY_ONE_MIN) { const by = {}; segs.forEach((s) => { const k = String(s.src); (by[k] = by[k] || { t: 0, o: 0, n: 0 }); by[k].t += s.len; by[k].o += s.own || 0; by[k].n++ })
   const best = Object.entries(by).sort((a, b) => b[1].t - a[1].t || b[1].o / b[1].n - a[1].o / a[1].n || (a[0] < b[0] ? -1 : 1))[0]; return best && best[1].t >= min - 1e-6 ? best[0] : null }
-export function playSubset(segs, nb, budget = PLAY_SEC) { const one = playSrc(segs), pool = segs.map((s, i) => i).filter((i) => one == null || String(segs[i].src) === one), tot = pool.reduce((a, i) => a + segs[i].len, 0); if (tot <= budget + 1e-6) return pool
-  const good = (a, b) => (nb[a] || []).some(([j, v]) => j === b && v <= JOIN_OK), ch = []; let best = pool[0]; for (const i of pool) if ((segs[i].own || 0) > (segs[best].own || 0)) best = i; ch.push(best); let sum = segs[best].len
-  while (sum < budget && ch.length < pool.length) { let bj = -1, bs = -Infinity; for (const j of pool) { if (ch.includes(j)) continue; const sc = (one != null || ch.some((c) => segs[c].src === segs[j].src) ? 0 : 2) + 0.5 * ch.filter((c) => good(c, j) || good(j, c)).length + (segs[j].own || 0); if (sc > bs) { bs = sc; bj = j } } ch.push(bj); sum += segs[bj].len }
+export const JOIN_FLOOR = 2.5, FLOOR_KINDS = ['stream', 'insects', 'rain', 'waves', 'wind', 'city'] /* 12-05 외부 답 1: 바닥형(층 둘 · 교차 2 ~ 4초)은 이음 상한을 2.0 ~ 2.5 로 넓혀도 됨(경험칙) · 사건형은 1.5 그대로 */
+/* 고르기(결정적 · 12-05 이음 먼저 판): 원본 하나의 구간이 16개 이하면 모든 묶음을 따져 ① 묶음 안에 좋은 이음(상한 ok · 양쪽 방향)이 있는 구간 비율 ② 길이(예산까지) ③ 덜 넘침 ④ 좋은 이음 수 ⑤ 기계 귀 합 순 · 길이는 min(예산, 32초) 이상 · 예산 + 가장 긴 구간 이하
+   (16개 넘으면 예전 탐욕 — 기계 귀 높은 구간부터 · 이음 좋은 짝 +0.5 · 섞을 땐 새 원본 +2) */
+export function playSubset(segs, nb, budget = PLAY_SEC, { ok = JOIN_OK } = {}) { const one = playSrc(segs), pool = segs.map((s, i) => i).filter((i) => one == null || String(segs[i].src) === one), tot = pool.reduce((a, i) => a + segs[i].len, 0); if (tot <= budget + 1e-6) return pool
+  const jc = (a, b) => (segs[a].state && segs[b].state ? joinCost(segs[a].state.e, segs[b].state.s) : ((nb[a] || []).find(([j]) => j === b) || [0, Infinity])[1]), good = (a, b) => jc(a, b) <= ok || jc(b, a) <= ok
+  if (pool.length <= 16) { const lo = Math.min(budget, PLAY_ONE_MIN), hi = budget + Math.max(...pool.map((i) => segs[i].len)), n = pool.length; let best = null, bs = null
+    for (let mask = 1; mask < (1 << n); mask++) { const ids = pool.filter((_, k) => (mask >> k) & 1), t = ids.reduce((a, i) => a + segs[i].len, 0); if (t < lo - 1e-6 || t > hi + 1e-6) continue
+      let cov = 0, links = 0, own = 0; for (const i of ids) { let c = 0; for (const j of ids) if (j !== i && good(i, j)) c++; if (c) cov++; links += c; own += segs[i].own || 0 }
+      const sc = [cov / ids.length, Math.min(t, budget), -t, links, own]; let better = !bs; if (bs) for (let q = 0; q < sc.length; q++) { if (sc[q] > bs[q] + 1e-9) { better = true; break } if (sc[q] < bs[q] - 1e-9) break }
+      if (better) { best = ids; bs = sc } }
+    if (best) return best }
+  const ch = []; let best = pool[0]; for (const i of pool) if ((segs[i].own || 0) > (segs[best].own || 0)) best = i; ch.push(best); let sum = segs[best].len
+  while (sum < budget && ch.length < pool.length) { let bj = -1, bsc = -Infinity; for (const j of pool) { if (ch.includes(j)) continue; const sc = (one != null || ch.some((c) => segs[c].src === segs[j].src) ? 0 : 2) + 0.5 * ch.filter((c) => good(c, j) || good(j, c)).length + (segs[j].own || 0); if (sc > bsc) { bsc = sc; bj = j } } ch.push(bj); sum += segs[bj].len }
   return ch.sort((a, b) => a - b) }
 /* 지금 엔진용 조각: 구간 안에서만(경계를 넘지 않게) · 구간마다 고르게 돌아가며 · 16개까지 */
 export function grainsFrom(segs, { len = GRAIN, max = GRAINS_MAX } = {}) { const out = [], per = segs.map((s) => Math.max(0, Math.floor((s.len - 0.2) / len))); let r = 0
