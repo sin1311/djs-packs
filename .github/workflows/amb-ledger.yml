@@ -45,6 +45,9 @@ jobs:
       - name: 앞 장부(이어 하기)
         if: github.event.inputs.fresh != 'yes'
         run: git fetch -q --depth 1 origin amb-v3-ledger && git show "FETCH_HEAD:${{ matrix.kind }}.json" > prev-ledger.json || rm -f prev-ledger.json
+      - name: 사람이 받은 원본(릴리스 amb-manual — 빅사운드뱅크처럼 로봇 받기를 막은 곳은 사람이 받아 이 릴리스에 올림 · 12-05)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: mkdir -p amb-manual && (gh release download amb-manual -R "${{ github.repository }}" -D amb-manual -p '*.flac' -p '*.wav' -p '*.aif*' --clobber || echo '릴리스 없음 · 건너뜀') && ls -la amb-manual | head -40
       - name: 장부
         timeout-minutes: 335
         env: { BUDGET_MIN: "${{ github.event.inputs.budget || '58' }}", PREV_LEDGER: prev-ledger.json, SOURCES: "${{ github.event.inputs.sources }}", REMEASURE_XMP: "${{ github.event.inputs.remeasure_xmp == 'yes' && '1' || '' }}" }
