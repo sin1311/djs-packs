@@ -1,0 +1,2064 @@
+{
+ "format": "djs-amb/2",
+ "made": "2026-12-05",
+ "ledger": "d4bf960b72a1ca0eb28de35c8790947413bf79c0",
+ "rules": "djs-packs scripts/amb-pack.mjs · amb-packlib.mjs(시험 amb-packlib.test.mjs)",
+ "note": "장면 소리 팩 v3 — 장부(amb-v3-ledger)에서 통과한 원본만 · 원본에서 한 번만 인코딩(손실 원본 B 는 한 번 더 손실) · 출처마다 권리 근거가 다름(credits.json · licenses/) · 학습 금지 표시(no_training)가 있는 원본은 어떤 모델 학습에도 쓰지 않음",
+ "sr": 48000,
+ "lufs": -26,
+ "tp_db": -2,
+ "xfade_s": [
+  2,
+  4
+ ],
+ "kinds": {
+  "birds": {
+   "file": "birds.ogg",
+   "sha256": "c17d80610af5693929d5c31a52cdcb7445f17df858405fe820f6769d9ca31700",
+   "bytes": 1143684,
+   "kbps": 64,
+   "file_hq": "birds.hq.ogg",
+   "sha256_hq": "9a7f4e01c59bf605b1cbf9d438feaa4f34da412606d719add418b6a8e2c760b8",
+   "bytes_hq": 1705840,
+   "kbps_hq": 96,
+   "channels": 2,
+   "near": false,
+   "sec": 160,
+   "lufs": -26,
+   "tp_db": -9.5,
+   "play_gain_db": 9.89,
+   "target_db": -18.5,
+   "seg_len": 16,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 16,
+     "src": "nps-yell-YELLDawnChorus",
+     "at_s": 8,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -42.15,
+       "peak_db": -27.79,
+       "centroid_hz": 3862,
+       "b3_db": [
+        -11.72,
+        -2.18,
+        -4.86
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      },
+      "e": {
+       "rms_db": -43.3,
+       "peak_db": -28.92,
+       "centroid_hz": 4787,
+       "b3_db": [
+        -12.16,
+        -4.26,
+        -2.49
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 16,
+     "len": 16,
+     "src": "nps-yell-YELLDawnChorus",
+     "at_s": 40,
+     "own": 0.939,
+     "state": {
+      "s": {
+       "rms_db": -46.29,
+       "peak_db": -31.85,
+       "centroid_hz": 4912,
+       "b3_db": [
+        -9.82,
+        -4.01,
+        -3.02
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      },
+      "e": {
+       "rms_db": -43.37,
+       "peak_db": -23.93,
+       "centroid_hz": 2934,
+       "b3_db": [
+        -14.78,
+        -1.11,
+        -7.16
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 32,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 208,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -38.56,
+       "peak_db": -25.49,
+       "centroid_hz": 1646,
+       "b3_db": [
+        -7.04,
+        -1.03,
+        -18.69
+       ],
+       "lr_corr": 0.834,
+       "bal_db": 0.49,
+       "events_per_s": 4
+      },
+      "e": {
+       "rms_db": -32.75,
+       "peak_db": -19.64,
+       "centroid_hz": 2225,
+       "b3_db": [
+        -12.32,
+        -0.28,
+        -24.81
+       ],
+       "lr_corr": 0.867,
+       "bal_db": 1.52,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 48,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 232,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -36.26,
+       "peak_db": -22.31,
+       "centroid_hz": 2166,
+       "b3_db": [
+        -12.58,
+        -0.31,
+        -18.56
+       ],
+       "lr_corr": 0.787,
+       "bal_db": -0.67,
+       "events_per_s": 4
+      },
+      "e": {
+       "rms_db": -33.34,
+       "peak_db": -20.09,
+       "centroid_hz": 2693,
+       "b3_db": [
+        -17.84,
+        -0.3,
+        -12.92
+       ],
+       "lr_corr": 0.671,
+       "bal_db": -0.69,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 64,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 256,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -33.39,
+       "peak_db": -18.38,
+       "centroid_hz": 2559,
+       "b3_db": [
+        -16.36,
+        -0.12,
+        -23.33
+       ],
+       "lr_corr": 0.704,
+       "bal_db": 0.45,
+       "events_per_s": 4
+      },
+      "e": {
+       "rms_db": -32.67,
+       "peak_db": -19.43,
+       "centroid_hz": 2749,
+       "b3_db": [
+        -16.47,
+        -0.16,
+        -18.75
+       ],
+       "lr_corr": 0.853,
+       "bal_db": -1.21,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 80,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 368,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -25.72,
+       "peak_db": -10.82,
+       "centroid_hz": 2591,
+       "b3_db": [
+        -25.43,
+        -0.02,
+        -30.14
+       ],
+       "lr_corr": 0.923,
+       "bal_db": -2.35,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -34.46,
+       "peak_db": -21.78,
+       "centroid_hz": 2267,
+       "b3_db": [
+        -14.03,
+        -0.2,
+        -22.78
+       ],
+       "lr_corr": 0.794,
+       "bal_db": -0.27,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 96,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 408,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -32.97,
+       "peak_db": -20.81,
+       "centroid_hz": 2196,
+       "b3_db": [
+        -12.44,
+        -0.42,
+        -14.58
+       ],
+       "lr_corr": 0.662,
+       "bal_db": -2.14,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -32.7,
+       "peak_db": -19.92,
+       "centroid_hz": 2066,
+       "b3_db": [
+        -8.15,
+        -0.8,
+        -17.93
+       ],
+       "lr_corr": 0.669,
+       "bal_db": -0.67,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 112,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 440,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -28.82,
+       "peak_db": -16.66,
+       "centroid_hz": 2497,
+       "b3_db": [
+        -13.18,
+        -0.29,
+        -18.11
+       ],
+       "lr_corr": 0.934,
+       "bal_db": 0.19,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -33.31,
+       "peak_db": -20.18,
+       "centroid_hz": 2188,
+       "b3_db": [
+        -9.62,
+        -0.67,
+        -14.69
+       ],
+       "lr_corr": 0.731,
+       "bal_db": -0.72,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 128,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 552,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -30.16,
+       "peak_db": -18.61,
+       "centroid_hz": 2289,
+       "b3_db": [
+        -14.4,
+        -0.18,
+        -24.11
+       ],
+       "lr_corr": 0.879,
+       "bal_db": 0.65,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -27.61,
+       "peak_db": -11.25,
+       "centroid_hz": 2141,
+       "b3_db": [
+        -12.81,
+        -0.26,
+        -22.49
+       ],
+       "lr_corr": 0.766,
+       "bal_db": -0.43,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 144,
+     "len": 16,
+     "src": "ia-img-20200518-0500324",
+     "at_s": 576,
+     "own": 0.97,
+     "state": {
+      "s": {
+       "rms_db": -34.38,
+       "peak_db": -19.33,
+       "centroid_hz": 2357,
+       "b3_db": [
+        -10.28,
+        -0.62,
+        -14.13
+       ],
+       "lr_corr": 0.641,
+       "bal_db": 0.25,
+       "events_per_s": 0
+      },
+      "e": {
+       "rms_db": -30.4,
+       "peak_db": -17.63,
+       "centroid_hz": 2504,
+       "b3_db": [
+        -16.46,
+        -0.11,
+        -26.26
+       ],
+       "lr_corr": 0.626,
+       "bal_db": 0.7,
+       "events_per_s": 0
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      1,
+      2.331
+     ],
+     [
+      3,
+      6.987
+     ]
+    ],
+    "1": [
+     [
+      0,
+      3.235
+     ],
+     [
+      3,
+      5.595
+     ]
+    ],
+    "2": [
+     [
+      4,
+      1.773
+     ],
+     [
+      8,
+      1.999
+     ]
+    ],
+    "3": [
+     [
+      4,
+      2.116
+     ],
+     [
+      6,
+      2.811
+     ]
+    ],
+    "4": [
+     [
+      3,
+      2.549
+     ],
+     [
+      6,
+      2.645
+     ]
+    ],
+    "5": [
+     [
+      3,
+      1.36
+     ],
+     [
+      4,
+      1.373
+     ]
+    ],
+    "6": [
+     [
+      3,
+      2.021
+     ],
+     [
+      4,
+      2.481
+     ]
+    ],
+    "7": [
+     [
+      6,
+      1.5
+     ],
+     [
+      3,
+      1.74
+     ]
+    ],
+    "8": [
+     [
+      7,
+      1.788
+     ],
+     [
+      6,
+      3.341
+     ]
+    ],
+    "9": [
+     [
+      4,
+      2.552
+     ],
+     [
+      8,
+      2.718
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.2,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLDawnChorus"
+    },
+    {
+     "t0": 2.8,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLDawnChorus"
+    },
+    {
+     "t0": 16.2,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLDawnChorus"
+    },
+    {
+     "t0": 18.8,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLDawnChorus"
+    },
+    {
+     "t0": 32.2,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 34.8,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 48.2,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 50.8,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 64.2,
+     "len": 2.6,
+     "seg": 4,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 66.8,
+     "len": 2.6,
+     "seg": 4,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 80.2,
+     "len": 2.6,
+     "seg": 5,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 82.8,
+     "len": 2.6,
+     "seg": 5,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 96.2,
+     "len": 2.6,
+     "seg": 6,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 112.2,
+     "len": 2.6,
+     "seg": 7,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 128.2,
+     "len": 2.6,
+     "seg": 8,
+     "src": "ia-img-20200518-0500324"
+    },
+    {
+     "t0": 144.2,
+     "len": 2.6,
+     "seg": 9,
+     "src": "ia-img-20200518-0500324"
+    }
+   ],
+   "sources": [
+    {
+     "id": "nps-yell-YELLDawnChorus",
+     "title": "Dawn Chorus — Immerse yourself in some early morning birdsong recorded near Mammoth Hot Springs.",
+     "creator": "NPS/Jennifer Jerrett",
+     "landing": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-dawnchorus.htm#yell-YELLDawnChorus.mp3",
+     "provider": "nps_gov",
+     "license": "pd",
+     "license_version": "",
+     "basis": "us-gov-pd",
+     "license_url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+     "credit_required": false,
+     "credit_requested": "National Park Service",
+     "credit_text": "Dawn Chorus — Immerse yourself in some early morning birdsong recorded near Mammoth Hot Springs. — National Park Service (NPS/Jennifer Jerrett)",
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "e730f8ccfa978ff0c714a82dd94134d60fcb268ee2bf0e66a0691f1f84e3d7aa",
+     "grade": "B",
+     "channels_orig": 1,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/nps-yell-YELLDawnChorus.html.gz"
+    },
+    {
+     "id": "ia-img-20200518-0500324",
+     "title": "Dawn Chorus Osturňa",
+     "creator": "Tobiáš Potočný",
+     "landing": "https://archive.org/details/img-20200518-0500324",
+     "provider": "internet_archive",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "d85e9ce8293e4e1303ca9d81a144e69a4c6807b2c752e3bdaac7062443f0244f",
+     "grade": "B",
+     "channels_orig": 2,
+     "lossy_orig": true,
+     "no_training": false,
+     "human_check": {
+      "rights_ok": true,
+      "at": "2026-12-05"
+     },
+     "page_copy": "pages/ia-img-20200518-0500324.html.gz"
+    }
+   ]
+  },
+  "stream": {
+   "file": "stream.ogg",
+   "sha256": "c2851511c5e88fb6237a0830b61c86d4704e9af3d6797f420a789dbf390ad948",
+   "bytes": 310761,
+   "kbps": 160,
+   "file_hq": "stream.hq.ogg",
+   "sha256_hq": "c2851511c5e88fb6237a0830b61c86d4704e9af3d6797f420a789dbf390ad948",
+   "bytes_hq": 310761,
+   "kbps_hq": 160,
+   "channels": 2,
+   "near": false,
+   "sec": 16,
+   "lufs": -26,
+   "tp_db": -8.2,
+   "play_gain_db": 6.46,
+   "target_db": -19.7,
+   "seg_len": 16,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 16,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101",
+     "at_s": 16,
+     "own": 0.606,
+     "state": {
+      "s": {
+       "rms_db": -26.78,
+       "peak_db": -14.19,
+       "centroid_hz": 223,
+       "b3_db": [
+        -0.73,
+        -8.16,
+        -28.57
+       ],
+       "lr_corr": 0.962,
+       "bal_db": -0.45,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -27.58,
+       "peak_db": -16.08,
+       "centroid_hz": 199,
+       "b3_db": [
+        -0.71,
+        -8.33,
+        -24.27
+       ],
+       "lr_corr": 0.978,
+       "bal_db": -0.16,
+       "events_per_s": 4
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": []
+   },
+   "grains": [
+    {
+     "t0": 0.2,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+    },
+    {
+     "t0": 2.8,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+    },
+    {
+     "t0": 5.4,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+    },
+    {
+     "t0": 8,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+    },
+    {
+     "t0": 10.6,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+    },
+    {
+     "t0": 13.2,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+    }
+   ],
+   "sources": [
+    {
+     "id": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101",
+     "title": "Soundscape - Geyser Hill — Water outflow on Geyser Hill trickles as it passes underneath the boardwalk. Binaural recording, best heard through headphones.",
+     "creator": "NPS/Peter Comley",
+     "landing": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-soundscapes.htm#yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101.mp3",
+     "provider": "nps_gov",
+     "license": "pd",
+     "license_version": "",
+     "basis": "us-gov-pd",
+     "license_url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+     "credit_required": false,
+     "credit_requested": "National Park Service",
+     "credit_text": "Soundscape - Geyser Hill — Water outflow on Geyser Hill trickles as it passes underneath the boardwalk. Binaural recording, best heard through headphones. — National Park Service (NPS/Peter Comley)",
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "8c31cac7af13098fe4fa580aa8945dd49cab0d635a571f797a351b8de3e8a9ba",
+     "grade": "B",
+     "channels_orig": 2,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101.html.gz"
+    }
+   ]
+  },
+  "fire": {
+   "file": "fire.ogg",
+   "sha256": "351c08dae82c03f2207d677f639cdf1d3ac994e18d773d89a1bc383cbde11fb0",
+   "bytes": 650407,
+   "kbps": 160,
+   "file_hq": "fire.hq.ogg",
+   "sha256_hq": "351c08dae82c03f2207d677f639cdf1d3ac994e18d773d89a1bc383cbde11fb0",
+   "bytes_hq": 650407,
+   "kbps_hq": 160,
+   "channels": 2,
+   "near": false,
+   "sec": 32.87,
+   "lufs": -26,
+   "tp_db": -3.5,
+   "play_gain_db": -5.14,
+   "target_db": -28.1,
+   "seg_len": 16,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 16.52,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3",
+     "at_s": 0,
+     "own": 0.758,
+     "state": {
+      "s": {
+       "rms_db": -52.09,
+       "peak_db": -37.21,
+       "centroid_hz": 374,
+       "b3_db": [
+        -0.52,
+        -10.66,
+        -15.76
+       ],
+       "lr_corr": 0.887,
+       "bal_db": -0.48,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -23.49,
+       "peak_db": -12.28,
+       "centroid_hz": 200,
+       "b3_db": [
+        -0.21,
+        -14.77,
+        -18.93
+       ],
+       "lr_corr": 0.903,
+       "bal_db": 0.33,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 16.52,
+     "len": 16.35,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3",
+     "at_s": 30.16,
+     "own": 0.848,
+     "state": {
+      "s": {
+       "rms_db": -24.28,
+       "peak_db": -14.67,
+       "centroid_hz": 190,
+       "b3_db": [
+        -0.22,
+        -14.15,
+        -19.7
+       ],
+       "lr_corr": 0.937,
+       "bal_db": -0.26,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -28.35,
+       "peak_db": -13.62,
+       "centroid_hz": 429,
+       "b3_db": [
+        -0.66,
+        -9.35,
+        -15.93
+       ],
+       "lr_corr": 0.909,
+       "bal_db": -0.58,
+       "events_per_s": 6
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      1,
+      0.792
+     ]
+    ],
+    "1": [
+     [
+      0,
+      9.021
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.46,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 3.06,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 5.66,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 8.26,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 10.86,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 13.46,
+     "len": 2.6,
+     "seg": 0,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 16.895,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 19.495,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 22.095,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 24.695,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 27.295,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    },
+    {
+     "t0": 29.895,
+     "len": 2.6,
+     "seg": 1,
+     "src": "nps-yell-YELLMapleFire20160814T04ms3"
+    }
+   ],
+   "sources": [
+    {
+     "id": "nps-yell-YELLMapleFire20160814T04ms3",
+     "title": "Maple Fire, 10 am — This was recorded about 15 feet away from a stand of small, burning lodgepole pine trees. At about 14 seconds, you'll hear a small clump of trees burst into flames, or \"torch.\"",
+     "creator": "NPS/Jennifer Jerrett",
+     "landing": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm#yell-YELLMapleFire20160814T04ms3.mp3",
+     "provider": "nps_gov",
+     "license": "pd",
+     "license_version": "",
+     "basis": "us-gov-pd",
+     "license_url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+     "credit_required": false,
+     "credit_requested": "National Park Service",
+     "credit_text": "Maple Fire, 10 am — This was recorded about 15 feet away from a stand of small, burning lodgepole pine trees. At about 14 seconds, you'll hear a small clump of trees burst into flames, or \"torch.\" — National Park Service (NPS/Jennifer Jerrett)",
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "15d698e6620f17e027b07b96f3dde2632f0e2dbf6d224dc939a6e86010d149d1",
+     "grade": "B",
+     "channels_orig": 2,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/nps-yell-YELLMapleFire20160814T04ms3.html.gz"
+    }
+   ]
+  },
+  "insects": {
+   "file": "insects.ogg",
+   "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
+   "bytes": 776254,
+   "kbps": 128,
+   "file_hq": "insects.hq.ogg",
+   "sha256_hq": "9c7cc211076137e24235697ce93b2617c12f3978d2158de892080ea505e5060c",
+   "bytes_hq": 947532,
+   "kbps_hq": 160,
+   "channels": 2,
+   "near": false,
+   "sec": 64,
+   "lufs": -26,
+   "tp_db": -13.4,
+   "play_gain_db": 6.81,
+   "target_db": -21.4,
+   "seg_len": 16,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 16,
+     "src": "ia-grills-diferents-collserola",
+     "at_s": 32,
+     "own": 0.667,
+     "state": {
+      "s": {
+       "rms_db": -40.71,
+       "peak_db": -26.9,
+       "centroid_hz": 6749,
+       "b3_db": [
+        -4.48,
+        -19.76,
+        -1.98
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -39.88,
+       "peak_db": -25.09,
+       "centroid_hz": 7276,
+       "b3_db": [
+        -5.24,
+        -18.62,
+        -1.63
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 16,
+     "len": 16,
+     "src": "ia-grills-diferents-collserola",
+     "at_s": 88,
+     "own": 0.818,
+     "state": {
+      "s": {
+       "rms_db": -36.08,
+       "peak_db": -24.26,
+       "centroid_hz": 6735,
+       "b3_db": [
+        -5,
+        -21.46,
+        -1.7
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -33.15,
+       "peak_db": -19.73,
+       "centroid_hz": 7041,
+       "b3_db": [
+        -5.29,
+        -23.33,
+        -1.55
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 32,
+     "len": 16,
+     "src": "ia-grills-diferents-collserola",
+     "at_s": 136,
+     "own": 0.727,
+     "state": {
+      "s": {
+       "rms_db": -34.57,
+       "peak_db": -20.03,
+       "centroid_hz": 3379,
+       "b3_db": [
+        -5,
+        -14.15,
+        -1.9
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -31.08,
+       "peak_db": -18.98,
+       "centroid_hz": 4778,
+       "b3_db": [
+        -11.97,
+        -13.28,
+        -0.51
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 48,
+     "len": 16,
+     "src": "ia-grills-diferents-collserola",
+     "at_s": 160,
+     "own": 0.788,
+     "state": {
+      "s": {
+       "rms_db": -29.48,
+       "peak_db": -16.73,
+       "centroid_hz": 4821,
+       "b3_db": [
+        -12.5,
+        -13.52,
+        -0.46
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -28.28,
+       "peak_db": -13.36,
+       "centroid_hz": 4833,
+       "b3_db": [
+        -13.49,
+        -13.9,
+        -0.39
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      1,
+      1.752
+     ],
+     [
+      3,
+      5.782
+     ]
+    ],
+    "1": [
+     [
+      0,
+      3.543
+     ],
+     [
+      3,
+      4.325
+     ]
+    ],
+    "2": [
+     [
+      3,
+      1.128
+     ],
+     [
+      1,
+      4.519
+     ]
+    ],
+    "3": [
+     [
+      1,
+      5.504
+     ],
+     [
+      2,
+      5.983
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.2,
+     "len": 2.6,
+     "seg": 0,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 2.8,
+     "len": 2.6,
+     "seg": 0,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 5.4,
+     "len": 2.6,
+     "seg": 0,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 8,
+     "len": 2.6,
+     "seg": 0,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 16.2,
+     "len": 2.6,
+     "seg": 1,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 18.8,
+     "len": 2.6,
+     "seg": 1,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 21.4,
+     "len": 2.6,
+     "seg": 1,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 24,
+     "len": 2.6,
+     "seg": 1,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 32.2,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 34.8,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 37.4,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 40,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 48.2,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 50.8,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 53.4,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ia-grills-diferents-collserola"
+    },
+    {
+     "t0": 56,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ia-grills-diferents-collserola"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ia-grills-diferents-collserola",
+     "title": "Grills Diferents Collserola",
+     "creator": "Albert Murillo",
+     "landing": "https://archive.org/details/grills-diferents-collserola",
+     "provider": "internet_archive",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "c72b32459513131e09c3968497547d4266de057173f1627dc42e4584d5cc6853",
+     "grade": "A",
+     "channels_orig": 2,
+     "lossy_orig": false,
+     "no_training": false,
+     "human_check": {
+      "rights_ok": true,
+      "at": "2026-12-05"
+     },
+     "page_copy": "pages/ia-grills-diferents-collserola.html.gz"
+    }
+   ]
+  },
+  "typing": {
+   "file": "typing.ogg",
+   "sha256": "6f26b7a4358197e76462ee84083f3b7e7eb6e4c049bc0fcb1049175e67dc0169",
+   "bytes": 681923,
+   "kbps": 32,
+   "file_hq": "typing.hq.ogg",
+   "sha256_hq": "db7fe5d934a1b96f5244bb6c0c5c57754abbdd44e53e8760c361a048f53b9ca5",
+   "bytes_hq": 1060607,
+   "kbps_hq": 48,
+   "channels": 1,
+   "near": true,
+   "sec": 164.7,
+   "lufs": -34.2,
+   "tp_db": -2,
+   "play_gain_db": -2.02,
+   "target_db": -31,
+   "seg_len": 12,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 13.72,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "at_s": 106.41,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -45.66,
+       "peak_db": -19.06,
+       "centroid_hz": 3192,
+       "b3_db": [
+        -9.58,
+        -1.76,
+        -6.53
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -45.04,
+       "peak_db": -19.84,
+       "centroid_hz": 2722,
+       "b3_db": [
+        -12.27,
+        -0.91,
+        -8.86
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 13.72,
+     "len": 14.37,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "at_s": 160.57,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -41.85,
+       "peak_db": -12.65,
+       "centroid_hz": 6102,
+       "b3_db": [
+        -12.43,
+        -4.82,
+        -2.12
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -41.83,
+       "peak_db": -16.05,
+       "centroid_hz": 4278,
+       "b3_db": [
+        -12.04,
+        -2.47,
+        -4.31
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 28.09,
+     "len": 13,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "at_s": 214.61,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -37.68,
+       "peak_db": -11.49,
+       "centroid_hz": 4856,
+       "b3_db": [
+        -15.11,
+        -2.34,
+        -4.13
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -43.71,
+       "peak_db": -15.83,
+       "centroid_hz": 3752,
+       "b3_db": [
+        -12.08,
+        -2.03,
+        -5.07
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 41.09,
+     "len": 12,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "at_s": 294,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -39.31,
+       "peak_db": -17.63,
+       "centroid_hz": 3440,
+       "b3_db": [
+        -15.23,
+        -1.46,
+        -5.93
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -40.84,
+       "peak_db": -15.06,
+       "centroid_hz": 5403,
+       "b3_db": [
+        -12.63,
+        -3.43,
+        -3.09
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      }
+     }
+    },
+    {
+     "t0": 53.09,
+     "len": 15.51,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "at_s": 310.07,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -42.27,
+       "peak_db": -15.11,
+       "centroid_hz": 3543,
+       "b3_db": [
+        -12.5,
+        -1.61,
+        -5.95
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -58.65,
+       "peak_db": -43.33,
+       "centroid_hz": 221,
+       "b3_db": [
+        -0.41,
+        -10.82,
+        -21.31
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 68.6,
+     "len": 10.56,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "at_s": 552.38,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -41.8,
+       "peak_db": -10.46,
+       "centroid_hz": 8193,
+       "b3_db": [
+        -17.8,
+        -8.95,
+        -0.68
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -58.58,
+       "peak_db": -43.44,
+       "centroid_hz": 184,
+       "b3_db": [
+        -0.33,
+        -11.51,
+        -26.05
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 79.16,
+     "len": 13.43,
+     "src": "wm-23993190",
+     "at_s": 5.91,
+     "own": 0.917,
+     "state": {
+      "s": {
+       "rms_db": -39.17,
+       "peak_db": -11.08,
+       "centroid_hz": 1621,
+       "b3_db": [
+        -6.08,
+        -1.45,
+        -14.29
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -39.66,
+       "peak_db": -15.01,
+       "centroid_hz": 1396,
+       "b3_db": [
+        -3.05,
+        -3.57,
+        -11.91
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 92.59,
+     "len": 9.8,
+     "src": "wm-23993190",
+     "at_s": 25.19,
+     "own": 0.917,
+     "state": {
+      "s": {
+       "rms_db": -41.23,
+       "peak_db": -15.55,
+       "centroid_hz": 2507,
+       "b3_db": [
+        -8.12,
+        -1.76,
+        -7.48
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -57.07,
+       "peak_db": -46.84,
+       "centroid_hz": 375,
+       "b3_db": [
+        -1.84,
+        -4.82,
+        -18.17
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 102.39,
+     "len": 13.53,
+     "src": "wm-23993201",
+     "at_s": 5.21,
+     "own": 0.958,
+     "state": {
+      "s": {
+       "rms_db": -39.68,
+       "peak_db": -14.68,
+       "centroid_hz": 2324,
+       "b3_db": [
+        -8.45,
+        -1.31,
+        -9.31
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -40.99,
+       "peak_db": -13.4,
+       "centroid_hz": 2205,
+       "b3_db": [
+        -11.87,
+        -0.71,
+        -10.64
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 115.92,
+     "len": 10.14,
+     "src": "wm-23993201",
+     "at_s": 24.3,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -35.84,
+       "peak_db": -7.83,
+       "centroid_hz": 2021,
+       "b3_db": [
+        -14.59,
+        -0.24,
+        -17.41
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -45.95,
+       "peak_db": -22.49,
+       "centroid_hz": 1318,
+       "b3_db": [
+        -3.44,
+        -3,
+        -13.46
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 126.06,
+     "len": 13.07,
+     "src": "wm-23998943",
+     "at_s": 17.74,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -32.4,
+       "peak_db": -14.15,
+       "centroid_hz": 716,
+       "b3_db": [
+        -4.91,
+        -1.86,
+        -15.92
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -32.31,
+       "peak_db": -10.72,
+       "centroid_hz": 954,
+       "b3_db": [
+        -6.38,
+        -1.27,
+        -16.35
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 139.13,
+     "len": 11.4,
+     "src": "wm-23998943",
+     "at_s": 35.79,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -31.25,
+       "peak_db": -13.69,
+       "centroid_hz": 1197,
+       "b3_db": [
+        -7.26,
+        -1.41,
+        -10.53
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -28.99,
+       "peak_db": -6.24,
+       "centroid_hz": 1058,
+       "b3_db": [
+        -7.48,
+        -1.32,
+        -10.78
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 150.53,
+     "len": 14.17,
+     "src": "wm-23998943",
+     "at_s": 65.57,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -28.98,
+       "peak_db": -8.85,
+       "centroid_hz": 972,
+       "b3_db": [
+        -7.82,
+        -1,
+        -13.88
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -34.89,
+       "peak_db": -15.04,
+       "centroid_hz": 588,
+       "b3_db": [
+        -7.72,
+        -0.84,
+        -21.48
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 2
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      4,
+      2.004
+     ],
+     [
+      7,
+      2.539
+     ]
+    ],
+    "1": [
+     [
+      4,
+      1.437
+     ],
+     [
+      7,
+      2.391
+     ]
+    ],
+    "2": [
+     [
+      4,
+      1.289
+     ],
+     [
+      0,
+      1.469
+     ]
+    ],
+    "3": [
+     [
+      1,
+      0.901
+     ],
+     [
+      2,
+      1.745
+     ]
+    ],
+    "4": [
+     [
+      10,
+      13.704
+     ],
+     [
+      6,
+      14.57
+     ]
+    ],
+    "5": [
+     [
+      10,
+      15.166
+     ],
+     [
+      0,
+      15.735
+     ]
+    ],
+    "6": [
+     [
+      7,
+      3.654
+     ],
+     [
+      8,
+      3.831
+     ]
+    ],
+    "7": [
+     [
+      10,
+      12.776
+     ],
+     [
+      0,
+      13.346
+     ]
+    ],
+    "8": [
+     [
+      7,
+      1.114
+     ],
+     [
+      4,
+      2.813
+     ]
+    ],
+    "9": [
+     [
+      0,
+      3.84
+     ],
+     [
+      6,
+      4.275
+     ]
+    ],
+    "10": [
+     [
+      11,
+      1.577
+     ],
+     [
+      12,
+      2.012
+     ]
+    ],
+    "11": [
+     [
+      12,
+      1.061
+     ],
+     [
+      10,
+      2.949
+     ]
+    ],
+    "12": [
+     [
+      10,
+      3.68
+     ],
+     [
+      11,
+      5.76
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.36,
+     "len": 2.6,
+     "seg": 0,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 2.96,
+     "len": 2.6,
+     "seg": 0,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 14.405,
+     "len": 2.6,
+     "seg": 1,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 17.005,
+     "len": 2.6,
+     "seg": 1,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 29.39,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 31.99,
+     "len": 2.6,
+     "seg": 2,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 41.89,
+     "len": 2.6,
+     "seg": 3,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 54.345,
+     "len": 2.6,
+     "seg": 4,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 69.98,
+     "len": 2.6,
+     "seg": 5,
+     "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f"
+    },
+    {
+     "t0": 79.375,
+     "len": 2.6,
+     "seg": 6,
+     "src": "wm-23993190"
+    },
+    {
+     "t0": 93.59,
+     "len": 2.6,
+     "seg": 7,
+     "src": "wm-23993190"
+    },
+    {
+     "t0": 102.655,
+     "len": 2.6,
+     "seg": 8,
+     "src": "wm-23993201"
+    },
+    {
+     "t0": 117.09,
+     "len": 2.6,
+     "seg": 9,
+     "src": "wm-23993201"
+    },
+    {
+     "t0": 127.395,
+     "len": 2.6,
+     "seg": 10,
+     "src": "wm-23998943"
+    },
+    {
+     "t0": 139.63,
+     "len": 2.6,
+     "seg": 11,
+     "src": "wm-23998943"
+    },
+    {
+     "t0": 151.115,
+     "len": 2.6,
+     "seg": 12,
+     "src": "wm-23998943"
+    }
+   ],
+   "sources": [
+    {
+     "id": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
+     "title": "399603 dustin-davis typing",
+     "creator": "Dustin_Davis",
+     "landing": "https://commons.wikimedia.org/w/index.php?curid=117675662",
+     "provider": "wikimedia_audio",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "f735b322d0f53e6f890cc56694fa70a903d4cb7835e1977612db651315681725",
+     "grade": "A",
+     "channels_orig": 2,
+     "lossy_orig": false,
+     "no_training": false,
+     "human_check": {
+      "rights_ok": true,
+      "at": "2026-12-05"
+     },
+     "page_copy": "pages/ov-9b7f95f2-e651-4227-8e1c-258db7786f8f.html.gz"
+    },
+    {
+     "id": "wm-23993190",
+     "title": "Typing hunt and peck.ogg",
+     "creator": "teto_yasha",
+     "landing": "https://commons.wikimedia.org/wiki/File:Typing_hunt_and_peck.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "ebe85fcea1198ef09d24df3ba5672e3a372c2eb145313dcf75f5dbbe9843eb27",
+     "grade": "B",
+     "channels_orig": 1,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23993190.html.gz"
+    },
+    {
+     "id": "wm-23993201",
+     "title": "Typing medium speed.ogg",
+     "creator": "teto_yasha",
+     "landing": "https://commons.wikimedia.org/wiki/File:Typing_medium_speed.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "e7936ebcd27221127a6bc0676b5e3201cd0b69ca7ae148acf07acbf901b6a7a1",
+     "grade": "B",
+     "channels_orig": 1,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23993201.html.gz"
+    },
+    {
+     "id": "wm-23998943",
+     "title": "Computer keyboard.ogg",
+     "creator": "russiandoll",
+     "landing": "https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "e7f0bbad87e89a557c87ed4e40b667c4d5b124a0379746b576ab85226b959219",
+     "grade": "B",
+     "channels_orig": 1,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23998943.html.gz"
+    }
+   ]
+  }
+ }
+}
