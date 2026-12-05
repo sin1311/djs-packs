@@ -53,11 +53,15 @@ export function neighborTable(segs, { max = 8, min = 2 } = {}) { const t = {}
   segs.forEach((a, i) => { const c = segs.map((b, j) => [j, i === j ? Infinity : joinCost(a.state.e, b.state.s)]).filter(([, v]) => v < Infinity).sort((p, q) => p[1] - q[1] || p[0] - q[0]); const good = c.filter(([, v]) => v <= JOIN_OK); t[i] = (good.length >= min ? good : c.slice(0, min)).slice(0, max).map(([j, v]) => [j, v]) })
   return t }
 /* ⓐ-4 재생 묶음(앱이 받는 파일): 종류마다 구간 일부만 약 64초(HEURISTIC — 저사양 메모리: 48 kHz 스테레오 16비트 64초 = 약 12 MB · 전부 받으면 종류당 30 MB 넘음)
-   고르기(결정적): 기계 귀 점수가 가장 높은 구간에서 시작 → 새 원본이면 +2 · 이미 고른 구간과 이음 좋음(JOIN_OK 안 · 양쪽 방향)마다 +0.5 · 기계 귀 점수 → 가장 높은 것(같으면 앞 번호) · 합이 예산에 닿으면 멈춤 · 시간 순 */
-export const PLAY_SEC = 64
-export function playSubset(segs, nb, budget = PLAY_SEC) { const n = segs.length, tot = segs.reduce((a, s) => a + s.len, 0); if (tot <= budget + 1e-6) return segs.map((_, i) => i)
-  const good = (a, b) => (nb[a] || []).some(([j, v]) => j === b && v <= JOIN_OK), ch = []; let best = 0; for (let i = 1; i < n; i++) if ((segs[i].own || 0) > (segs[best].own || 0)) best = i; ch.push(best); let sum = segs[best].len
-  while (sum < budget && ch.length < n) { let bj = -1, bs = -Infinity; for (let j = 0; j < n; j++) { if (ch.includes(j)) continue; const sc = (ch.some((c) => segs[c].src === segs[j].src) ? 0 : 2) + 0.5 * ch.filter((c) => good(c, j) || good(j, c)).length + (segs[j].own || 0); if (sc > bs) { bs = sc; bj = j } } ch.push(bj); sum += segs[bj].len }
+   12-05 외부 검토 답 1(앱 docs/research/review/AMB_SUBSET_TRADEOFF_ANSWER_1_1205.md · 판정 SCENE_REAL_SYNTH 8-15): 원본 다양성보다 이음이 먼저(다른 녹음 사이 이음은 룸톤 · 음색이 튐 — 실측 키보드 원본 넷 섞으면 구간 여섯 중 셋이 좋은 이음 0)
+   → 가장 긴 원본 하나에서만 고름(같으면 기계 귀 평균 · 이름 순) · 그 원본이 PLAY_ONE_MIN 초보다 짧으면 예전처럼 섞음(새 원본 +2)
+   고르기(결정적): 기계 귀 점수가 가장 높은 구간에서 시작 → 이미 고른 구간과 이음 좋음(JOIN_OK 안 · 양쪽 방향)마다 +0.5 · 기계 귀 점수 → 가장 높은 것(같으면 앞 번호) · 합이 예산에 닿으면 멈춤 · 시간 순 */
+export const PLAY_SEC = 64, PLAY_ONE_MIN = 32 /* HEURISTIC — 한 원본이 이만큼 있으면 섞지 않음(구간 12 ~ 20초 두 개 이상) */
+export function playSrc(segs, min = PLAY_ONE_MIN) { const by = {}; segs.forEach((s) => { const k = String(s.src); (by[k] = by[k] || { t: 0, o: 0, n: 0 }); by[k].t += s.len; by[k].o += s.own || 0; by[k].n++ })
+  const best = Object.entries(by).sort((a, b) => b[1].t - a[1].t || b[1].o / b[1].n - a[1].o / a[1].n || (a[0] < b[0] ? -1 : 1))[0]; return best && best[1].t >= min - 1e-6 ? best[0] : null }
+export function playSubset(segs, nb, budget = PLAY_SEC) { const one = playSrc(segs), pool = segs.map((s, i) => i).filter((i) => one == null || String(segs[i].src) === one), tot = pool.reduce((a, i) => a + segs[i].len, 0); if (tot <= budget + 1e-6) return pool
+  const good = (a, b) => (nb[a] || []).some(([j, v]) => j === b && v <= JOIN_OK), ch = []; let best = pool[0]; for (const i of pool) if ((segs[i].own || 0) > (segs[best].own || 0)) best = i; ch.push(best); let sum = segs[best].len
+  while (sum < budget && ch.length < pool.length) { let bj = -1, bs = -Infinity; for (const j of pool) { if (ch.includes(j)) continue; const sc = (one != null || ch.some((c) => segs[c].src === segs[j].src) ? 0 : 2) + 0.5 * ch.filter((c) => good(c, j) || good(j, c)).length + (segs[j].own || 0); if (sc > bs) { bs = sc; bj = j } } ch.push(bj); sum += segs[bj].len }
   return ch.sort((a, b) => a - b) }
 /* 지금 엔진용 조각: 구간 안에서만(경계를 넘지 않게) · 구간마다 고르게 돌아가며 · 16개까지 */
 export function grainsFrom(segs, { len = GRAIN, max = GRAINS_MAX } = {}) { const out = [], per = segs.map((s) => Math.max(0, Math.floor((s.len - 0.2) / len))); let r = 0
