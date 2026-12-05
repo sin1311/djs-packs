@@ -1,0 +1,38 @@
+[
+ {
+  "url": "https://bigsoundbank.com/ai.txt",
+  "status": 200,
+  "final": "https://bigsoundbank.com/ai.txt",
+  "type": "text/plain; charset=UTF-8",
+  "length": null,
+  "text_len": 20018
+ },
+ {
+  "url": "https://bigsoundbank.com/ai.php",
+  "status": 200,
+  "final": "https://bigsoundbank.com/ai.php",
+  "type": "text/plain; charset=UTF-8",
+  "length": null,
+  "text_len": 20018
+ },
+ {
+  "url": "https://bigsoundbank.com/articles/download-use-sounds-and-music-f12.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com/articles/download-use-sounds-and-music-f12.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Download and Use Sounds and Music",
+  "links": 47,
+  "text_len": 10814
+ },
+ {
+  "url": "https://bigsoundbank.com/licenses.html",
+  "status": 200,
+  "final": "https://bigsoundbank.com/licenses.html",
+  "type": "text/html; charset=UTF-8",
+  "length": null,
+  "title": "Royalty-Free Sound License (CC0-like)",
+  "links": 41,
+  "text_len": 5698
+ }
+]
