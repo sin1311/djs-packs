@@ -64,7 +64,7 @@ export function libTag(tags) { return libTagText(Object.values(tags || {}).map((
 const BANNED_PROVIDER = /bbc|sonniss|pixabay|zapsplat|soundsnap|epidemic/i
 const MUSIC_WORDS = /\b(music|song|loop|beat|melod|piano|guitar|synth|drum|sing|vocal|voice|speech|talk|narrat|podcast|radio|tv|announc|chant|choir|crowd|applause|concert)\w*/i
 /* 제외 규칙 — 이유 목록(빈 목록 = 통과). rec 는 장부 칸(측정 칸이 없으면 그 검사는 건너뜀) */
-export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 뒤 마지막 판정(받기 전 미리 걸러 보기는 final: false) */
+export function exclude(rec, { final = true, role = 'bed' } = {}) { /* 12-06 role 'crack' = 천둥 균열 층 재료: 짧아도 됨(한 번 치는 녹음) · 그 종류 창 비율 안 봄(한 번 친 뒤 조용함) · 대신 균열음 모양(crackOk)이 필요 — 다른 검사는 그대로 */ /* final = 받아서 잰 뒤 마지막 판정(받기 전 미리 걸러 보기는 final: false) */
   const why = []
   if (!KINDS.includes(rec.kind)) why.push('모르는 종류')
   const tier = licenseTier(rec.license, rec.license_version); if (!tier) why.push('라이선스 안 씀: ' + rec.license)
@@ -87,7 +87,8 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   const m = rec.measure
   if (m && m.duration != null) {
     const near = NEAR.includes(rec.kind)
-    if (m.duration < 45) why.push(`너무 짧음 ${m.duration}초(45초 미만 — 반복이 들림)`)
+    if (role === 'crack') { if (m.duration < 1) why.push(`너무 짧음 ${m.duration}초`); if (!crackOk(m.crack)) why.push('균열음 모양 아님(' + (m.crack ? `오름 ${m.crack.rise_ms} ms · 저역/중역 ${m.crack.low_mid_db} dB · 빗소리 바닥 ${m.crack.rain_db} dB` : '튀는 꼭대기 없음') + ')') }
+    else if (m.duration < 45) why.push(`너무 짧음 ${m.duration}초(45초 미만 — 반복이 들림)`)
     if (m.clip_ratio > 0.001) why.push(`클리핑 ${(m.clip_ratio * 100).toFixed(2)} %`)
     if (m.bandwidth_hz < 16000) why.push(`대역 좁음 ${m.bandwidth_hz} Hz(16 kHz 미만 — 손실 원본 · 낮은 표본률)`)
     if (m.lufs < -60) why.push('거의 무음')
@@ -105,7 +106,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   if (s) {
     if (s.speech > 0.05) why.push(`말소리 ${s.speech.toFixed(2)}`)
     if (s.music > 0.05) why.push(`음악 ${s.music.toFixed(2)}`)
-    if (s.own_share < (OWN_LOOSE[rec.kind] ?? 0.3)) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
+    if (role !== 'crack' && s.own_share < (OWN_LOOSE[rec.kind] ?? 0.3)) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
   }
   /* 12-04 닫힌 쪽으로 실패: 통과는 받고 · 재고 · 기계 귀를 거치고 · 등급 A · B 일 때만(전엔 MIDI 파일이 측정 실패로 빈 채 통과함) */
   if (final && !why.length) {
@@ -150,3 +151,35 @@ export function kindCoverage(recs) {
   const vars = ['inout', 'distance', 'scale', 'density'].map((k) => new Set(ok.map((r) => r.meta[k].v).filter((v) => v !== 'unknown')).size)
   return { n: ok.length, sec: Math.round(sec), gradeA: ok.filter((r) => r.grade === 'A').length, stereo: ok.filter((r) => r.measure && r.measure.channels >= 2).length, variety: vars.reduce((a, b) => a + b, 0), ok60: sec >= 60, ok120: sec >= 120 } /* 12-04 엄격: 종류마다 통과 원본 120초 이상을 목표(외부 검토 — 45 ~ 90초 넘는 원본 · 반복 방지) */
 }
+/* 12-06 천둥 균열음(가까운 낙뢰 '쩍' — 앱 저장소 docs/quality/EAR_AMB10.md 3-1 · docs/research/AMB_THUNDER_1206.md 2-1): 귀 비교 10 에서 팩 천둥이 노트북에서 "바람"으로 들림 —
+   크기만 보고 고른 조각이 0.2 ~ 0.35초에 부풀어 오르는 굴림이었음. 균열 층 재료는 따로 찾고 모양으로 검사함:
+   0.5 ~ 4 kHz 5 ms 포락선의 튀는 꼭대기(가운데값 + 12 dB 이상)마다 꼭대기 −15 dB 에서 꼭대기까지 오름 시간 · 꼭대기 ±100 ms 저역(250 Hz 아래) / 중역 비 ·
+   치기 전 1초(오름이 시작되기 10 ms 전까지) 4 kHz 위 가운데값이 꼭대기보다 얼마나 낮은가(빗소리 · 쉭 잡음 바닥 — 균열 자신의 꼬리는 안 셈) — 오름 ≤ 100 ms 인 것 중 가장 큰 것, 없으면 가장 빠른 것을 돌려줌.
+   제외 규칙이 아님(천둥 바탕 · 여운은 굴림이 맞음) — 장부에 measure.crack · crack_ok 로 적고 팩 공장이 균열 층 재료를 고를 때 씀 */
+export const CRACK = { riseMs: 100, lowMidDb: 6, overMedDb: 12, rainDb: -30 }
+function biq(x, sr, type, f, q = Math.SQRT1_2) { /* RBJ 2차 · 앞으로만 */
+  const w = 2 * Math.PI * f / sr, c = Math.cos(w), al = Math.sin(w) / (2 * q)
+  const [b0, b1, b2] = type === 'lp' ? [(1 - c) / 2, 1 - c, (1 - c) / 2] : [(1 + c) / 2, -(1 + c), (1 + c) / 2], a0 = 1 + al, a1 = -2 * c, a2 = 1 - al
+  const y = new Float32Array(x.length); let x1 = 0, x2 = 0, y1 = 0, y2 = 0
+  for (let i = 0; i < x.length; i++) { const v = x[i], o = (b0 * v + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2) / a0; x2 = x1; x1 = v; y2 = y1; y1 = o; y[i] = o }
+  return y
+}
+const lr4 = (x, sr, type, f) => biq(biq(x, sr, type, f), sr, type, f)
+export function crackOf(y, sr = 48000) {
+  const W = Math.round(sr * 0.005), nW = Math.floor(y.length / W); if (nW < 40) return null
+  const env = (s) => { const e = new Float32Array(nW); for (let k = 0; k < nW; k++) { let a = 0; for (let i = k * W; i < (k + 1) * W; i++) a += s[i] * s[i]; e[k] = 10 * Math.log10(a / W + 1e-20) } return e }
+  const mid = env(lr4(lr4(y, sr, 'hp', 500), sr, 'lp', 4000)), low = env(lr4(y, sr, 'lp', 250)), high = env(lr4(y, sr, 'hp', 4000))
+  const med = (a) => { const s = Float32Array.from(a).sort(); return s.length ? s[s.length >> 1] : -200 }
+  const mMed = med(mid), R = 200, peaks = [] /* 1초(200 창) 안 가장 큰 것만 */
+  for (let k = 0; k < nW; k++) { if (mid[k] < mMed + CRACK.overMedDb) continue; let top = true; for (let j = Math.max(0, k - R); j <= Math.min(nW - 1, k + R); j++) if (mid[j] > mid[k] || (mid[j] === mid[k] && j < k)) { top = false; break } if (top) peaks.push(k) }
+  const pw = (e, a, b) => { let s = 0, n = 0; for (let k = Math.max(0, a); k <= Math.min(nW - 1, b); k++) { s += 10 ** (e[k] / 10); n++ } return n ? 10 * Math.log10(s / n + 1e-20) : -200 }
+  const out = peaks.map((k) => {
+    let j = k; while (j > 0 && mid[j] > mid[k] - 15 && k - j < 200) j--
+    const around = []; for (let i = j - 2 - R; i <= j - 2; i++) if (i >= 0) around.push(high[i])
+    return { t: +(k * 0.005).toFixed(2), peak_db: +mid[k].toFixed(1), over_med_db: +(mid[k] - mMed).toFixed(1), rise_ms: (k - j) * 5, low_mid_db: +(pw(low, k - 20, k + 20) - pw(mid, k - 20, k + 20)).toFixed(1), rain_db: +((around.length ? med(around) : -200) - mid[k]).toFixed(1) }
+  })
+  const fast = out.filter((c) => c.rise_ms <= CRACK.riseMs).sort((a, b) => b.peak_db - a.peak_db)
+  const best = fast[0] || out.slice().sort((a, b) => a.rise_ms - b.rise_ms || b.peak_db - a.peak_db)[0] || null
+  return best && { ...best, peaks: out.length, fast: fast.length }
+}
+export const crackOk = (c) => !!(c && c.rise_ms <= CRACK.riseMs && c.low_mid_db <= CRACK.lowMidDb && c.rain_db <= CRACK.rainDb && c.over_med_db >= CRACK.overMedDb)

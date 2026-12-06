@@ -42,4 +42,18 @@ const S = (o, k, t) => A.exclude({ ...base, kind: k, title: t || k, screen: { ..
 ok('12-06 띄엄띄엄 오는 천둥: 창 중 25 %(빅사운드뱅크 2719)면 통과 · 10 % 는 제외 · 다른 종류는 25 % 면 제외(0.3 그대로)', !S({ own_share: 0.25 }, 'thunder').some((w) => /같지 않음/.test(w)) && S({ own_share: 0.1 }, 'thunder').some((w) => /같지 않음/.test(w)) && S({ own_share: 0.25 }, 'rain').some((w) => /같지 않음/.test(w)))
 ok('12-06 바람은 제목 · 설명에 바람 낱말: Wind in the Trees · Strong wind and trees · breeze 통과 · Campaign at night(먼 도로) 제외 · windows 는 바람 아님 · 다른 종류는 안 봄', ['Wind in the Trees', 'Strong wind and trees', 'Gentle breeze in a meadow'].every((t) => !S({}, 'wind', t).some((w) => /낱말 없음/.test(w))) && S({}, 'wind', 'Campaign at night').some((w) => /낱말 없음/.test(w)) && S({}, 'wind', 'Rain on windows').some((w) => /낱말 없음/.test(w)) && !S({}, 'rain', 'Summer evening').some((w) => /낱말 없음/.test(w)))
 ok('12-06 지은이: 빅사운드뱅크는 페이지에서 읽은 지은이(Pierre SIBANARCO)를 씀 · 없으면 후보 지은이 · 바람 기계 귀 덧이름은 바람에만', A.creatorOf({ creator: 'Joseph SARDIN', bsb: { author: 'Pierre SIBANARCO' } }) === 'Pierre SIBANARCO' && A.creatorOf({ creator: 'NPS', bsb: { author: 'unknown' } }) === 'NPS' && A.creatorOf({ creator: 'X' }) === 'X' && A.OWN_EXTRA.wind.includes('Pink noise') && Object.keys(A.OWN_EXTRA).join() === 'wind')
+{ /* 12-06 천둥 균열음 모양 검사 — 합성: 빠른 쩍(20 ms 오름) · 부풀어 오르는 굴림(300 ms) · 빗소리 섞인 쩍 · 저역만 큰 쩍 */
+  let seed = 7; const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648 * 2 - 1 }
+  const make = ({ riseS = 0.02, rain = 0, lowAmp = 0 }) => { const sr = 48000, y = new Float32Array(sr * 6), t0 = 3 * sr
+    for (let i = 0; i < y.length; i++) { const d = (i - t0) / sr; let g = 0; if (d > -riseS && d <= 0) g = (d + riseS) / riseS; else if (d > 0) g = Math.exp(-d / 0.4)
+      y[i] = 0.001 * rnd() + 0.3 * g * rnd() + rain * rnd() + lowAmp * g * Math.sin(2 * Math.PI * 60 * i / sr) }
+    return A.crackOf(y, sr) }
+  const fast = make({}), roll = make({ riseS: 0.3 }), wet = make({ rain: 0.03 }), boom = make({ lowAmp: 3 })
+  ok('12-06 천둥 균열음(귀 비교 10 "바람"): 빠른 쩍은 통과(오름 ≤ 100 ms) · 300 ms 굴림 · 빗소리 바닥 · 저역만 큰 쩍은 통과 못 함 · 타격 시각 3초', A.crackOk(fast) && Math.abs(fast.t - 3) < 0.05 && fast.rise_ms <= 40 && !A.crackOk(roll) && roll.rise_ms > 200 && !A.crackOk(wet) && wet.rain_db > -30 && !A.crackOk(boom) && boom.low_mid_db > 6 && A.crackOf(new Float32Array(100)) === null && !A.crackOk(null))
+}
+{ /* 12-06 균열 층 재료 판정(role crack): 짧은 한 방 녹음 통과 · 굴림은 제외 · 바탕 판정은 그대로 45초 */
+  const cr = { rise_ms: 30, low_mid_db: 0, rain_db: -40, over_med_db: 30 }
+  const C = (m, s, role) => A.exclude({ ...base, kind: 'thunder', measure: { ...base.measure, duration: 8, ...m }, screen: { ...base.screen, own_share: 0.05, ...s } }, { role })
+  ok('12-06 균열 층 재료: 8초 한 방 녹음 + 균열 모양 = 통과 · 굴림(오름 300 ms) 제외 · 바탕 판정은 짧음 · 창 비율로 그대로 제외 · 말소리는 균열도 제외', !C({ crack: cr }, {}, 'crack').length && C({ crack: { ...cr, rise_ms: 300 } }, {}, 'crack').some((w) => /균열음 모양/.test(w)) && C({ crack: cr }, {}).some((w) => /너무 짧음/.test(w)) && C({ crack: cr }, { speech: 0.2 }, 'crack').some((w) => /말소리/.test(w)) && C({}, {}, 'crack').some((w) => /튀는 꼭대기 없음/.test(w)))
+}
 console.log(`\n${pass} PASS / ${fail} FAIL`); process.exit(fail ? 1 : 0)

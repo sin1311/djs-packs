@@ -25,7 +25,7 @@ const Q = {
   birds: ['birds', 'birdsong forest', 'dawn chorus', 'birds morning garden', 'birds park', 'songbirds'],
   stream: ['stream', 'creek', 'brook', 'river flowing', 'small waterfall', 'water stream forest'],
   fire: ['campfire', 'fireplace', 'fire crackling', 'bonfire', 'wood stove fire'],
-  thunder: ['thunder', 'thunderstorm', 'distant thunder', 'thunder rain storm'],
+  thunder: ['thunder', 'thunderstorm', 'distant thunder', 'thunder rain storm', 'thunderclap', 'thunder clap', 'thunder crack', 'lightning strike', 'close thunder', 'lightning'], /* 12-06 뒤 여섯 = 가까운 낙뢰 균열음(앱 EAR_AMB10 3-1 — 팩 천둥은 굴림뿐이라 노트북에서 "바람") · 균열 층 재료는 measure.crack · crack_excluded 로 따로 판정 */
   insects: ['crickets', 'crickets night', 'cicadas', 'insects night', 'summer night ambience insects'],
   typing: ['keyboard typing', 'typing computer', 'mechanical keyboard', 'typewriter'],
   paper: ['page turning', 'paper rustle', 'book pages', 'newspaper pages', 'paper handling'],
@@ -148,7 +148,7 @@ function measure(f, probe) {
   const codec = st.codec_name || 'unknown', lossless = /^(pcm_|flac|alac|wavpack|ape|tta)/.test(codec)
   return { codec, sr: srO, channels: ch, bitrate_kbps: Math.round((+st.bit_rate || +probe.format.bit_rate || 0) / 1000), duration: +(+probe.format.duration || 0).toFixed(1), lossless, peak_dbfs: +(20 * Math.log10(pk + 1e-9)).toFixed(1), clip_ratio: +(cl / Math.max(1, x.length)).toFixed(5), bandwidth_hz: bw, lufs: Number.isFinite(I) ? I : -99,
     stereo_r: rLR, dc_dbfs: +(20 * Math.log10(dc + 1e-9)).toFixed(1), dropout_s: +(best * 0.1).toFixed(1), lead_sil_s: +(Math.max(0, a0) * 0.1).toFixed(1), tail_sil_s: +(a1 >= 0 ? (nW - 1 - a1) * 0.1 : 0).toFixed(1),
-    r_sub_db: rSub, sub_sd_db: subSd, handling_spike_db: +(pct(lo, 0.99) - mLo).toFixed(1), handling_events: ev, handling_t: evT, hum_f0: hum.f0, hum_db: +hum.d.toFixed(1), hum_harm_db: +hum.h.toFixed(1), rt60_s: rt60, lib_tag: lib, tags_text: tags.slice(0, 300) }
+    r_sub_db: rSub, sub_sd_db: subSd, handling_spike_db: +(pct(lo, 0.99) - mLo).toFixed(1), handling_events: ev, handling_t: evT, hum_f0: hum.f0, hum_db: +hum.d.toFixed(1), hum_harm_db: +hum.h.toFixed(1), rt60_s: rt60, lib_tag: lib, tags_text: tags.slice(0, 300), ...(KIND === 'thunder' ? { crack: RU.crackOf(y, 48000) } : {}) } /* 12-06 천둥만 균열음 모양(앞 180초) */
 }
 if (FILE) { const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', FILE], { encoding: 'utf8' })), m = measure(FILE, probe); console.log(JSON.stringify({ measure: m, grade: RU.sourceGrade(m), screen: await screen(FILE) })); process.exit(0) }
 /* ② ~ ⑥ */
@@ -195,6 +195,7 @@ async function measureInto(rec, c, dl) {
 }
 function fill(rec, why) { /* 빈칸 0: 못 잰 칸은 이유를 적은 값으로 */
   rec.excluded = why; rec.meta = RU.guessMeta(rec)
+  if (rec.kind === 'thunder') rec.crack_excluded = rec.measure && rec.measure.crack !== undefined ? RU.exclude(rec, { role: 'crack' }) : ['균열음 측정 없음'] /* 12-06 균열 층 재료 판정(바탕 · 여운 판정과 따로) */
   for (const k of ['page', 'download', 'measure', 'screen']) if (!rec[k]) rec[k] = { skipped: why[0] || '앞 단계에서 멈춤' }
   if (!rec.grade) rec.grade = 'unknown'
   for (const k of ['creator', 'title', 'license_url', 'landing', 'url', 'provider']) if (!rec[k]) rec[k] = 'unknown'
