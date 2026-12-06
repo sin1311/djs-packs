@@ -37,7 +37,15 @@ export function stats(ch, sr, i0, n, e = null) {
 /* 골 찾기: 표본 i 근처(±r 초)에서 10 ms 크기가 가장 낮은 곳 */
 export function troughNear(e, sr, i, r) { const k = Math.round(i / (sr / 100)), R = Math.round(r * 100); let best = k, bv = Infinity; for (let j = Math.max(0, k - R); j <= Math.min(e.length - 1, k + R); j++) if (e[j] < bv) { bv = e[j]; best = j } return best * Math.round(sr / 100) }
 /* 창 점수(높을수록 좋음): 기계 귀 그 종류 − 말소리 · 음악 · 원본 중간 크기에서 먼 정도 · 꼭대기 넘침. 말소리 · 음악 창이 하나라도 있거나 그 종류 50 % 미만이면 못 씀 */
-export function winScore(w, medDb) { const ok = w.speech === 0 && w.music === 0 && w.own >= 0.5 && w.peak_db < -0.5 && w.rms_db > medDb - 24 && w.rms_db > -90; /* 무음 = 그 원본 가운데 크기보다 24 dB 아래(절대 −60 이면 조용히 녹음한 좋은 원본이 통째로 빠짐 — 12-05 시냇물 A · 피크 −40 dBFS) */ return { ok, score: +(w.own - Math.abs(w.rms_db - medDb) / 12 - (w.peak_db > -3 ? 0.2 : 0)).toFixed(4) } }
+/* 12-06 띄엄띄엄 오는 사건 종류(SPARSE): 사건(천둥 우르릉)이 든 창은 원본 가운데 크기보다 큼 — 예전처럼 "가운데에서 먼 만큼 감점"이면 사건 사이 조용한 비 구간만 뽑힘
+   (앱 귀 비교 8 곡 3: 사용자 "천둥이 아니라 비소리" → 팩 amb3 천둥 재생 묶음 = 빅사운드뱅크 2719 "Rain and Thunder" 의 비 구간 셋 · 무게중심 약 3 kHz · 끝 크기 −60 dB)
+   → SPARSE 는 가운데보다 큰 창에 더함(12 dB 당 +1 · 최대 +1) · 작은 창은 예전처럼 감점(최대 −2) */
+export const SPARSE = ['thunder']
+export function winScore(w, medDb, { sparse = false } = {}) { const ok = w.speech === 0 && w.music === 0 && w.own >= 0.5 && w.peak_db < -0.5 && w.rms_db > medDb - 24 && w.rms_db > -90; /* 무음 = 그 원본 가운데 크기보다 24 dB 아래(절대 −60 이면 조용히 녹음한 좋은 원본이 통째로 빠짐 — 12-05 시냇물 A · 피크 −40 dBFS) */ const lv = sparse ? Math.max(-2, Math.min(1, (w.rms_db - medDb) / 12)) : -Math.abs(w.rms_db - medDb) / 12; return { ok, score: +(w.own + lv - (w.peak_db > -3 ? 0.2 : 0)).toFixed(4) } }
+/* 12-06 종류다움 점검(KIND_CHAR — 재생 묶음에 들어갈 구간의 창 무게중심 상한 Hz): 천둥은 낮은 우르릉이 힘의 대부분 — 비만 든 창은 3 kHz 안팎(실측 2949 ~ 3159) · 진짜 천둥 창 100 ~ 720 Hz
+   → 상한 1500 Hz 를 넘는 구간은 재생 묶음에서 뺌(팩 전체 구간 · 고품질 파일엔 남음) · 넘지 않는 구간이 하나도 없으면 예전대로 다 씀 + 보고에 경고 */
+export const KIND_CHAR = { thunder: { cen: 1500 } }
+export const charOk = (kind, seg) => { const c = KIND_CHAR[kind]; return !c || seg.c == null || seg.c <= c.cen }
 /* 구간 고르기: 점수 높은 순 · 겹치지 않게 · 서로 반 구간 이상 떨어지게 · 예산(초)까지 → 시간 순 */
 export function pickSegments(wins, segN, sr, budgetSec) { const out = [], need = Math.max(1, Math.floor((budgetSec * sr) / segN))
   for (const w of [...wins].filter((x) => x.ok).sort((a, b) => b.score - a.score || a.i - b.i)) { if (out.length >= need) break; if (out.every((p) => Math.abs(p.i - w.i) >= segN * 1.5)) out.push(w) }
@@ -62,7 +70,7 @@ export function playSrc(segs, min = PLAY_ONE_MIN) { const by = {}; segs.forEach(
 export const JOIN_FLOOR = 2.5, FLOOR_KINDS = ['stream', 'insects', 'rain', 'waves', 'wind', 'city'] /* 12-05 외부 답 1: 바닥형(층 둘 · 교차 2 ~ 4초)은 이음 상한을 2.0 ~ 2.5 로 넓혀도 됨(경험칙) · 사건형은 1.5 그대로 */
 /* 고르기(결정적 · 12-05 이음 먼저 판): 원본 하나의 구간이 16개 이하면 모든 묶음을 따져 ① 묶음 안에 좋은 이음(상한 ok · 양쪽 방향)이 있는 구간 비율 ② 길이(예산까지) ③ 덜 넘침 ④ 좋은 이음 수 ⑤ 기계 귀 합 순 · 길이는 min(예산, 32초) 이상 · 예산 + 가장 긴 구간 이하
    (16개 넘으면 예전 탐욕 — 기계 귀 높은 구간부터 · 이음 좋은 짝 +0.5 · 섞을 땐 새 원본 +2) */
-export function playSubset(segs, nb, budget = PLAY_SEC, { ok = JOIN_OK } = {}) { const one = playSrc(segs), pool = segs.map((s, i) => i).filter((i) => one == null || String(segs[i].src) === one), tot = pool.reduce((a, i) => a + segs[i].len, 0); if (tot <= budget + 1e-6) return pool
+export function playSubset(segs, nb, budget = PLAY_SEC, { ok = JOIN_OK, allow = null } = {}) { const al = allow && allow.length ? allow : segs.map((s, i) => i), one = playSrc(al.map((i) => segs[i])), pool = al.filter((i) => one == null || String(segs[i].src) === one) /* 12-06 allow = 종류다움을 넘은 구간 번호만(번호는 전체 구간 번호 그대로) */, tot = pool.reduce((a, i) => a + segs[i].len, 0); if (tot <= budget + 1e-6) return pool
   const jc = (a, b) => (segs[a].state && segs[b].state ? joinCost(segs[a].state.e, segs[b].state.s) : ((nb[a] || []).find(([j]) => j === b) || [0, Infinity])[1]), good = (a, b) => jc(a, b) <= ok || jc(b, a) <= ok
   if (pool.length <= 16) { const lo = Math.min(budget, PLAY_ONE_MIN), hi = budget + Math.max(...pool.map((i) => segs[i].len)), n = pool.length; let best = null, bs = null
     for (let mask = 1; mask < (1 << n); mask++) { const ids = pool.filter((_, k) => (mask >> k) & 1), t = ids.reduce((a, i) => a + segs[i].len, 0); if (t < lo - 1e-6 || t > hi + 1e-6) continue
