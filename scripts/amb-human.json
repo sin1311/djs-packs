@@ -29,6 +29,20 @@
    "who": "사용자 결정(권장안)",
    "evidence": "효과음 회사 계정(FreeToUseSounds)이 2017년 녹음에 Public Domain Mark 1.0 — PDM 은 권리 포기(CC0)가 아님 · 회사 사이트 약관 불명",
    "sha256": "d53e5b78dd09661b6b2185336309cab2eddfef0b2bd0f247c9f55bf90d9c0716"
+  },
+  "bsb-2754": {
+   "rights_ok": true,
+   "at": "2026-12-06",
+   "who": "사용자 결정(권장안)",
+   "evidence": "빅사운드뱅크 소리 페이지 https://bigsoundbank.com/mountain-stream-1-s2754.html 에 그 소리의 \"License CC0 (public domain): Free and royalty-free\" 줄(페이지 사본 sha256 2f86f4a0d062) · 지은이 Pierre SIBANARCO — 사이트가 다른 녹음가의 기증 소리도 같은 CC0 로 냄 · 무손실 원본 · 듀얼 모노(r = 1)라 우선순위 낮음(시냇물은 이미 2개 통과)",
+   "sha256": "78b3987f950a844bf6f5c723669861d1cb7f4df09f379ba944655f95aeaaff07"
+  },
+  "bsb-2755": {
+   "rights_ok": true,
+   "at": "2026-12-06",
+   "who": "사용자 결정(권장안)",
+   "evidence": "빅사운드뱅크 소리 페이지 https://bigsoundbank.com/mountain-stream-2-s2755.html 에 그 소리의 \"License CC0 (public domain): Free and royalty-free\" 줄(페이지 사본 sha256 9d9a50a051ad) · 지은이 Pierre SIBANARCO — 사이트가 다른 녹음가의 기증 소리도 같은 CC0 로 냄 · 무손실 원본 · 듀얼 모노(r = 1)라 우선순위 낮음(시냇물은 이미 2개 통과)",
+   "sha256": "fc420e27c48c3b6ab747d8fd7d08709c84c020f96322158736dac5a82d3f6360"
   }
  }
 }
