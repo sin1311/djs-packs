@@ -60,5 +60,5 @@ ok('설정: 근접 = 키보드 · 종이 · 찻잔(모노) · 파도 · 천둥�
 { const sg = [3020, 3159, 2949, 104, 357, 240, 721, 189].map((c, i) => ({ t0: i * 20, len: [22.3, 19.6, 18.5, 19, 22.9, 19.3, 18.8, 23.8][i], src: i < 3 ? 'bsb-2719' : 'o' + i, own: [0.585, 0.512, 0.561, 0.561, 0.585, 0.659, 0.732, 0.951][i], c }))
   const nbt = Object.fromEntries(sg.map((_, i) => [i, sg.map((__, j) => [j, i === j ? 9 : 1]).filter(([j]) => j !== i)])), allow = sg.map((s, i) => i).filter((i) => P.charOk('thunder', sg[i]))
   const old = P.playSubset(sg, nbt, P.PLAY_SEC), now = P.playSubset(sg, nbt, P.PLAY_SEC, { allow })
-  ok('종류다움: 천둥 창 무게중심 1500 Hz 넘으면(비만 든 창 2949 ~ 3159) 재생 묶음에서 뺌 · 예전 = 2719 비 구간 셋(가장 긴 원본) → 이제 진짜 천둥 구간만 · 다른 종류 · 무게중심 모름은 통과', old.join() === '0,1,2' && now.length > 0 && now.every((i) => i >= 3) && allow.join() === '3,4,5,6,7' && P.charOk('rain', { c: 5000 }) && P.charOk('thunder', {}), `예전 ${old.join()} → ${now.join()}`) }
+  ok('종류다움(안전망): 천둥 창 무게중심 1500 Hz 넘으면 재생 묶음에서 뺌(가짜 값 — 높은 소리만 든 창 셋을 꾸밈) · 그 창 셋이 가장 긴 원본이면 예전엔 그것만 → 이제 나머지 구간만 · 다른 종류 · 무게중심 모름은 통과', old.join() === '0,1,2' && now.length > 0 && now.every((i) => i >= 3) && allow.join() === '3,4,5,6,7' && P.charOk('rain', { c: 5000 }) && P.charOk('thunder', {}), `예전 ${old.join()} → ${now.join()}`) }
 console.log(`\n${pass} PASS / ${fail} FAIL`); process.exit(fail ? 1 : 0)

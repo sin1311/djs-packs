@@ -38,11 +38,12 @@ export function stats(ch, sr, i0, n, e = null) {
 export function troughNear(e, sr, i, r) { const k = Math.round(i / (sr / 100)), R = Math.round(r * 100); let best = k, bv = Infinity; for (let j = Math.max(0, k - R); j <= Math.min(e.length - 1, k + R); j++) if (e[j] < bv) { bv = e[j]; best = j } return best * Math.round(sr / 100) }
 /* 창 점수(높을수록 좋음): 기계 귀 그 종류 − 말소리 · 음악 · 원본 중간 크기에서 먼 정도 · 꼭대기 넘침. 말소리 · 음악 창이 하나라도 있거나 그 종류 50 % 미만이면 못 씀 */
 /* 12-06 띄엄띄엄 오는 사건 종류(SPARSE): 사건(천둥 우르릉)이 든 창은 원본 가운데 크기보다 큼 — 예전처럼 "가운데에서 먼 만큼 감점"이면 사건 사이 조용한 비 구간만 뽑힘
-   (앱 귀 비교 8 곡 3: 사용자 "천둥이 아니라 비소리" → 팩 amb3 천둥 재생 묶음 = 빅사운드뱅크 2719 "Rain and Thunder" 의 비 구간 셋 · 무게중심 약 3 kHz · 끝 크기 −60 dB)
+   (앱 귀 비교 8 곡 3: 사용자 "천둥이 아니라 비소리" → 팩 amb3(f837ed82) 천둥 재생 묶음 = 빅사운드뱅크 2719 "Rain and Thunder" 의 천둥 사이 구간 셋 · 60초 중 크게 친 초(초 크기 > 가운데 + 6 dB) 1 · 초 크기 폭(90 − 10번째 백분위) 10.4 dB → 이 판 뒤 58e64ee3: 65초 중 12 · 19.4 dB)
    → SPARSE 는 가운데보다 큰 창에 더함(12 dB 당 +1 · 최대 +1) · 작은 창은 예전처럼 감점(최대 −2) */
 export const SPARSE = ['thunder']
 export function winScore(w, medDb, { sparse = false } = {}) { const ok = w.speech === 0 && w.music === 0 && w.own >= 0.5 && w.peak_db < -0.5 && w.rms_db > medDb - 24 && w.rms_db > -90; /* 무음 = 그 원본 가운데 크기보다 24 dB 아래(절대 −60 이면 조용히 녹음한 좋은 원본이 통째로 빠짐 — 12-05 시냇물 A · 피크 −40 dBFS) */ const lv = sparse ? Math.max(-2, Math.min(1, (w.rms_db - medDb) / 12)) : -Math.abs(w.rms_db - medDb) / 12; return { ok, score: +(w.own + lv - (w.peak_db > -3 ? 0.2 : 0)).toFixed(4) } }
-/* 12-06 종류다움 점검(KIND_CHAR — 재생 묶음에 들어갈 구간의 창 무게중심 상한 Hz): 천둥은 낮은 우르릉이 힘의 대부분 — 비만 든 창은 3 kHz 안팎(실측 2949 ~ 3159) · 진짜 천둥 창 100 ~ 720 Hz
+/* 12-06 종류다움 점검(KIND_CHAR — 재생 묶음에 들어갈 구간의 창 무게중심 상한 Hz · 안전망): 천둥은 낮은 우르릉이 힘의 대부분 — 고친 판의 천둥 창 전체 무게중심 117 ~ 474 Hz · 높은 소리(비 · 빗방울)만 든 창을 막음
+   (주의: 예전 매니페스트의 2949 ~ 3159 Hz 는 구간 끝 0.5초만 잰 값 — 예전 묶음도 파일 전체로는 가운데 406 Hz 라 이 점검만으로는 안 걸렸을 것 · 진짜 고침은 위 SPARSE)
    → 상한 1500 Hz 를 넘는 구간은 재생 묶음에서 뺌(팩 전체 구간 · 고품질 파일엔 남음) · 넘지 않는 구간이 하나도 없으면 예전대로 다 씀 + 보고에 경고 */
 export const KIND_CHAR = { thunder: { cen: 1500 } }
 export const charOk = (kind, seg) => { const c = KIND_CHAR[kind]; return !c || seg.c == null || seg.c <= c.cen }
