@@ -97,8 +97,7 @@ console.log(KIND, '후보', cands.length)
 const require = createRequire(import.meta.url), ort = require('onnxruntime-node'), MD = process.env.YAMNET_DIR || 'models'
 const NJ = JSON.parse(readFileSync(join(MD, 'yamnet-classes.json'), 'utf8')), names = Array.isArray(NJ) ? NJ : NJ.names || NJ.classes || Object.values(NJ), sess = await ort.InferenceSession.create(join(MD, 'yamnet.onnx')), inN = sess.inputNames[0], outN = sess.outputNames[0]
 const TARGET = { waves: ['Waves, surf', 'Ocean'], rain: ['Rain', 'Rain on surface', 'Raindrop'], wind: ['Wind', 'Wind noise (microphone)', 'Rustling leaves'], city: ['Traffic noise, roadway noise', 'Vehicle', 'Car passing by', 'Car'], birds: ['Bird vocalization, bird call, bird song', 'Bird', 'Chirp, tweet'], stream: ['Stream', 'Waterfall', 'Water'], fire: ['Fire', 'Crackle'], thunder: ['Thunder', 'Thunderstorm'], insects: ['Cricket', 'Insect'], typing: ['Typing', 'Computer keyboard', 'Typewriter'], paper: ['Rustle', 'Crumpling, crinkling'], cups: ['Chink, clink', 'Glass', 'Dishes, pots, and pans', 'Cutlery, silverware'] } /* 앱 scripts/amb-judge.mjs 와 같음 */
-/* 12-06 제 종류 쪽에만 더하는 이름(남과 겨룰 때는 안 씀 — 넣으면 비 · 파도 · 시냇물 녹음의 '잡음' 창을 바람이 빼앗음): 바람은 기계 귀가 'Wind' 로 거의 부르지 않고 잡음 · 분홍 잡음 · 바깥(시골) 으로 들음(빅사운드뱅크 'Wind in the Trees' 0904 상위 = Outside, rural 0.32 · 'Strong wind and trees' 1451 = Noise 0.28 · Pink noise 0.27 — Wind 0.08) · 다른 종류 이름이 더 크면 여전히 짐(옥수수밭 바람 1097 은 Rain 0.58 이라 계속 빠짐) */
-const OWN_EXTRA = { wind: ['Noise', 'Pink noise', 'White noise', 'Environmental noise', 'Outside, rural or natural'] }
+const OWN_EXTRA = RU.OWN_EXTRA /* 12-06 바람 — 설명은 amb-rules.mjs */
 const ix = (ns) => ns.map((n) => names.indexOf(n)).filter((i) => i >= 0), SPEECH = ix(['Speech', 'Conversation', 'Narration, monologue', 'Child speech, kid speaking', 'Male speech, man speaking', 'Female speech, woman speaking']), MUSIC = ix(['Music', 'Musical instrument', 'Singing'])
 async function screen(f) {
   const b = execFileSync('ffmpeg', ['-v', 'error', '-t', '180', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], { maxBuffer: 1 << 28 }), x = new Float32Array(b.buffer, b.byteOffset, b.length >> 2)
@@ -168,7 +167,7 @@ for (const c of order) {
   const pg = await get(c.landing); await sleep(1200)
   if (pg.err) rec.page = { ok: false, why: '페이지 못 엶 ' + pg.err, at: TODAY }
   else { const h = sha(pg.v); let lo
-    if (c.via === 'bsb') { lo = RU.bsbPage(pg.v); if (lo.ok) { c.url = rec.url = lo.url; rec.bsb = { author: lo.author || 'unknown', tech: lo.tech }; if (lo.hold) rec.hold = lo.hold } } /* 그 소리의 CC0 줄 · 무손실 원본 주소를 페이지에서 */
+    if (c.via === 'bsb') { lo = RU.bsbPage(pg.v); if (lo.ok) { c.url = rec.url = lo.url; rec.bsb = { author: lo.author || 'unknown', tech: lo.tech }; rec.creator = RU.creatorOf(rec); if (lo.hold) rec.hold = lo.hold } } /* 그 소리의 CC0 줄 · 무손실 원본 주소를 페이지에서 */
     else if (c.via === 'nps') { const b = RU.npsBlocks(pg.v).find((x) => x.url === c.url); lo = !b ? { ok: false, why: '페이지에 그 오디오 없음' } : !c.nps.statement.ok ? { ok: false, why: '목록 페이지에 공유 저작물 문구 없음' } : { ok: true, excerpt: `${c.nps.statement.excerpt} | 이 소리 Credit / Author: ${b.credit || '없음'}` }; if (b && !RU.npsCreditOk(b.credit)) rec.hold = `크레딧에 NPS 밖 이름(${b.credit || '없음'}) — 공동 · 외부 녹음이면 연방 공유 저작물 근거가 다 닿지 않음` }
     else lo = RU.licenseOnPage(pg.v, rec.tier)
     writeFileSync(join(OUT, 'pages', rec.id + '.html.gz'), gzipSync(pg.v)); rec.page = lo.ok ? { ok: true, sha256: h, excerpt: lo.excerpt, at: TODAY, copy: `pages/${rec.id}.html.gz` } : { ok: false, why: lo.why, sha256: h, at: TODAY, copy: `pages/${rec.id}.html.gz` } }
