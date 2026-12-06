@@ -1,0 +1,5002 @@
+{
+ "format": "djs-amb-ledger/2",
+ "made": "2026-12-06",
+ "kind": "cups",
+ "queries": [
+  "cup clink",
+  "tea cup saucer",
+  "glass clink",
+  "spoon stirring cup",
+  "dishes kitchen"
+ ],
+ "rules": "scripts/amb-rules.mjs",
+ "coverage": {
+  "n": 0,
+  "sec": 0,
+  "gradeA": 0,
+  "stereo": 0,
+  "variety": 0,
+  "ok60": false,
+  "ok120": false
+ },
+ "missing": [],
+ "unseen_by_budget": 0,
+ "unseen_by_max": 0,
+ "resumed_skip": 2,
+ "curated": {
+  "bsb": 31,
+  "nps": 0,
+  "nps_pages": 0,
+  "errors": []
+ },
+ "recs": [
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1335",
+   "title": "Cheers, Champagne Flute",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-champagne-flute-1-s1335.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1335.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "82b9d529180a45f66c39098b4b19c8fd800783a313ab1d16799050b1eb945fd7",
+    "excerpt": "C (65 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1335.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-2888",
+   "title": "Clink of glass, Toast",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/clink-of-glass-toast-3-s2888.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/2888.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:04",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Neumann KM184"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "bb2dd1471171fcf5a0c012006fb264071dfb266184742cdb0452810028d6f0b1",
+    "excerpt": "(275 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-2888.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1333",
+   "title": "Cheers, big red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-big-red-wine-glass-2-s1333.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1333.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "b0519239161bcf8c33537df42c817cc4c7edfd8dcc31a5a31420d3f1c352c58c",
+    "excerpt": "C (67 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1333.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1325",
+   "title": "Cheers, small wineglass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-small-wineglass-1-s1325.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1325.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "77e927a0f04029c82c0637375c2c5a2330f2cbeb4af748a82679a322008dbf31",
+    "excerpt": "C (44 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1325.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1323",
+   "title": "Cheers, table glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-table-glass-1-s1323.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1323.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "5d36a7f60c05fd362d777e9b65b9580c5b4ea1a62fc79c199e0feedd5b78f6cf",
+    "excerpt": "C (32 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1323.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1330",
+   "title": "Cheers, red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-red-wine-glass-3-s1330.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1330.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "372c34fe1954b2f931abe05e7134eb5995c73fb767ebd5f3b267ed6e3b15b296",
+    "excerpt": "C (52 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1330.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1332",
+   "title": "Cheers, big red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-big-red-wine-glass-1-s1332.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1332.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "6be51405be103ae2455e39e8607fe7323cddc418ea59c268fdd70b598ec99321",
+    "excerpt": "C (45 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1332.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1337",
+   "title": "Cheers, champagne flute",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-champagne-flute-3-s1337.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1337.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "2079e670063f47671b9e63aa2db7194869e911e216cec1811913306d71951f1f",
+    "excerpt": "C (52 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1337.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1328",
+   "title": "Cheers, red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-red-wine-glass-1-s1328.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1328.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "e687d6ce6c1ca9d09b6f7579023a5c91e4ed48f9c7f98a5835684ea3f07bb9eb",
+    "excerpt": "C (36 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1328.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1336",
+   "title": "Cheers, champagne flute",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-champagne-flute-2-s1336.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1336.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "b4ba91c266ea97a99c1845a4ffd34514d19566c56a16d3d6067199e8abd60a1e",
+    "excerpt": "C (49 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1336.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1331",
+   "title": "Cheers, red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-red-wine-glass-4-s1331.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1331.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "fc5e024cd12b1933d490e39f778d5dab1bbb2359ee9851c8f6e5c87497d78c8a",
+    "excerpt": "C (55 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1331.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1334",
+   "title": "Cheers, big red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-big-red-wine-glass-3-s1334.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1334.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "af56093227bafa796d21483efc581a4956142db0a3ae2cb90f0ca6cbf3cad608",
+    "excerpt": "C (40 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1334.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1326",
+   "title": "Cheers, small wineglass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-small-wineglass-2-s1326.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1326.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "92712a846ab74bc3866eebee820515957ad7d29aad5617c3701d22c9b27212e3",
+    "excerpt": "C (32 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1326.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1324",
+   "title": "Cheers, table glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-table-glass-2-s1324.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1324.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "bea0924c3374fba6208a0058fedf615a3dea0323bd1af3eb55b42fa1449137cc",
+    "excerpt": "C (27 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1324.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1327",
+   "title": "Cheers, small wineglass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-small-wineglass-3-s1327.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1327.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "7664e46b815045011d6afb00e847d7be989ed225556b47174dac9e58a9d03375",
+    "excerpt": "C (21 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1327.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "glass clink",
+   "id": "bsb-1329",
+   "title": "Cheers, red wine glass",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cheers-red-wine-glass-2-s1329.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1329.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "glass clink"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:01",
+     "UCS Category": "Glass / Impact ( GLASImpt )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "24 bits",
+     "Equipment": "SoundDevices MixPre-3 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "f488893c8950ebc8d51c4f18f36033b454d58a6c75fa845bdba5de2a60b10f52",
+    "excerpt": "C (37 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1329.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1189",
+   "title": "Large Plate, set on Table",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/large-plate-set-on-table-s1189.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1189.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:36",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "1135f4298a2e60c10bd55b47964dbe87e5cae6745f0174fdab287f498ee180ab",
+    "excerpt": "(911 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1189.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1192",
+   "title": "Cutlery, on table",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cutlery-on-table-s1192.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1192.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:30",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "7b2ed165f7ddf3e6ab3c0a3ef795940613c6a3a674adaff0f809f5aaa903b64e",
+    "excerpt": "(1.0 MB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1192.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1190",
+   "title": "Small plate, set on table",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/small-plate-set-on-table-s1190.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1190.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:25",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "90627d142dd3989a4a5d1b43e2b9d748496e6df87900e0ff2371c950f53d8a7e",
+    "excerpt": "(598 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1190.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1196",
+   "title": "Teaspoon, handled on a plate",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/teaspoon-handled-on-a-plate-s1196.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1196.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:22",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "6efa3e0a74d8a8876feb5c04e56cd2df6f7f9a9dbc01c06dbd48305a6d004531",
+    "excerpt": "(658 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1196.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1194",
+   "title": "Teaspoon, placed on a plate",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/teaspoon-placed-on-a-plate-s1194.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1194.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:20",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "93a5f7c0ac37c1c82a4408cdcdfebfd0358d465508553bc56f1e28f72105cee6",
+    "excerpt": "(631 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1194.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1191",
+   "title": "Cutlery, set on a plate",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cutlery-set-on-a-plate-s1191.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1191.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:18",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "98c590b377ce5b36b3d12560e9690996f28e79b1fea0987dc997ae3213f3d0d6",
+    "excerpt": "(560 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1191.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1199",
+   "title": "Stack of shaking plates",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/stack-of-shaking-plates-s1199.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1199.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:11",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "d3582da89ff999c5bba84d536895a39b28f6ab5345903b8009c9e5fe9e744361",
+    "excerpt": "(455 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1199.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1200",
+   "title": "Stack of plates, placed on table",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/stack-of-plates-placed-on-table-s1200.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1200.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:26",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "6e99e316a0153ccd4b802f41ac56e2e0e0b49c5bd69538bfa3ddeaf7bfde0e03",
+    "excerpt": "(756 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1200.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1184",
+   "title": "6 small plates taken in hands",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/6-small-plates-taken-in-hands-1-s1184.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1184.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:09",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "39ae23354ac16467c29b403cf30ef0fb924744713c0f0afa5f53a45006c9bf56",
+    "excerpt": "(281 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1184.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1183",
+   "title": "6 large plates taken in hands",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/6-large-plates-taken-in-hands-1-s1183.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1183.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:10",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "393f085dd7860f56bf1c4105a5063f17b701ea54d7b82d6e01086523723b1ad4",
+    "excerpt": "(329 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1183.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1187",
+   "title": "6 large plates, manipulations",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/6-large-plates-manipulations-s1187.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1187.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:55",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "8a30d91d5f7cdd30fd13d48019c0617d17be16f8e2bdebeddb89fec159fb05bb",
+    "excerpt": "(1.6 MB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1187.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1186",
+   "title": "6 large plates taken in hands",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/6-large-plates-taken-in-hands-2-s1186.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1186.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:11",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "ec31923696895d53d03cf1bf9fee3f618e927484f4be564e5a8b40bb7eb1a2a0",
+    "excerpt": "(345 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1186.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1185",
+   "title": "6 small plates taken in hands",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/6-small-plates-taken-in-hands-2-s1185.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1185.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:08",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "fa9bc7a66c4a6e76a5d7043dffd79a9c1b3e946d486b1b9bbab9ac5345a44b03",
+    "excerpt": "(286 KB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1185.html.gz"
+   },
+   "no_training": true,
+   "download": {
+    "sha256": "none",
+    "why": "자동 받기 안 함 — robots.txt 가 /UPLOAD/(소리 파일)를 모든 로봇에 막음 · ai.txt: 소리 파일 학습 금지(2026-11-17) · 사람이 받아 넣으면 같은 검사"
+   },
+   "excluded": [
+    "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "measure": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "screen": {
+    "skipped": "사람 받기 필요 — 빅사운드뱅크는 소리 파일 자동 받기를 막음(robots.txt · ai.txt) · 페이지 라이선스는 확인됨"
+   },
+   "grade": "unknown"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1193",
+   "title": "Cutlery, Manipulations on Plate",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/cutlery-manipulations-on-plate-s1193.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1193.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "01:02",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "3c01a23a6720fea5558ee73d3b39ec1f85b7d3cd6606c66d6d922bb77921c032",
+    "excerpt": "(2.4 MB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1193.html.gz"
+   },
+   "no_training": true,
+   "manual_file": {
+    "name": "1193.flac",
+    "by": "human",
+    "note": "사람이 빅사운드뱅크 페이지에서 받음(로봇 받기 아님)"
+   },
+   "download": {
+    "sha256": "97f9d9d589467caf70a9b1ab049cad3199d2466efe9117eaac5ddcb3c1890f7a",
+    "bytes": 2440852,
+    "type": "audio/flac"
+   },
+   "measure": {
+    "codec": "flac",
+    "sr": 48000,
+    "channels": 1,
+    "bitrate_kbps": 316,
+    "duration": 61.9,
+    "lossless": true,
+    "peak_dbfs": 0,
+    "clip_ratio": 0.00001,
+    "bandwidth_hz": 24000,
+    "lufs": -26.5,
+    "stereo_r": null,
+    "dc_dbfs": -95.3,
+    "dropout_s": 0.9,
+    "lead_sil_s": 0.2,
+    "tail_sil_s": 0,
+    "r_sub_db": -50.7,
+    "sub_sd_db": 5.6,
+    "handling_spike_db": 34.5,
+    "handling_events": 7,
+    "handling_t": [
+     0.8,
+     4.6,
+     5.6,
+     25.1,
+     42.3,
+     46.7,
+     47.4
+    ],
+    "hum_f0": 50,
+    "hum_db": -0.3,
+    "hum_harm_db": 1.1,
+    "rt60_s": 0.27,
+    "lib_tag": "",
+    "tags_text": "{\"ENCODEDBY\":\"Switch Plus (c) NCH Software\",\"TITLE\":\"1193\"}"
+   },
+   "grade": "A",
+   "screen": {
+    "frames": 129,
+    "own_share": 0.76,
+    "speech": 0,
+    "music": 0,
+    "speech_t": []
+   },
+   "review": "review/cups/bsb-1193.ogg",
+   "excluded": [],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-06"
+  },
+  {
+   "kind": "cups",
+   "via": "bsb",
+   "q": "dishes kitchen",
+   "id": "bsb-1188",
+   "title": "6 small plates, manipulations",
+   "creator": "Joseph SARDIN",
+   "creator_url": "https://bigsoundbank.com/about.html",
+   "provider": "bigsoundbank",
+   "landing": "https://bigsoundbank.com/6-small-plates-manipulations-s1188.html",
+   "url": "https://bigsoundbank.com/UPLOAD/flac/1188.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "https://bigsoundbank.com/licenses.html",
+   "tags": [
+    "dishes kitchen"
+   ],
+   "description": "",
+   "tier": 1,
+   "checked_at": "2026-12-06",
+   "bsb": {
+    "author": "Joseph SARDIN",
+    "tech": {
+     "Length": "00:57",
+     "UCS Category": "Food & Drink / Tableware ( FOODTware )",
+     "Type": "Alone sound",
+     "Channels": "Monophonic",
+     "Conditions": "Studio",
+     "Realism": "Realistic",
+     "Sampling Rate": "48,000 Hz",
+     "Bit Depth": "16 bits",
+     "Equipment": "Tascam DR-40 + Sennheiser ME66"
+    }
+   },
+   "page": {
+    "ok": true,
+    "sha256": "12c109b6f368346013b6b8f0fc3a5bf5ceeade81360f69ec93a349188ec7238e",
+    "excerpt": "(1.7 MB) Download How to download and/or use these sounds? License CC0 (public domain): Free and royalty-free ( More information on licenses ) While this sound is free h",
+    "at": "2026-12-06",
+    "copy": "pages/bsb-1188.html.gz"
+   },
+   "no_training": true,
+   "manual_file": {
+    "name": "1188.flac",
+    "by": "human",
+    "note": "사람이 빅사운드뱅크 페이지에서 받음(로봇 받기 아님)"
+   },
+   "download": {
+    "sha256": "e34458fb74c79b81ad70cb43c717775c26a94c2fffb0e80d6e9b5dc911b9aac6",
+    "bytes": 1730180,
+    "type": "audio/flac"
+   },
+   "measure": {
+    "codec": "flac",
+    "sr": 48000,
+    "channels": 1,
+    "bitrate_kbps": 246,
+    "duration": 56.3,
+    "lossless": true,
+    "peak_dbfs": 0,
+    "clip_ratio": 0.00001,
+    "bandwidth_hz": 24000,
+    "lufs": -26,
+    "stereo_r": null,
+    "dc_dbfs": -107.6,
+    "dropout_s": 0.9,
+    "lead_sil_s": 0.2,
+    "tail_sil_s": 0.3,
+    "r_sub_db": -60,
+    "sub_sd_db": 6.2,
+    "handling_spike_db": 27,
+    "handling_events": 2,
+    "handling_t": [
+     11.5,
+     55.8
+    ],
+    "hum_f0": 50,
+    "hum_db": 0.8,
+    "hum_harm_db": 1.1,
+    "rt60_s": 0.23,
+    "lib_tag": "",
+    "tags_text": "{\"ENCODEDBY\":\"Switch Plus (c) NCH Software\",\"TITLE\":\"1188\"}"
+   },
+   "grade": "A",
+   "screen": {
+    "frames": 117,
+    "own_share": 0.162,
+    "speech": 0,
+    "music": 0.051,
+    "speech_t": []
+   },
+   "review": "review/cups/bsb-1188.ogg",
+   "excluded": [
+    "음악 0.05",
+    "그 종류 같지 않음(창 중 16 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-06"
+  },
+  {
+   "kind": "cups",
+   "via": "archive",
+   "q": "tea cup saucer",
+   "id": "ia-ThisIsNow11-18-12cherryPoppin",
+   "ia": "ThisIsNow11-18-12cherryPoppin",
+   "title": "This Is Now 11-18-12 (Cherry Poppin)",
+   "creator": "Bryan Defiance",
+   "creator_url": "",
+   "provider": "internet_archive",
+   "landing": "https://archive.org/details/ThisIsNow11-18-12cherryPoppin",
+   "url": "unknown",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "tags": [
+    "This",
+    "Is",
+    "Now",
+    "Bryan",
+    "Defiance",
+    "Punk",
+    "Radio",
+    "No Sale Radio"
+   ],
+   "description": "The new additions this week were astonishingly great! I scoured the internet for a few nights looking for new, killer music and boy did I ever find some killer shit! 23 bands pop their cherry for This Is Now (24 in all) and 4 song blocks of nearly all! If you want to hear some of the best bands you ever heard, check this episode out! Night Gaunts- Mosquitoes, Money Money Money, Lo-Fi One Mic, Shiv",
+   "tier": 1,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "음악 · 말 낱말: Radio"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "near",
+     "src": "guess"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "음악 · 말 낱말: Radio"
+   },
+   "download": {
+    "skipped": "음악 · 말 낱말: Radio"
+   },
+   "measure": {
+    "skipped": "음악 · 말 낱말: Radio"
+   },
+   "screen": {
+    "skipped": "음악 · 말 낱말: Radio"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "tea cup saucer",
+   "id": "wm-196813572",
+   "title": "2026-08-03 John Hosey remembers Helen M Roe.ogg",
+   "creator": "A.-K. D.",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:2026-08-03_John_Hosey_remembers_Helen_M_Roe.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2026-08-03_John_Hosey_remembers_Helen_M_Roe.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Files with broken file links",
+    "Self-published work",
+    "Audio files with closed captioning in English",
+    "Oral history from Ireland",
+    "Helen M. Roe (historian)"
+   ],
+   "description": "Oral history interview with John Hosey of Corbally in County Laois whose mother Mary Hosey née Bergin was a longtime friend of fellow librarian and historian Helen M. Roe. John met \"Miss Roe\" for the first time, when he was only a toddler, and met her several times throughout the last 25+ years of her life. The interviewer had read him the Wikipedia article about Helen M. Roe beforehand, otherwise",
+   "commons_sha1": "014ca3a0599cfc991f3d3aef53a736e7c7191ff9",
+   "bytes_hint": 24404264,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "near",
+     "src": "guess"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-474027",
+   "title": "En-us-clink.ogg",
+   "creator": "Dvortygirl",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:En-us-clink.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-clink.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "tags": [
+    "U.S. English pronunciation",
+    "GFDL",
+    "CC-BY-SA-2.5,2.0,1.0",
+    "License migration redundant",
+    "Self-published work"
+   ],
+   "description": "Pronunciation of the term in US English",
+   "commons_sha1": "84552d68aa94e933b30535cc9c83a55444210120",
+   "bytes_hint": 11469,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-89688746",
+   "title": "Clinking Currawong.ogg",
+   "creator": "Jmcglashan",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Clinking_Currawong.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Clinking_Currawong.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Strepera versicolor",
+    "Self-published work",
+    "Audio files of Artamidae",
+    "Artamidae of Tasmania",
+    "Sounds of birds recorded in Australia",
+    "Birds of Hobart"
+   ],
+   "description": "Clinking Currawong Recording",
+   "commons_sha1": "f8038de167d62b7853f5176f58e3e48699445bcb",
+   "bytes_hint": 24740,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-119445899",
+   "title": "Star Earned Sound.wav",
+   "creator": "JOGOS Public Assets",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Star_Earned_Sound.wav",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Star_Earned_Sound.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Audio files",
+    "Self-published work"
+   ],
+   "description": "A star earned / glass clinking sound synthesized with a computer",
+   "commons_sha1": "5e37928e5f76af70263130c2194be8638f56630a",
+   "bytes_hint": 614444,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-56874295",
+   "title": "Hy-Տիտանիկի խորտակում (Sinking of the RMS Titanic).ogg",
+   "creator": "Speaker: Hayk Petrosyan Authors of the article",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Hy-%D5%8F%D5%AB%D5%BF%D5%A1%D5%B6%D5%AB%D5%AF%D5%AB_%D5%AD%D5%B8%D6%80%D5%BF%D5%A1%D5%AF%D5%B8%D6%82%D5%B4_(Sinking_of_the_RMS_Titanic).ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Hy-%D5%8F%D5%AB%D5%BF%D5%A1%D5%B6%D5%AB%D5%AF%D5%AB_%D5%AD%D5%B8%D6%80%D5%BF%D5%A1%D5%AF%D5%B8%D6%82%D5%B4_%28Sinking_of_the_RMS_Titanic%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Sinking of the RMS Titanic",
+    "Self-published work",
+    "Media supported by Wikimedia Armenia",
+    "Spoken Armenian Wikipedia",
+    "Audio versions of Wikipedia articles from 2017"
+   ],
+   "description": "This is a spoken word version of the Wikipedia article: hy:Տիտանիկի խորտակում Listen to this article ( audio help ) .mw-parser-output .see-also{background:var(--background-color-interactive-subtle,#f8f9fa);margin:1em 0;border:1px solid var(--border-color-subtle,#c8ccd1);padding:2px;color:var(--color-base,#202122);clear:left;overflow:hidden} See also: List of spoken articles and Spoken Wikipedia Wi",
+   "commons_sha1": "98d7f8677e12a2a2da2cdf6798d0e11fce2f68a1",
+   "bytes_hint": 8929987,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "far",
+     "src": "guess"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-79150317",
+   "title": "En-au-sink in.ogg",
+   "creator": "Commander Keane",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:En-au-sink_in.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/En-au-sink_in.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Australian English pronunciation",
+    "Self-published work"
+   ],
+   "description": "Pronunciation in English of \"sink in\". Male, Australian accent.",
+   "commons_sha1": "491f95e7d5bb55d79872f8627d2591f06ceac32b",
+   "bytes_hint": 15543,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-79216730",
+   "title": "En-au-sink like a stone.ogg",
+   "creator": "Commander Keane",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:En-au-sink_like_a_stone.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-au-sink_like_a_stone.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Australian English pronunciation",
+    "Self-published work"
+   ],
+   "description": "Pronunciation in English of \"sink like a stone\". Male, Australian accent.",
+   "commons_sha1": "576a8db20328bbb7105163784c7942bcc4e6fb4f",
+   "bytes_hint": 19822,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-84701371",
+   "title": "Kitchen Sink (Antti Luode).mp3",
+   "creator": "Antti Luode",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Kitchen_Sink_(Antti_Luode).mp3",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kitchen_Sink_%28Antti_Luode%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by",
+   "license_version": "3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "tags": [
+    "Audio files by Antti Luode"
+   ],
+   "description": "\" Kitchen Sink \" by Antti Luode",
+   "commons_sha1": "d7d72e36a2d289906bca6d10b4918af724e75bf9",
+   "bytes_hint": 5307703,
+   "tier": 2,
+   "checked_at": "2026-12-05",
+   "page": {
+    "ok": false,
+    "why": "페이지에 BY 와 함께 SA · NC · ND 문구",
+    "sha256": "d82c1e4433fe794ba4a8e243753fea1feca02f45fdc4aa00abb671a66971e3de",
+    "at": "2026-12-05",
+    "copy": "pages/wm-84701371.html.gz"
+   },
+   "excluded": [
+    "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "download": {
+    "skipped": "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   },
+   "measure": {
+    "skipped": "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   },
+   "screen": {
+    "skipped": "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-90376915",
+   "title": "De-sink ein.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_ein.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/De-sink_ein.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with VicuñaUploader",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "Pronunciation recording of German verb inflection \"sink ein\", IPA: /ˌzɪŋk ˈaɪ̯n/. Male voice, recorded by native German speaker from Berlin, Germany.",
+   "commons_sha1": "3aad592b53bfeb30bc2b3e649597958718352476",
+   "bytes_hint": 20138,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-90376926",
+   "title": "De-sink um.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_um.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/De-sink_um.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with VicuñaUploader",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "Pronunciation recording of German verb inflection \"sink um\", IPA: /ˌzɪŋk ˈʊm/. Male voice, recorded by native German speaker from Berlin, Germany.",
+   "commons_sha1": "f0fd87754f015db252a15f938774f7cb14bb2e3f",
+   "bytes_hint": 19036,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-90376943",
+   "title": "De-sink unter.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_unter.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/De-sink_unter.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with VicuñaUploader",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "Pronunciation recording of German verb inflection \"sink unter\", IPA: /ˌzɪŋk ˈʊntɐ/. Male voice, recorded by native German speaker from Berlin, Germany.",
+   "commons_sha1": "b72812ccdcc13d5e3083f6dc98e3ffd1cbc4b245",
+   "bytes_hint": 20694,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-90376961",
+   "title": "De-sink zurück.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_zur%C3%BCck.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/De-sink_zur%C3%BCck.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with VicuñaUploader",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "Pronunciation recording of German verb inflection \"sink zurück\", IPA: /ˌzɪŋk t͡suˈʁʏk/. Male voice, recorded by native German speaker from Berlin, Germany.",
+   "commons_sha1": "c4c5bf27c3213cd5f67f96be697d72579e033173",
+   "bytes_hint": 21359,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-96897516",
+   "title": "De-sink zusammen.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_zusammen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/De-sink_zusammen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with VicuñaUploader",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "Pronunciation recording of German verb inflection \"sink zusammen\", IPA : /ˌzɪŋk t͡suˈzamən/. Male voice, recorded by native German speaker from Berlin, Germany.",
+   "commons_sha1": "a5e1b2e820b31e66a980339072e0905ba2a8e449",
+   "bytes_hint": 23414,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-105999723",
+   "title": "De-sink herunter.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_herunter.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/De-sink_herunter.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with pattypan",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "pronunciation recording",
+   "commons_sha1": "e8e9e3330408fc9ed5c4e085ce08a56aa8644c79",
+   "bytes_hint": 24249,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-105999727",
+   "title": "De-sink nieder.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_nieder.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/De-sink_nieder.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Uploaded with pattypan",
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "pronunciation recording",
+   "commons_sha1": "9f8545d2e76c5115e2f46702519cd62a95843b6e",
+   "bytes_hint": 21266,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-114734975",
+   "title": "De-sink ab.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink_ab.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/De-sink_ab.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "pronunciation recording",
+   "commons_sha1": "0bd56cb8ab085807f8b2010bb57b41f5eb6a5c9f",
+   "bytes_hint": 20127,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-118395966",
+   "title": "De-sink.ogg",
+   "creator": "Jeuwre",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:De-sink.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/De-sink.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Supported by Wikimedia Deutschland",
+    "Created with Audacity",
+    "Audio files made by jeuwre",
+    "Audio files made using a Rode NT-USB (supported by Wikimedia Deutschland)",
+    "German pronunciation of verb flections"
+   ],
+   "description": "pronunciation recording",
+   "commons_sha1": "9d9fcfdc463e41da4b280561eb4b3056007ed4dc",
+   "bytes_hint": 14496,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-128284929",
+   "title": "En-Sinking of the Titanic-article.ogg",
+   "creator": "Speaker: JRennocks Authors of the article",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:En-Sinking_of_the_Titanic-article.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/En-Sinking_of_the_Titanic-article.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by-sa",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "tags": [
+    "Sinking of the RMS Titanic",
+    "Self-published work",
+    "Media of the day",
+    "Spoken English Wikipedia",
+    "Audio versions of Wikipedia articles from 2023"
+   ],
+   "description": "This is a spoken word version of the Wikipedia article: Sinking of the Titanic Corresponding article version: [Click here to see the article as it was read https://en.wikipedia.org/w/index.php?title=Sinking_of_the_Titanic&amp;oldid=1135565308 ] Listen to this article ( audio help ) .mw-parser-output .see-also{background:var(--background-color-interactive-subtle,#f8f9fa);margin:1em 0;border:1px sol",
+   "commons_sha1": "3de8cc7413ca714e5c886cbf7d6764d00beb9ff1",
+   "bytes_hint": 63221298,
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: by-sa"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "far",
+     "src": "guess"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: by-sa"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-158174438",
+   "title": "Sink rate.wav",
+   "creator": "Unknown author Unknown author",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Sink_rate.wav",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sink_rate.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "by",
+   "license_version": "4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "tags": [
+    "Template Unknown (author)",
+    "Media needing categories as of 19 January 2025",
+    "All media needing categories as of 2025"
+   ],
+   "description": "GPWSのsinkrateの部分",
+   "commons_sha1": "2b4e6d9a09ed91a835baa61746e48b1596cbfc98",
+   "bytes_hint": 65552,
+   "tier": 2,
+   "checked_at": "2026-12-05",
+   "page": {
+    "ok": false,
+    "why": "페이지에 BY 와 함께 SA · NC · ND 문구",
+    "sha256": "215560ab5dcc761d79ac139555e962c999eb86013e98f20b036f66acd21d02ec",
+    "at": "2026-12-05",
+    "copy": "pages/wm-158174438.html.gz"
+   },
+   "excluded": [
+    "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "download": {
+    "skipped": "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   },
+   "measure": {
+    "skipped": "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   },
+   "screen": {
+    "skipped": "원본 페이지 확인 실패: 페이지에 BY 와 함께 SA · NC · ND 문구"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "archive",
+   "q": "glass clink",
+   "id": "ia-Barrel_House_Annie_Must_Get_Mine_In_Front",
+   "ia": "Barrel_House_Annie_Must_Get_Mine_In_Front",
+   "title": "Must Get Mine In Front",
+   "creator": "Barrel House Annie",
+   "creator_url": "",
+   "provider": "internet_archive",
+   "landing": "https://archive.org/details/Barrel_House_Annie_Must_Get_Mine_In_Front",
+   "url": "unknown",
+   "license": "unknown:http://creativecommons.org/licenses/publicdomain/",
+   "license_version": "",
+   "license_url": "http://creativecommons.org/licenses/publicdomain/",
+   "tags": [
+    "blues",
+    "prewar",
+    "female vocals",
+    "classic blues singers"
+   ],
+   "description": "Chicago, C-1876-1-Vo-03542",
+   "tier": 0,
+   "checked_at": "2026-12-05",
+   "excluded": [
+    "라이선스 안 씀: unknown:http://creativecommons.org/licenses/publicdomain/",
+    "음악 · 말 낱말: vocals"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "page": {
+    "skipped": "라이선스 안 씀: unknown:http://creativecommons.org/licenses/publicdomain/"
+   },
+   "download": {
+    "skipped": "라이선스 안 씀: unknown:http://creativecommons.org/licenses/publicdomain/"
+   },
+   "measure": {
+    "skipped": "라이선스 안 씀: unknown:http://creativecommons.org/licenses/publicdomain/"
+   },
+   "screen": {
+    "skipped": "라이선스 안 씀: unknown:http://creativecommons.org/licenses/publicdomain/"
+   },
+   "grade": "unknown",
+   "carried_from": "2026-12-05"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-23994818",
+   "title": "Buckling on seatbelt clattering.ogg",
+   "creator": "natalie",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Buckling_on_seatbelt_clattering.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Buckling_on_seatbelt_clattering.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "pdm",
+   "license_version": "",
+   "license_url": "unknown",
+   "tags": [
+    "PD-author",
+    "PDsounds.org",
+    "Sounds relating to technology",
+    "Sound files uploaded by Fæ"
+   ],
+   "description": "Title buckling on seatbelt, clattering Artist natalie Original mp3 data Length:0:05 minutes (96.47 KB) Format:MP3 Stereo 44kHz 160Kbps (CBR) User tags *clink*, *kink*, buckling, Car, clattering, handling, Mechanism, Seatbelt Type Single Subject PDSounds record number 215 Comment Sounds like a stapler, but is the buckling of a seatbelt in a subaru justy.",
+   "commons_sha1": "eb1e417194e90bd974c83d4a7eed5d3ca2c0fb9a",
+   "bytes_hint": 137335,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "3a5c9fbc7ed966d41d7530bde6cc75ede7e4220630b4b6741c6747595b85c3e6",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-23994818.html.gz"
+   },
+   "download": {
+    "sha256": "47d888bbd6378b24a0a532391043c82c17290a70feb08bf7b7dab336a718ec95",
+    "bytes": 137335,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 2,
+    "bitrate_kbps": 256,
+    "duration": 4.7,
+    "lossless": false,
+    "peak_dbfs": -1.1,
+    "clip_ratio": 0,
+    "bandwidth_hz": 18000,
+    "lufs": -29,
+    "stereo_r": 0.91,
+    "dc_dbfs": -54.1,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": 4.8,
+    "sub_sd_db": 5.7,
+    "handling_spike_db": 9,
+    "handling_events": 0,
+    "handling_t": [],
+    "hum_f0": 60,
+    "hum_db": 2,
+    "hum_harm_db": 1.9,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"TITLE\":\"buckling on seatbelt, clattering\",\"ARTIST\":\"Natalie\",\"ENCODER\":\"ffmpeg2theora-0.29\",\"SOURCE_OSHASH\":\"7094cf549e1eb62e\"}"
+   },
+   "grade": "B",
+   "screen": {
+    "frames": 9,
+    "own_share": 0,
+    "speech": 0,
+    "music": 0,
+    "speech_t": []
+   },
+   "review": "review/cups/wm-23994818.ogg",
+   "excluded": [
+    "너무 짧음 4.7초(45초 미만 — 반복이 들림)",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-23999188",
+   "title": "Pouring iced tea.ogg",
+   "creator": "chocoholic",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Pouring_iced_tea.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Pouring_iced_tea.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "pdm",
+   "license_version": "",
+   "license_url": "unknown",
+   "tags": [
+    "PD-author",
+    "PDsounds.org",
+    "Pouring",
+    "Sounds of cooking",
+    "Sound files uploaded by Fæ"
+   ],
+   "description": "Title Pouring Iced Tea Artist chocoholic Original mp3 data Length:0:10 minutes (166.17 KB) Format:MP3 Mono 44kHz 128Kbps (CBR) User tags clinking, Drink, glass, Ice, pouring, Tea Type Single Subject PDSounds record number 577 Comment Pouring a glass of sweet iced tea. Includes putting ice in the glass.",
+   "commons_sha1": "9667793f9047f4b86f84f092227cc56ddfef0d0d",
+   "bytes_hint": 188056,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "5fb52594be53a94735eb89603da5cf531bc5d6b5ec98d7e486691b1233666b65",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-23999188.html.gz"
+   },
+   "download": {
+    "sha256": "432f5f69e1dcc4f3d12500332c84c1c51bdfbeb0855cb2cb7dc976d383320625",
+    "bytes": 188056,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 140,
+    "duration": 10.4,
+    "lossless": false,
+    "peak_dbfs": 1.2,
+    "clip_ratio": 0.00021,
+    "bandwidth_hz": 22050,
+    "lufs": -16.4,
+    "stereo_r": null,
+    "dc_dbfs": -92.1,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": -31.7,
+    "sub_sd_db": 4.4,
+    "handling_spike_db": 13.1,
+    "handling_events": 0,
+    "handling_t": [],
+    "hum_f0": 60,
+    "hum_db": 3.2,
+    "hum_harm_db": 12.1,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"TITLE\":\"Pouring Iced Tea\",\"ARTIST\":\"chocoholic\",\"ENCODER\":\"ffmpeg2theora-0.29\",\"SOURCE_OSHASH\":\"7ef88f5e33267d83\"}"
+   },
+   "grade": "B",
+   "screen": {
+    "frames": 21,
+    "own_share": 0.19,
+    "speech": 0,
+    "music": 0,
+    "speech_t": []
+   },
+   "review": "review/cups/wm-23999188.ogg",
+   "excluded": [
+    "너무 짧음 10.4초(45초 미만 — 반복이 들림)",
+    "그 종류 같지 않음(창 중 19 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-23999416",
+   "title": "Bag of coins.ogg",
+   "creator": "cori",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bag_of_coins.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "pdm",
+   "license_version": "",
+   "license_url": "unknown",
+   "tags": [
+    "PD-author",
+    "PDsounds.org",
+    "Sounds of coins",
+    "Sound files uploaded by Fæ"
+   ],
+   "description": "Title Bag of coins jingling Artist cori Original mp3 data Length:0:41 minutes (964.74 KB) Format:MP3 Mono 44kHz 192Kbps (CBR) User tags Bag, clinking, coins, jingling, money, paying, Payment, Pennies, Pouch, Purse Type Single Subject, Natural PDSounds record number 601 Comment A cloth bag of modern English coins clinking and jingling.",
+   "commons_sha1": "617d19bbbfb364a1f4759b5818846b6bafa56341",
+   "bytes_hint": 857731,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "0142d26f5e80caeb5439f5b5dd8dc4d60d191b79eee4c3a07f96cd44eabcfbfd",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-23999416.html.gz"
+   },
+   "download": {
+    "sha256": "478507dc15f4f55f324bc7c5faad31d4ccc8de56752d69cf4437b4410f6206b5",
+    "bytes": 857731,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 140,
+    "duration": 41,
+    "lossless": false,
+    "peak_dbfs": 2.9,
+    "clip_ratio": 0.00012,
+    "bandwidth_hz": 22050,
+    "lufs": -19.6,
+    "stereo_r": null,
+    "dc_dbfs": -89.9,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": 6.3,
+    "sub_sd_db": 8.2,
+    "handling_spike_db": 29.1,
+    "handling_events": 5,
+    "handling_t": [
+     9.3,
+     11.3,
+     30.1,
+     35.9,
+     36.4
+    ],
+    "hum_f0": 60,
+    "hum_db": 0.1,
+    "hum_harm_db": 0,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"TITLE\":\"Bag of coins jingling\",\"ARTIST\":\"Cori Samuel\",\"ENCODER\":\"ffmpeg2theora-0.29\",\"SOURCE_OSHASH\":\"ff0907ccb2541324\"}"
+   },
+   "grade": "B",
+   "screen": {
+    "frames": 85,
+    "own_share": 0.153,
+    "speech": 0,
+    "music": 0.047,
+    "speech_t": []
+   },
+   "review": "review/cups/wm-23999416.ogg",
+   "excluded": [
+    "너무 짧음 41초(45초 미만 — 반복이 들림)",
+    "바람 마이크 잡음(초저역 비 6.3 dB · 흔들림 8.2 dB)",
+    "그 종류 같지 않음(창 중 15 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-23999435",
+   "title": "English coins.ogg",
+   "creator": "cori",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:English_coins.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/English_coins.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "pdm",
+   "license_version": "",
+   "license_url": "unknown",
+   "tags": [
+    "PD-author",
+    "Coins of the United Kingdom",
+    "PDsounds.org",
+    "Sounds of coins",
+    "Sound files uploaded by Fæ"
+   ],
+   "description": "Title 1p, 2p, 5p, 10p, Â£1 and Â£2 coins jingled in turn Artist cori Original mp3 data Length:1:04 minutes (1.46 MB) Format:MP3 Mono 44kHz 192Kbps (CBR) User tags clinking, coins, english, jingling, shaking Type Single Subject PDSounds record number 602 Comment A small number of each kind of coin is heard clinking -- 1ps, 2ps, 5ps, 10ps, Â£1s and Â£2 (I only had 2 Â£2 coins, so this last isn't ver",
+   "commons_sha1": "b9498ac3050bad4899aadd01df9e821cefd37fd0",
+   "bytes_hint": 1539579,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "bfd8855cf4a650f61865ae31c5225b9086729a0709a27ee49df400baf4630cbe",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-23999435.html.gz"
+   },
+   "download": {
+    "sha256": "c05f8b0eb759751cdaca6d360097d2460cc04034d623a35f856747efdb84ac67",
+    "bytes": 1539579,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 140,
+    "duration": 63.6,
+    "lossless": false,
+    "peak_dbfs": 3.8,
+    "clip_ratio": 0.00183,
+    "bandwidth_hz": 22050,
+    "lufs": -13.3,
+    "stereo_r": null,
+    "dc_dbfs": -79.9,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": -2.6,
+    "sub_sd_db": 5.5,
+    "handling_spike_db": 14.6,
+    "handling_events": 4,
+    "handling_t": [
+     0.6,
+     13.6,
+     18.1,
+     18.2
+    ],
+    "hum_f0": 60,
+    "hum_db": 1.8,
+    "hum_harm_db": 0.7,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"TITLE\":\"1p, 2p, 5p, 10p, £1 and £2 coins jingled in turn\",\"ARTIST\":\"Cori Samuel\",\"ENCODER\":\"ffmpeg2theora-0.29\",\"SOURCE_OSHASH\":\"815a26f666dfa72c\"}"
+   },
+   "grade": "B",
+   "screen": {
+    "frames": 132,
+    "own_share": 0.121,
+    "speech": 0,
+    "music": 0.152,
+    "speech_t": []
+   },
+   "review": "review/cups/wm-23999435.ogg",
+   "excluded": [
+    "클리핑 0.18 %",
+    "음악 0.15",
+    "그 종류 같지 않음(창 중 12 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-105080646",
+   "title": "LL-Q1860 (eng)-Arlo Barnes-clink.wav",
+   "creator": "Speaker: Arlo Barnes Recorder: Arlo Barnes",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Arlo_Barnes-clink.wav",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/LL-Q1860_%28eng%29-Arlo_Barnes-clink.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "cc0",
+   "license_version": "0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "tags": [
+    "CC-Zero",
+    "Lingua Libre pronunciation-eng",
+    "Lingua Libre pronunciation by Arlo Barnes"
+   ],
+   "description": "Audio pronunciation file from the Lingua Libre project.",
+   "commons_sha1": "5ab852c860879715f5738f0128d930afea7caf3c",
+   "bytes_hint": 66836,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "da4224a61bffa46bc3fdc8175be8344587e68d01c5a1a8edc188a470540c9e65",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-105080646.html.gz"
+   },
+   "download": {
+    "sha256": "2149fbae0c37f3996e3d90afcc9fd398c7c94c2214741f4cac5c1d5a7d552b08",
+    "bytes": 66836,
+    "type": "audio/x-wav",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "pcm_s16le",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 706,
+    "duration": 0.8,
+    "lossless": true,
+    "peak_dbfs": -11.3,
+    "clip_ratio": 0,
+    "bandwidth_hz": 21000,
+    "lufs": -28.7,
+    "stereo_r": null,
+    "dc_dbfs": -95,
+    "dropout_s": 0,
+    "lead_sil_s": 0.2,
+    "tail_sil_s": 0,
+    "r_sub_db": -22.6,
+    "sub_sd_db": 16.1,
+    "handling_spike_db": 40.4,
+    "handling_events": 1,
+    "handling_t": [
+     0.4
+    ],
+    "hum_f0": 50,
+    "hum_db": 1.5,
+    "hum_harm_db": 1.5,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{}"
+   },
+   "grade": "A",
+   "screen": {
+    "frames": 1,
+    "own_share": 0,
+    "speech": 1,
+    "music": 0,
+    "speech_t": [
+     0.48
+    ]
+   },
+   "review": "review/cups/wm-105080646.ogg",
+   "excluded": [
+    "너무 짧음 0.8초(45초 미만 — 반복이 들림)",
+    "말소리 1.00",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "glass clink",
+   "id": "wm-105083125",
+   "title": "LL-Q1860 (eng)-Arlo Barnes-clinking.wav",
+   "creator": "Speaker: Arlo Barnes Recorder: Arlo Barnes",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Arlo_Barnes-clinking.wav",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/LL-Q1860_%28eng%29-Arlo_Barnes-clinking.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "cc0",
+   "license_version": "0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "tags": [
+    "CC-Zero",
+    "Lingua Libre pronunciation-eng",
+    "Lingua Libre pronunciation by Arlo Barnes"
+   ],
+   "description": "Audio pronunciation file from the Lingua Libre project.",
+   "commons_sha1": "7619723adf2565213c1bce5571ea57491664b1b1",
+   "bytes_hint": 83220,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "c9945f2b864138ec2255194756d999744ac5aef3fc218c9058ba15136d5052d9",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-105083125.html.gz"
+   },
+   "download": {
+    "sha256": "6435a18d1f92c4d38f1a9ceea3c9efd74f47a014f939fa53c36f0d9f7836bf67",
+    "bytes": 83220,
+    "type": "audio/x-wav",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "pcm_s16le",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 706,
+    "duration": 0.9,
+    "lossless": true,
+    "peak_dbfs": -14.1,
+    "clip_ratio": 0,
+    "bandwidth_hz": 22000,
+    "lufs": -32.3,
+    "stereo_r": null,
+    "dc_dbfs": -96.6,
+    "dropout_s": 0,
+    "lead_sil_s": 0.2,
+    "tail_sil_s": 0.2,
+    "r_sub_db": -8.4,
+    "sub_sd_db": 22.5,
+    "handling_spike_db": 37.3,
+    "handling_events": 1,
+    "handling_t": [
+     0.6
+    ],
+    "hum_f0": 60,
+    "hum_db": -1.8,
+    "hum_harm_db": 3.1,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{}"
+   },
+   "grade": "A",
+   "screen": {
+    "frames": 1,
+    "own_share": 0,
+    "speech": 1,
+    "music": 0,
+    "speech_t": [
+     0.48
+    ]
+   },
+   "review": "review/cups/wm-105083125.ogg",
+   "excluded": [
+    "너무 짧음 0.9초(45초 미만 — 반복이 들림)",
+    "말소리 1.00",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-23996578",
+   "title": "Kitchen sink draining water.ogg",
+   "creator": "stephan",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Kitchen_sink_draining_water.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kitchen_sink_draining_water.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "pdm",
+   "license_version": "",
+   "license_url": "unknown",
+   "tags": [
+    "PD-author",
+    "Kitchen sinks",
+    "PDsounds.org",
+    "Flowing water",
+    "Sounds of water",
+    "Sound files uploaded by Fæ"
+   ],
+   "description": "Title kitchen sink draining water Artist stephan Original mp3 data Length:0:53 minutes (1.21 MB) Format:MP3 Stereo 44kHz 192Kbps (CBR) User tags dishwashing, Drain, draining, gargling, Household, Kitchen, Piping, Plumbing, Sink, Water Type Single Subject, Natural PDSounds record number 396 Comment Two recordings of our kitchen sink draining the water. Recorded standing on a tripod on top of the si",
+   "commons_sha1": "e0bdfef83fb8033e8a3ca43e0420ee139fcdc7cc",
+   "bytes_hint": 1632316,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "38c289d68f8d1ce236379c43ba2fbc9ed8b2c806acbc8e6b24a17285fa298e25",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-23996578.html.gz"
+   },
+   "download": {
+    "sha256": "9f2459b9c4c0475280ca275b325faad44654984363e9700396ea54958d0898fd",
+    "bytes": 1632316,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 2,
+    "bitrate_kbps": 256,
+    "duration": 52.6,
+    "lossless": false,
+    "peak_dbfs": -7,
+    "clip_ratio": 0,
+    "bandwidth_hz": 19000,
+    "lufs": -29.7,
+    "stereo_r": 0.616,
+    "dc_dbfs": -75.5,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": 11.9,
+    "sub_sd_db": 10.1,
+    "handling_spike_db": 11.1,
+    "handling_events": 0,
+    "handling_t": [],
+    "hum_f0": 60,
+    "hum_db": -0.2,
+    "hum_harm_db": -1,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"TITLE\":\"kitchen sink draining water\",\"ARTIST\":\"Stephan\",\"ENCODER\":\"ffmpeg2theora-0.29\",\"SOURCE_OSHASH\":\"a4b6136ccb0f7980\"}"
+   },
+   "grade": "B",
+   "screen": {
+    "frames": 109,
+    "own_share": 0,
+    "speech": 0,
+    "music": 0,
+    "speech_t": []
+   },
+   "review": "review/cups/wm-23996578.ogg",
+   "excluded": [
+    "바람 마이크 잡음(초저역 비 11.9 dB · 흔들림 10.1 dB)",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-23998843",
+   "title": "Kitchen tidy up.ogg",
+   "creator": "starlite",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:Kitchen_tidy_up.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kitchen_tidy_up.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "pdm",
+   "license_version": "",
+   "license_url": "unknown",
+   "tags": [
+    "Kitchens",
+    "PD-author",
+    "Cleaning",
+    "PDsounds.org",
+    "Sounds of cooking",
+    "Sound files uploaded by Fæ"
+   ],
+   "description": "Title Kitchen Tidy-up Artist starlite Original mp3 data Length:0:57 minutes (895.14 KB) Format:MP3 Mono 44kHz 128Kbps (CBR) User tags clattering, Dishes, Household, Kitchen, kitchen clean-up, Pots and pans Type Single Subject, Natural, Human PDSounds record number 545 Comment This is my son putting the clean dishes away!",
+   "commons_sha1": "a37fc6aa49a1d1ec5be6f1b8c8df1f1345da44d2",
+   "bytes_hint": 793987,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "d62f62fa291c11f555ef4ec068f2b83bc8b276cdc4ea40c2c16743d02247db28",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-23998843.html.gz"
+   },
+   "download": {
+    "sha256": "cce0ec794ef6acc376ded3052db5df3bcfb79024e2c5e49522c7c73a7fab159b",
+    "bytes": 793987,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 140,
+    "duration": 57.2,
+    "lossless": false,
+    "peak_dbfs": -14.7,
+    "clip_ratio": 0,
+    "bandwidth_hz": 20500,
+    "lufs": -40.4,
+    "stereo_r": null,
+    "dc_dbfs": -76.9,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": 2.4,
+    "sub_sd_db": 3.5,
+    "handling_spike_db": 15,
+    "handling_events": 6,
+    "handling_t": [
+     8.4,
+     22.7,
+     25.6,
+     25.9,
+     54.1,
+     55.4
+    ],
+    "hum_f0": 60,
+    "hum_db": 9.9,
+    "hum_harm_db": 2.2,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"TITLE\":\"Kitchen Tidy-up\",\"ARTIST\":\"Starlite\",\"ENCODER\":\"ffmpeg2theora-0.29\",\"SOURCE_OSHASH\":\"589c6f38d8c71db6\"}"
+   },
+   "grade": "B",
+   "screen": {
+    "frames": 119,
+    "own_share": 0.277,
+    "speech": 0,
+    "music": 0.042,
+    "speech_t": []
+   },
+   "review": "review/cups/wm-23998843.ogg",
+   "excluded": [
+    "그 종류 같지 않음(창 중 28 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "indoor",
+     "src": "guess"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "small",
+     "src": "guess"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-66188824",
+   "title": "He-כִּיּוֹר.ogg",
+   "creator": "dafna3.bot",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:He-%D7%9B%D6%B4%D6%BC%D7%99%D6%BC%D7%95%D6%B9%D7%A8.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/He-%D7%9B%D6%B4%D6%BC%D7%99%D6%BC%D7%95%D6%B9%D7%A8.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "cc0",
+   "license_version": "0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "tags": [
+    "CC-Zero",
+    "Sinks",
+    "Hebrew pronunciation",
+    "Self-published work",
+    "Sinks in Israel"
+   ],
+   "description": "Native Israeli pronunciation of this Hebrew word",
+   "commons_sha1": "6a9f9d8ce24743f6bc65905bd190f99cde198a28",
+   "bytes_hint": 10498,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "9370575fc22e12ef3358588f9ab643ddd8178026fbcc4a2c35416aba0441cb61",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-66188824.html.gz"
+   },
+   "download": {
+    "sha256": "c2dfc460e17176d1dce0279ac2ed8032edd680d7f731ce67238b6630beb7d947",
+    "bytes": 10498,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 44100,
+    "channels": 1,
+    "bitrate_kbps": 80,
+    "duration": 0.9,
+    "lossless": false,
+    "peak_dbfs": -12.2,
+    "clip_ratio": 0,
+    "bandwidth_hz": 17500,
+    "lufs": -29.9,
+    "stereo_r": null,
+    "dc_dbfs": -108.2,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": -40.2,
+    "sub_sd_db": 5.9,
+    "handling_spike_db": 16.3,
+    "handling_events": 0,
+    "handling_t": [],
+    "hum_f0": 60,
+    "hum_db": 4.4,
+    "hum_harm_db": 1.2,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{\"encoder\":\"Lavc56.60.100 libvorbis\"}"
+   },
+   "grade": "C",
+   "screen": {
+    "frames": 1,
+    "own_share": 0,
+    "speech": 1,
+    "music": 0,
+    "speech_t": [
+     0.48
+    ]
+   },
+   "review": "review/cups/wm-66188824.ogg",
+   "excluded": [
+    "너무 짧음 0.9초(45초 미만 — 반복이 들림)",
+    "원본 등급 C(손실 저음질)",
+    "말소리 1.00",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-155445798",
+   "title": "En-us-loose lips sink ships.ogg",
+   "creator": "FreeMediaKid!",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:En-us-loose_lips_sink_ships.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-loose_lips_sink_ships.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "cc0",
+   "license_version": "0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "tags": [
+    "U.S. English pronunciation",
+    "CC-Zero",
+    "Self-published work"
+   ],
+   "description": "A 25-year-old male from the United States pronounces the proverb \" loose lips sink ships \" as /ˈlus lɪps ˌsɪŋk ʃɪps/.",
+   "commons_sha1": "c1afdee77b3d0df794edb36e8a09a0621aa5d43a",
+   "bytes_hint": 36311,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "e8bb7d0904ec3c8162d369e77c578cbb6c19bdd58016023e7b81acbe0e9c48de",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-155445798.html.gz"
+   },
+   "download": {
+    "sha256": "b8d4c86a3e57ef629422fc1aa3ee421513db64aab349790ca3e17afba65c7401",
+    "bytes": 36311,
+    "type": "application/ogg",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "vorbis",
+    "sr": 96000,
+    "channels": 1,
+    "bitrate_kbps": 4294967,
+    "duration": 2.2,
+    "lossless": false,
+    "peak_dbfs": -15.9,
+    "clip_ratio": 0,
+    "bandwidth_hz": 8000,
+    "lufs": -30.8,
+    "stereo_r": null,
+    "dc_dbfs": -54.5,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": -16,
+    "sub_sd_db": 4,
+    "handling_spike_db": 20.5,
+    "handling_events": 3,
+    "handling_t": [
+     0.2,
+     0.6,
+     1.1
+    ],
+    "hum_f0": 50,
+    "hum_db": -2.9,
+    "hum_harm_db": -1.5,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{}"
+   },
+   "grade": "C",
+   "screen": {
+    "frames": 4,
+    "own_share": 0,
+    "speech": 1,
+    "music": 0,
+    "speech_t": [
+     0.48,
+     0.96,
+     1.44,
+     1.92
+    ]
+   },
+   "review": "review/cups/wm-155445798.ogg",
+   "excluded": [
+    "너무 짧음 2.2초(45초 미만 — 반복이 들림)",
+    "대역 좁음 8000 Hz(16 kHz 미만 — 손실 원본 · 낮은 표본률)",
+    "원본 등급 C(손실 저음질)",
+    "말소리 1.00",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "commons",
+   "q": "dishes kitchen",
+   "id": "wm-184235558",
+   "title": "LL-Q1860 (eng)-Vealhurl-sink or swim.wav",
+   "creator": "Speaker: Vealhurl Recorder: Vealhurl",
+   "creator_url": "",
+   "provider": "wikimedia_commons",
+   "landing": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-sink_or_swim.wav",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/LL-Q1860_%28eng%29-Vealhurl-sink_or_swim.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "cc0",
+   "license_version": "0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "tags": [
+    "CC-Zero",
+    "Lingua Libre pronunciation by Vealhurl",
+    "Lingua Libre pronunciation-eng"
+   ],
+   "description": "Audio pronunciation file from the Lingua Libre project.",
+   "commons_sha1": "2d797c0803cab89a00630542e8f74bdb8a460383",
+   "bytes_hint": 120108,
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "65c587e842ad4412e82f08594f537411008c315ec234f38a7167333bb7bb0772",
+    "excerpt": "ution under the \\u003Ca rel=\\\"nofollow\\\" class=\\\"external text\\\" href=\\\"https://creativecommons.org/publicdomain/zero/1.0/\\\"\\u003ECreative Commons CC0 License\\u003C/a\\u003E.\"},\"wbHCaptchaPrivacyPolicyH",
+    "at": "2026-12-04",
+    "copy": "pages/wm-184235558.html.gz"
+   },
+   "download": {
+    "sha256": "ce4a23db425be388d65f379b0cfe952b6268cb3a106cdc3e561f10cc3f229693",
+    "bytes": 120108,
+    "type": "audio/x-wav",
+    "commons_sha1_match": true
+   },
+   "measure": {
+    "codec": "pcm_s16le",
+    "sr": 48000,
+    "channels": 1,
+    "bitrate_kbps": 768,
+    "duration": 1.3,
+    "lossless": true,
+    "peak_dbfs": -9,
+    "clip_ratio": 0,
+    "bandwidth_hz": 24000,
+    "lufs": -23.2,
+    "stereo_r": null,
+    "dc_dbfs": -88.9,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": -32.4,
+    "sub_sd_db": 8.2,
+    "handling_spike_db": 16,
+    "handling_events": 0,
+    "handling_t": [],
+    "hum_f0": 50,
+    "hum_db": 11.3,
+    "hum_harm_db": -6.8,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{}"
+   },
+   "grade": "A",
+   "screen": {
+    "frames": 2,
+    "own_share": 0,
+    "speech": 1,
+    "music": 0,
+    "speech_t": [
+     0.48,
+     0.96
+    ]
+   },
+   "review": "review/cups/wm-184235558.ogg",
+   "excluded": [
+    "너무 짧음 1.3초(45초 미만 — 반복이 들림)",
+    "전기 험 50 Hz +11.3 dB",
+    "말소리 1.00",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "unknown",
+     "src": "제목 · 설명에 거리 낱말 없음"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  },
+  {
+   "kind": "cups",
+   "via": "archive",
+   "q": "glass clink",
+   "id": "ia-Tristan_Laurillard_014",
+   "ia": "Tristan_Laurillard_014",
+   "title": "CFUV - Demo 03",
+   "creator": "Tristan Laurillard",
+   "creator_url": "",
+   "provider": "internet_archive",
+   "landing": "https://archive.org/details/Tristan_Laurillard_014",
+   "url": "https://archive.org/download/Tristan_Laurillard_014/2001-01-03_CFUV_-_Demo_03_-_01.flac",
+   "license": "cc0",
+   "license_version": "1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "tags": [],
+   "description": "Some demo I once made for a university radio station. [ the URL http://leyb.us/cfuv3 links here as well ] There is another demo at http://www.archive.org/details/Tristan_Laurillard_013 [ or : http://leyb.us/cfuv2 ] 1. - selfmade intro - passage from Busta Rhymes - Gimme some more - Fade into Bernard Hermann - Psycho 2. Passage from Frank Zappa - Lumpy Grave pt.2 3. Private recording, Stephan - Liv",
+   "tier": 1,
+   "checked_at": "2026-12-04",
+   "page": {
+    "ok": true,
+    "sha256": "dbeeedf229b66eddc672ac1898137296dffbf86f4e2980641a5484b5b30427b3",
+    "excerpt": "ephen Stills - My Angel\",\"date\":\"2001-01-03\",\"year\":\"2001\",\"licenseurl\":\"http://creativecommons.org/publicdomain/zero/1.0/\",\"publicdate\":\"2011-04-07 17:47:51\",\"addeddate\":\"2011-04-07 17:35:24\",\"uploade",
+    "at": "2026-12-04",
+    "copy": "pages/ia-Tristan_Laurillard_014.html.gz"
+   },
+   "ia_file": {
+    "name": "2001-01-03_CFUV_-_Demo_03_-_01.flac",
+    "format": "Flac",
+    "audio_files": 73
+   },
+   "download": {
+    "sha256": "36ac4932bb09961d7e95a04bd4c9a1e87c2e5026a3ad41f0607765fe49cccf79",
+    "bytes": 2443676,
+    "type": "audio/flac"
+   },
+   "measure": {
+    "codec": "flac",
+    "sr": 44100,
+    "channels": 2,
+    "bitrate_kbps": 687,
+    "duration": 28.4,
+    "lossless": true,
+    "peak_dbfs": -0.7,
+    "clip_ratio": 0,
+    "bandwidth_hz": 22050,
+    "lufs": -15.2,
+    "stereo_r": 0.676,
+    "dc_dbfs": -69.7,
+    "dropout_s": 0,
+    "lead_sil_s": 0,
+    "tail_sil_s": 0,
+    "r_sub_db": 7.3,
+    "sub_sd_db": 15.3,
+    "handling_spike_db": 18.7,
+    "handling_events": 11,
+    "handling_t": [
+     7.3,
+     7.5,
+     10.8,
+     10.9,
+     11.1,
+     11.3,
+     11.7,
+     13.5,
+     13.9,
+     14.3,
+     14.5
+    ],
+    "hum_f0": 50,
+    "hum_db": 3.4,
+    "hum_harm_db": 3.5,
+    "rt60_s": null,
+    "lib_tag": "",
+    "tags_text": "{}"
+   },
+   "grade": "A",
+   "screen": {
+    "frames": 59,
+    "own_share": 0,
+    "speech": 0,
+    "music": 0.864,
+    "speech_t": []
+   },
+   "review": "review/cups/ia-Tristan_Laurillard_014.ogg",
+   "excluded": [
+    "인터넷 아카이브 — 올린 사람의 라이선스 선언만 있고 보증 없음 · 사람이 녹음 권리를 확인하기 전엔 보류(지피티 12-04)",
+    "너무 짧음 28.4초(45초 미만 — 반복이 들림)",
+    "바람 마이크 잡음(초저역 비 7.3 dB · 흔들림 15.3 dB)",
+    "음악 0.86",
+    "그 종류 같지 않음(창 중 0 %)"
+   ],
+   "meta": {
+    "inout": {
+     "v": "unknown",
+     "src": "제목 · 설명에 실내외 낱말 없음"
+    },
+    "distance": {
+     "v": "near",
+     "src": "guess"
+    },
+    "scale": {
+     "v": "unknown",
+     "src": "제목 · 설명에 규모 낱말 없음"
+    },
+    "density": {
+     "v": "unknown",
+     "src": "제목 · 설명에 밀도 낱말 없음"
+    }
+   },
+   "carried_from": "2026-12-04"
+  }
+ ],
+ "carried": 0
+}
