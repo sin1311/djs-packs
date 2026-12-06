@@ -13,7 +13,8 @@ for (const r of j.recs) {
   if (r.kind !== 'thunder' || !(r.measure && r.measure.crack) || RU.exclude(r, { role: 'crack' }).length) continue
   const c = r.measure.crack, item = { id: r.id, title: r.title, creator: RU.creatorOf(r), license: r.license, license_url: r.license_url, landing: r.landing, url: r.url, sha256: r.download.sha256, crack: c }
   try {
-    const res = await fetch(r.url, { headers: { 'User-Agent': UA } }); if (!res.ok) throw new Error('HTTP ' + res.status)
+    let res; for (let k = 0; k < 5; k++) { await new Promise((ok) => setTimeout(ok, k ? 30000 * k : 3000)); res = await fetch(r.url, { headers: { 'User-Agent': UA } }); if (res.ok || !/^(429|5\d\d)$/.test(String(res.status))) break } /* 위키미디어 429 — 쉬었다 다시 */
+    if (!res.ok) throw new Error('HTTP ' + res.status)
     const b = Buffer.from(await res.arrayBuffer()), h = createHash('sha256').update(b).digest('hex'); item.same_file = h === r.download.sha256
     const src = join(OUT, 'src.bin'); writeFileSync(src, b)
     const t0 = Math.max(0, c.t - 1), f = join(OUT, r.id + '.crack.flac')
