@@ -5,6 +5,7 @@
 
 export const KINDS = ['waves', 'rain', 'wind', 'city', 'birds', 'stream', 'fire', 'thunder', 'insects', 'typing', 'paper', 'cups']
 export const NEAR = ['typing', 'paper', 'cups'] /* 가까운 소리(모노 괜찮음 · 잔향 문턱은 더 엄격한 0.45초 — 12-04 사용자: 길이 등 다른 기준은 모든 종류 같게) */
+export const PHASE_R = -0.2 /* 12-06 위상 반전 문턱: 전엔 r < 0 이면 뺐는데 r ≈ 0 은 넓은 스테레오(ORTF · AB — 좌우가 서로 독립)의 자연스러운 값이라 빅사운드뱅크 파도 2개(r −0.005 · −0.018)가 잘못 빠짐 · 모노로 합쳐 사라지는 진짜 반전은 r 이 크게 음수 */
 export const SUB_LOOSE = ['waves', 'thunder'] /* 초저역이 소리 자체인 종류 — 바람 마이크 문턱만 18 dB(두 외부 답 모두 종류별 문턱 권고 · 12 dB 면 진짜 천둥 · 파도가 다 빠짐) · 손 잡음 검사는 다른 종류와 같게(저역만 튀고 고역은 그대로인 것만 잡아 천둥 · 파도 부서짐은 안 걸림) */
 export const UNHEARD = ['stream', 'thunder', 'typing', 'paper'] /* 귀 비교 6 에 안 넣은 종류 — 자동은 그대로지만 재료 기준은 똑같이 엄격(12-04 사용자 · 예외 없음 · 시험) */
 
@@ -84,7 +85,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
     if (m.clip_ratio > 0.001) why.push(`클리핑 ${(m.clip_ratio * 100).toFixed(2)} %`)
     if (m.bandwidth_hz < 16000) why.push(`대역 좁음 ${m.bandwidth_hz} Hz(16 kHz 미만 — 손실 원본 · 낮은 표본률)`)
     if (m.lufs < -60) why.push('거의 무음')
-    if (m.stereo_r != null && m.stereo_r < 0) why.push(`좌우 위상 반전 r ${m.stereo_r}(모노로 합치면 사라짐)`)
+    if (m.stereo_r != null && m.stereo_r < PHASE_R) why.push(`좌우 위상 반전 r ${m.stereo_r}(모노로 합치면 사라짐)`)
     if (m.dropout_s >= 2) why.push(`중간 끊김 ${m.dropout_s}초`)
     const subLim = SUB_LOOSE.includes(rec.kind) ? 18 : 12
     if (m.r_sub_db != null && (m.r_sub_db > subLim || (!SUB_LOOSE.includes(rec.kind) && m.r_sub_db > 6 && m.sub_sd_db > 6))) why.push(`바람 마이크 잡음(초저역 비 ${m.r_sub_db} dB · 흔들림 ${m.sub_sd_db} dB)`)
