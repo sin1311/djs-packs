@@ -1,7 +1,7 @@
 {
  "format": "djs-amb/2",
  "made": "2026-12-06",
- "ledger": "eee5358343adfc56e2fe43bf63c94b54c1e35b95",
+ "ledger": "a9a84d734b64935804baf2a134e906005188b685",
  "rules": "djs-packs scripts/amb-pack.mjs · amb-packlib.mjs(시험 amb-packlib.test.mjs)",
  "note": "장면 소리 팩 v3 — 장부(amb-v3-ledger)에서 통과한 원본만 · 원본에서 한 번만 인코딩(손실 원본 B 는 한 번 더 손실) · 출처마다 권리 근거가 다름(credits.json · licenses/) · 학습 금지 표시(no_training)가 있는 원본은 어떤 모델 학습에도 쓰지 않음",
  "sr": 48000,
@@ -2185,32 +2185,242 @@
   },
   "stream": {
    "file": "stream.ogg",
-   "sha256": "6dc785f23885f1bedb2e94b8329be2b584983e3c1f184c6880468c621e951c80",
-   "bytes": 1027978,
+   "sha256": "d389af7e47c89bd0196268942f03b443af4b2670f146db3d0ba2eea3bcc4ea49",
+   "bytes": 950851,
    "kbps": 64,
    "file_hq": "stream.hq.ogg",
-   "sha256_hq": "47b6f02e36e0e72a8a8f7b2708db0d70165b6d34beb2639c297d5bb1d28c30d6",
-   "bytes_hq": 2796006,
-   "kbps_hq": 160,
+   "sha256_hq": "d389af7e47c89bd0196268942f03b443af4b2670f146db3d0ba2eea3bcc4ea49",
+   "bytes_hq": 950851,
+   "kbps_hq": 64,
    "channels": 2,
    "near": false,
-   "sec": 176,
+   "sec": 160,
    "lufs": -26,
-   "tp_db": -8.1,
-   "play_gain_db": 7.41,
+   "tp_db": -11.6,
+   "play_gain_db": 10.75,
    "target_db": -19.7,
    "seg_len": 16,
    "segments": [
     {
      "t0": 0,
      "len": 16,
+     "src": "bsb-2754",
+     "at_s": 40,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -30.99,
+       "peak_db": -17.8,
+       "centroid_hz": 3139,
+       "b3_db": [
+        -22.51,
+        -1.05,
+        -6.79
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -31.55,
+       "peak_db": -18.2,
+       "centroid_hz": 3362,
+       "b3_db": [
+        -23.38,
+        -1.19,
+        -6.29
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 16,
+     "len": 16,
+     "src": "bsb-2754",
+     "at_s": 96,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -31.16,
+       "peak_db": -17.76,
+       "centroid_hz": 3225,
+       "b3_db": [
+        -21.57,
+        -1.15,
+        -6.46
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -31.47,
+       "peak_db": -18.3,
+       "centroid_hz": 3282,
+       "b3_db": [
+        -23.95,
+        -1.14,
+        -6.44
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 32,
+     "len": 16,
+     "src": "bsb-2754",
+     "at_s": 208,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -31.22,
+       "peak_db": -17.91,
+       "centroid_hz": 3246,
+       "b3_db": [
+        -22.3,
+        -1.1,
+        -6.6
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -31.35,
+       "peak_db": -16.46,
+       "centroid_hz": 3302,
+       "b3_db": [
+        -22.39,
+        -1.15,
+        -6.45
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 48,
+     "len": 16,
+     "src": "bsb-2755",
+     "at_s": 112,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -30.66,
+       "peak_db": -17.1,
+       "centroid_hz": 3087,
+       "b3_db": [
+        -23.46,
+        -1.08,
+        -6.68
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -30.82,
+       "peak_db": -17.94,
+       "centroid_hz": 3059,
+       "b3_db": [
+        -24.42,
+        -1.08,
+        -6.64
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 64,
+     "len": 16,
+     "src": "bsb-2755",
+     "at_s": 136,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -30.52,
+       "peak_db": -18.14,
+       "centroid_hz": 2929,
+       "b3_db": [
+        -24.62,
+        -1,
+        -6.93
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -30.78,
+       "peak_db": -17.77,
+       "centroid_hz": 3183,
+       "b3_db": [
+        -23.66,
+        -1.08,
+        -6.65
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 80,
+     "len": 16,
+     "src": "bsb-2755",
+     "at_s": 248,
+     "own": 1,
+     "state": {
+      "s": {
+       "rms_db": -30.96,
+       "peak_db": -18.56,
+       "centroid_hz": 2999,
+       "b3_db": [
+        -23.7,
+        -1.05,
+        -6.78
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      },
+      "e": {
+       "rms_db": -30.67,
+       "peak_db": -17.52,
+       "centroid_hz": 2929,
+       "b3_db": [
+        -25.3,
+        -1.02,
+        -6.85
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 96,
+     "len": 16,
      "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101",
      "at_s": 16,
      "own": 0.606,
      "state": {
       "s": {
-       "rms_db": -26.68,
-       "peak_db": -14.09,
+       "rms_db": -43.08,
+       "peak_db": -30.49,
        "centroid_hz": 223,
        "b3_db": [
         -0.73,
@@ -2219,11 +2429,11 @@
        ],
        "lr_corr": 0.962,
        "bal_db": -0.45,
-       "events_per_s": 8
+       "events_per_s": 10
       },
       "e": {
-       "rms_db": -27.48,
-       "peak_db": -15.98,
+       "rms_db": -43.88,
+       "peak_db": -32.38,
        "centroid_hz": 199,
        "b3_db": [
         -0.71,
@@ -2237,120 +2447,15 @@
      }
     },
     {
-     "t0": 16,
-     "len": 16,
-     "src": "wm-38317953",
-     "at_s": 192,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -53.3,
-       "peak_db": -35.73,
-       "centroid_hz": 2642,
-       "b3_db": [
-        -11.49,
-        -1.18,
-        -7.75
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 2
-      },
-      "e": {
-       "rms_db": -52.28,
-       "peak_db": -35.08,
-       "centroid_hz": 1982,
-       "b3_db": [
-        -10.98,
-        -0.92,
-        -9.53
-       ],
-       "lr_corr": 0.997,
-       "bal_db": 0.03,
-       "events_per_s": 2
-      }
-     }
-    },
-    {
-     "t0": 32,
-     "len": 16,
-     "src": "wm-38317953",
-     "at_s": 224,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -50.73,
-       "peak_db": -32.4,
-       "centroid_hz": 1957,
-       "b3_db": [
-        -14.54,
-        -0.54,
-        -10.86
-       ],
-       "lr_corr": 0.998,
-       "bal_db": 0.04,
-       "events_per_s": 4
-      },
-      "e": {
-       "rms_db": -52.88,
-       "peak_db": -33.9,
-       "centroid_hz": 2321,
-       "b3_db": [
-        -10.9,
-        -1.02,
-        -8.93
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 2
-      }
-     }
-    },
-    {
-     "t0": 48,
-     "len": 16,
-     "src": "wm-38317953",
-     "at_s": 312,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -52.86,
-       "peak_db": -35.42,
-       "centroid_hz": 2280,
-       "b3_db": [
-        -10.44,
-        -1.1,
-        -8.77
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 6
-      },
-      "e": {
-       "rms_db": -53.2,
-       "peak_db": -36,
-       "centroid_hz": 2385,
-       "b3_db": [
-        -8.77,
-        -1.5,
-        -7.97
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 2
-      }
-     }
-    },
-    {
-     "t0": 64,
+     "t0": 112,
      "len": 16,
      "src": "wm-38317953",
      "at_s": 336,
      "own": 1,
      "state": {
       "s": {
-       "rms_db": -53.69,
-       "peak_db": -37.83,
+       "rms_db": -70.09,
+       "peak_db": -54.23,
        "centroid_hz": 2544,
        "b3_db": [
         -9.54,
@@ -2362,118 +2467,13 @@
        "events_per_s": 2
       },
       "e": {
-       "rms_db": -52.29,
-       "peak_db": -37.31,
+       "rms_db": -68.69,
+       "peak_db": -53.71,
        "centroid_hz": 2093,
        "b3_db": [
         -8.07,
         -1.39,
         -9.29
-       ],
-       "lr_corr": 0.997,
-       "bal_db": 0.04,
-       "events_per_s": 4
-      }
-     }
-    },
-    {
-     "t0": 80,
-     "len": 16,
-     "src": "wm-38317953",
-     "at_s": 376,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -53.64,
-       "peak_db": -39.98,
-       "centroid_hz": 2332,
-       "b3_db": [
-        -10.18,
-        -1.2,
-        -8.36
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 4
-      },
-      "e": {
-       "rms_db": -52.7,
-       "peak_db": -35.22,
-       "centroid_hz": 2539,
-       "b3_db": [
-        -10.81,
-        -1.12,
-        -8.43
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 4
-      }
-     }
-    },
-    {
-     "t0": 96,
-     "len": 16,
-     "src": "wm-38317953",
-     "at_s": 424,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -52.42,
-       "peak_db": -29.69,
-       "centroid_hz": 2164,
-       "b3_db": [
-        -12.12,
-        -0.9,
-        -8.98
-       ],
-       "lr_corr": 0.997,
-       "bal_db": 0.04,
-       "events_per_s": 6
-      },
-      "e": {
-       "rms_db": -52.76,
-       "peak_db": -32.78,
-       "centroid_hz": 2334,
-       "b3_db": [
-        -11.33,
-        -1,
-        -8.8
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.03,
-       "events_per_s": 4
-      }
-     }
-    },
-    {
-     "t0": 112,
-     "len": 16,
-     "src": "wm-38317953",
-     "at_s": 480,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -53.01,
-       "peak_db": -35.76,
-       "centroid_hz": 2185,
-       "b3_db": [
-        -8.36,
-        -1.31,
-        -9.43
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.04,
-       "events_per_s": 4
-      },
-      "e": {
-       "rms_db": -51.28,
-       "peak_db": -33.3,
-       "centroid_hz": 1976,
-       "b3_db": [
-        -10.89,
-        -0.85,
-        -10.17
        ],
        "lr_corr": 0.997,
        "bal_db": 0.04,
@@ -2489,8 +2489,8 @@
      "own": 1,
      "state": {
       "s": {
-       "rms_db": -53.27,
-       "peak_db": -35.27,
+       "rms_db": -69.67,
+       "peak_db": -51.67,
        "centroid_hz": 2560,
        "b3_db": [
         -10.79,
@@ -2502,8 +2502,8 @@
        "events_per_s": 4
       },
       "e": {
-       "rms_db": -52.71,
-       "peak_db": -37.9,
+       "rms_db": -69.11,
+       "peak_db": -54.3,
        "centroid_hz": 2090,
        "b3_db": [
         -6.29,
@@ -2520,47 +2520,12 @@
      "t0": 144,
      "len": 16,
      "src": "wm-38317953",
-     "at_s": 544,
-     "own": 1,
-     "state": {
-      "s": {
-       "rms_db": -52.51,
-       "peak_db": -35.5,
-       "centroid_hz": 1959,
-       "b3_db": [
-        -9.98,
-        -1.02,
-        -9.63
-       ],
-       "lr_corr": 0.997,
-       "bal_db": 0.03,
-       "events_per_s": 6
-      },
-      "e": {
-       "rms_db": -53.21,
-       "peak_db": -38.14,
-       "centroid_hz": 2360,
-       "b3_db": [
-        -9.71,
-        -1.21,
-        -8.65
-       ],
-       "lr_corr": 0.996,
-       "bal_db": 0.03,
-       "events_per_s": 4
-      }
-     }
-    },
-    {
-     "t0": 160,
-     "len": 16,
-     "src": "wm-38317953",
      "at_s": 576,
      "own": 1,
      "state": {
       "s": {
-       "rms_db": -53.53,
-       "peak_db": -35.79,
+       "rms_db": -69.93,
+       "peak_db": -52.19,
        "centroid_hz": 2383,
        "b3_db": [
         -7.94,
@@ -2572,8 +2537,8 @@
        "events_per_s": 2
       },
       "e": {
-       "rms_db": -53.23,
-       "peak_db": -35.4,
+       "rms_db": -69.63,
+       "peak_db": -51.8,
        "centroid_hz": 2578,
        "b3_db": [
         -11.24,
@@ -2591,203 +2556,137 @@
     "0": [
      [
       2,
-      17.358
+      0.835
      ],
      [
-      7,
-      17.972
+      1,
+      0.918
      ]
     ],
     "1": [
      [
-      4,
-      1.447
+      2,
+      0.769
      ],
      [
-      2,
-      1.498
+      0,
+      0.945
      ]
     ],
     "2": [
      [
       1,
-      0.674
+      0.701
      ],
      [
-      4,
-      0.728
-     ],
-     [
-      3,
-      1.116
+      0,
+      0.813
      ]
     ],
     "3": [
      [
+      5,
+      0.178
+     ],
+     [
       4,
-      0.46
+      0.773
+     ],
+     [
+      0,
+      0.805
+     ],
+     [
+      2,
+      0.986
      ],
      [
       1,
-      0.6
+      1.024
      ]
     ],
     "4": [
      [
+      5,
+      0.248
+     ],
+     [
       3,
-      1.204
+      0.648
+     ],
+     [
+      0,
+      0.72
      ],
      [
       2,
-      1.457
+      0.822
+     ],
+     [
+      1,
+      0.86
      ]
     ],
     "5": [
      [
-      8,
-      0.239
-     ],
-     [
-      7,
-      0.84
+      4,
+      0.615
      ],
      [
       3,
-      0.924
+      0.827
+     ],
+     [
+      0,
+      1.046
+     ],
+     [
+      2,
+      1.257
      ],
      [
       1,
-      0.933
-     ],
-     [
-      4,
-      0.972
-     ],
-     [
-      6,
-      1.23
-     ],
-     [
-      10,
-      1.289
-     ],
-     [
-      9,
-      1.494
+      1.295
      ]
     ],
     "6": [
      [
-      5,
-      0.448
-     ],
-     [
-      8,
-      0.549
-     ],
-     [
-      7,
-      0.603
-     ],
-     [
-      3,
-      0.689
-     ],
-     [
       1,
-      1.157
+      16.682
      ],
      [
-      10,
-      1.233
-     ],
-     [
-      9,
-      1.274
-     ],
-     [
-      4,
-      1.275
+      0,
+      16.719
      ]
     ],
     "7": [
      [
-      2,
-      0.601
+      8,
+      1.247
      ],
      [
       9,
-      1.073
-     ],
-     [
-      6,
-      1.348
+      1.44
      ]
     ],
     "8": [
      [
-      10,
+      9,
       1.416
      ],
      [
       7,
-      1.477
+      1.788
      ]
     ],
     "9": [
      [
-      5,
-      0.245
-     ],
-     [
-      8,
-      0.39
-     ],
-     [
       7,
-      0.478
-     ],
-     [
-      3,
-      0.799
-     ],
-     [
-      10,
-      0.886
-     ],
-     [
-      4,
-      0.928
-     ],
-     [
-      1,
-      1.085
-     ],
-     [
-      6,
-      1.273
-     ]
-    ],
-    "10": [
-     [
-      1,
-      0.163
-     ],
-     [
-      4,
       0.355
      ],
      [
       8,
       0.581
-     ],
-     [
-      5,
-      1.03
-     ],
-     [
-      7,
-      1.405
      ]
     ]
    },
@@ -2796,73 +2695,79 @@
      "t0": 0.2,
      "len": 2.6,
      "seg": 0,
-     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+     "src": "bsb-2754"
     },
     {
      "t0": 2.8,
      "len": 2.6,
      "seg": 0,
-     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
+     "src": "bsb-2754"
     },
     {
      "t0": 16.2,
      "len": 2.6,
      "seg": 1,
-     "src": "wm-38317953"
+     "src": "bsb-2754"
     },
     {
      "t0": 18.8,
      "len": 2.6,
      "seg": 1,
-     "src": "wm-38317953"
+     "src": "bsb-2754"
     },
     {
      "t0": 32.2,
      "len": 2.6,
      "seg": 2,
-     "src": "wm-38317953"
+     "src": "bsb-2754"
     },
     {
      "t0": 34.8,
      "len": 2.6,
      "seg": 2,
-     "src": "wm-38317953"
+     "src": "bsb-2754"
     },
     {
      "t0": 48.2,
      "len": 2.6,
      "seg": 3,
-     "src": "wm-38317953"
+     "src": "bsb-2755"
     },
     {
      "t0": 50.8,
      "len": 2.6,
      "seg": 3,
-     "src": "wm-38317953"
+     "src": "bsb-2755"
     },
     {
      "t0": 64.2,
      "len": 2.6,
      "seg": 4,
-     "src": "wm-38317953"
+     "src": "bsb-2755"
     },
     {
      "t0": 66.8,
      "len": 2.6,
      "seg": 4,
-     "src": "wm-38317953"
+     "src": "bsb-2755"
     },
     {
      "t0": 80.2,
      "len": 2.6,
      "seg": 5,
-     "src": "wm-38317953"
+     "src": "bsb-2755"
+    },
+    {
+     "t0": 82.8,
+     "len": 2.6,
+     "seg": 5,
+     "src": "bsb-2755"
     },
     {
      "t0": 96.2,
      "len": 2.6,
      "seg": 6,
-     "src": "wm-38317953"
+     "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101"
     },
     {
      "t0": 112.2,
@@ -2881,44 +2786,83 @@
      "len": 2.6,
      "seg": 9,
      "src": "wm-38317953"
-    },
-    {
-     "t0": 160.2,
-     "len": 2.6,
-     "seg": 10,
-     "src": "wm-38317953"
     }
    ],
    "play": {
     "file": "stream.play.ogg",
-    "sha256": "bd2095cb4ca7430796ac976d7904321fda6e6004fd5bc36caad115b005c0c1a4",
-    "bytes": 380323,
+    "sha256": "906a0ffa5a911186980fb4c8489219dbce44dca19281dc1fbcd71bc9e2f295d5",
+    "bytes": 288665,
     "kbps": 64,
-    "sec": 64,
+    "sec": 48,
     "segs": [
      {
-      "i": 1,
+      "i": 0,
       "t0": 0,
       "len": 16
      },
      {
-      "i": 2,
+      "i": 1,
       "t0": 16,
       "len": 16
      },
      {
-      "i": 3,
+      "i": 2,
       "t0": 32,
-      "len": 16
-     },
-     {
-      "i": 4,
-      "t0": 48,
       "len": 16
      }
     ]
    },
    "sources": [
+    {
+     "id": "bsb-2754",
+     "title": "Mountain stream",
+     "creator": "Joseph SARDIN",
+     "landing": "https://bigsoundbank.com/mountain-stream-1-s2754.html",
+     "provider": "bigsoundbank",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "78b3987f950a844bf6f5c723669861d1cb7f4df09f379ba944655f95aeaaff07",
+     "grade": "A",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -3.9,
+     "lossy_orig": false,
+     "no_training": true,
+     "human_check": {
+      "rights_ok": true,
+      "at": "2026-12-06"
+     },
+     "page_copy": "pages/bsb-2754.html.gz"
+    },
+    {
+     "id": "bsb-2755",
+     "title": "Mountain stream",
+     "creator": "Joseph SARDIN",
+     "landing": "https://bigsoundbank.com/mountain-stream-2-s2755.html",
+     "provider": "bigsoundbank",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "fc420e27c48c3b6ab747d8fd7d08709c84c020f96322158736dac5a82d3f6360",
+     "grade": "A",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -6.6,
+     "lossy_orig": false,
+     "no_training": true,
+     "human_check": {
+      "rights_ok": true,
+      "at": "2026-12-06"
+     },
+     "page_copy": "pages/bsb-2755.html.gz"
+    },
     {
      "id": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101",
      "title": "Soundscape - Geyser Hill — Water outflow on Geyser Hill trickles as it passes underneath the boardwalk. Binaural recording, best heard through headphones.",
@@ -3184,6 +3128,642 @@
      "lossy_orig": true,
      "no_training": false,
      "page_copy": "pages/nps-yell-YELLMapleFire20160814T04ms3.html.gz"
+    }
+   ]
+  },
+  "thunder": {
+   "file": "thunder.ogg",
+   "sha256": "32f3e8c31a1e8f91e3bf1c6dc6cc4ca709e3970b11643c3a19b3c4e037355671",
+   "bytes": 2824697,
+   "kbps": 160,
+   "file_hq": "thunder.hq.ogg",
+   "sha256_hq": "32f3e8c31a1e8f91e3bf1c6dc6cc4ca709e3970b11643c3a19b3c4e037355671",
+   "bytes_hq": 2824697,
+   "kbps_hq": 160,
+   "channels": 2,
+   "near": false,
+   "sec": 164.26,
+   "lufs": -26,
+   "tp_db": -4.9,
+   "play_gain_db": -0.44,
+   "target_db": -24,
+   "seg_len": 20,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 22.31,
+     "src": "bsb-2719",
+     "at_s": 98.88,
+     "own": 0.585,
+     "state": {
+      "s": {
+       "rms_db": -59.27,
+       "peak_db": -44.02,
+       "centroid_hz": 3020,
+       "b3_db": [
+        -13.65,
+        -1.49,
+        -6.08
+       ],
+       "lr_corr": 0.025,
+       "bal_db": -0.59,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -56.03,
+       "peak_db": -43.8,
+       "centroid_hz": 1686,
+       "b3_db": [
+        -3.34,
+        -3.97,
+        -8.7
+       ],
+       "lr_corr": 0.344,
+       "bal_db": -0.48,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 22.31,
+     "len": 19.55,
+     "src": "bsb-2719",
+     "at_s": 208.65,
+     "own": 0.512,
+     "state": {
+      "s": {
+       "rms_db": -60.05,
+       "peak_db": -46.79,
+       "centroid_hz": 3159,
+       "b3_db": [
+        -13.78,
+        -1.6,
+        -5.75
+       ],
+       "lr_corr": -0.005,
+       "bal_db": -0.48,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -57.27,
+       "peak_db": -44.51,
+       "centroid_hz": 1668,
+       "b3_db": [
+        -3.64,
+        -3.56,
+        -8.97
+       ],
+       "lr_corr": 0.273,
+       "bal_db": -0.62,
+       "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 41.86,
+     "len": 18.54,
+     "src": "bsb-2719",
+     "at_s": 251.83,
+     "own": 0.561,
+     "state": {
+      "s": {
+       "rms_db": -60.88,
+       "peak_db": -47.24,
+       "centroid_hz": 2949,
+       "b3_db": [
+        -12.71,
+        -1.45,
+        -6.37
+       ],
+       "lr_corr": 0.015,
+       "bal_db": -0.44,
+       "events_per_s": 2
+      },
+      "e": {
+       "rms_db": -55.16,
+       "peak_db": -42.21,
+       "centroid_hz": 610,
+       "b3_db": [
+        -1.25,
+        -6.67,
+        -14.52
+       ],
+       "lr_corr": 0.597,
+       "bal_db": -0.93,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 60.4,
+     "len": 18.96,
+     "src": "nps-nri-Thunder",
+     "at_s": 21.54,
+     "own": 0.561,
+     "state": {
+      "s": {
+       "rms_db": -27.55,
+       "peak_db": -16.09,
+       "centroid_hz": 104,
+       "b3_db": [
+        -0.23,
+        -12.89,
+        -31.75
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 10
+      },
+      "e": {
+       "rms_db": -40.26,
+       "peak_db": -30.02,
+       "centroid_hz": 199,
+       "b3_db": [
+        -0.29,
+        -12.8,
+        -19.49
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 79.36,
+     "len": 22.93,
+     "src": "nps-yell-Thunderandbirds140704",
+     "at_s": 149.02,
+     "own": 0.585,
+     "state": {
+      "s": {
+       "rms_db": -31.96,
+       "peak_db": -19.57,
+       "centroid_hz": 357,
+       "b3_db": [
+        -3.03,
+        -3.01,
+        -28.03
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -44.68,
+       "peak_db": -31.82,
+       "centroid_hz": 252,
+       "b3_db": [
+        -0.55,
+        -9.75,
+        -19.07
+       ],
+       "lr_corr": 1,
+       "bal_db": 0,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 102.29,
+     "len": 19.31,
+     "src": "wm-23995543",
+     "at_s": 101.49,
+     "own": 0.659,
+     "state": {
+      "s": {
+       "rms_db": -29.83,
+       "peak_db": -18.15,
+       "centroid_hz": 240,
+       "b3_db": [
+        -0.7,
+        -8.44,
+        -22.76
+       ],
+       "lr_corr": 0.697,
+       "bal_db": -1.35,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -34.38,
+       "peak_db": -22.83,
+       "centroid_hz": 761,
+       "b3_db": [
+        -1.61,
+        -5.81,
+        -13.25
+       ],
+       "lr_corr": 0.726,
+       "bal_db": -1.81,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 121.6,
+     "len": 18.82,
+     "src": "wm-23995597",
+     "at_s": 100.78,
+     "own": 0.732,
+     "state": {
+      "s": {
+       "rms_db": -41.41,
+       "peak_db": -29.27,
+       "centroid_hz": 721,
+       "b3_db": [
+        -1.46,
+        -6.11,
+        -13.95
+       ],
+       "lr_corr": 0.743,
+       "bal_db": -1.33,
+       "events_per_s": 4
+      },
+      "e": {
+       "rms_db": -27.83,
+       "peak_db": -14.3,
+       "centroid_hz": 217,
+       "b3_db": [
+        -0.82,
+        -7.7,
+        -26.84
+       ],
+       "lr_corr": 0.814,
+       "bal_db": -1.36,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 140.42,
+     "len": 23.84,
+     "src": "wm-23995644",
+     "at_s": 168,
+     "own": 0.951,
+     "state": {
+      "s": {
+       "rms_db": -28.2,
+       "peak_db": -15.89,
+       "centroid_hz": 189,
+       "b3_db": [
+        -0.94,
+        -7.11,
+        -30.6
+       ],
+       "lr_corr": 0.778,
+       "bal_db": -1.3,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -38.67,
+       "peak_db": -28.04,
+       "centroid_hz": 179,
+       "b3_db": [
+        -0.3,
+        -12.09,
+        -23.47
+       ],
+       "lr_corr": 0.831,
+       "bal_db": -1.18,
+       "events_per_s": 8
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      2,
+      5.086
+     ],
+     [
+      1,
+      5.162
+     ]
+    ],
+    "1": [
+     [
+      0,
+      4.632
+     ],
+     [
+      2,
+      5.071
+     ]
+    ],
+    "2": [
+     [
+      0,
+      10.407
+     ],
+     [
+      1,
+      10.923
+     ]
+    ],
+    "3": [
+     [
+      5,
+      5.741
+     ],
+     [
+      7,
+      6.5
+     ]
+    ],
+    "4": [
+     [
+      6,
+      6.379
+     ],
+     [
+      5,
+      7.075
+     ]
+    ],
+    "5": [
+     [
+      6,
+      3.289
+     ],
+     [
+      4,
+      6.721
+     ]
+    ],
+    "6": [
+     [
+      7,
+      2.484
+     ],
+     [
+      5,
+      3.105
+     ]
+    ],
+    "7": [
+     [
+      5,
+      4.51
+     ],
+     [
+      4,
+      6.816
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.755,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-2719"
+    },
+    {
+     "t0": 3.355,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-2719"
+    },
+    {
+     "t0": 22.985,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-2719"
+    },
+    {
+     "t0": 25.585,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-2719"
+    },
+    {
+     "t0": 42.03,
+     "len": 2.6,
+     "seg": 2,
+     "src": "bsb-2719"
+    },
+    {
+     "t0": 44.63,
+     "len": 2.6,
+     "seg": 2,
+     "src": "bsb-2719"
+    },
+    {
+     "t0": 60.78,
+     "len": 2.6,
+     "seg": 3,
+     "src": "nps-nri-Thunder"
+    },
+    {
+     "t0": 63.38,
+     "len": 2.6,
+     "seg": 3,
+     "src": "nps-nri-Thunder"
+    },
+    {
+     "t0": 80.425,
+     "len": 2.6,
+     "seg": 4,
+     "src": "nps-yell-Thunderandbirds140704"
+    },
+    {
+     "t0": 83.025,
+     "len": 2.6,
+     "seg": 4,
+     "src": "nps-yell-Thunderandbirds140704"
+    },
+    {
+     "t0": 102.845,
+     "len": 2.6,
+     "seg": 5,
+     "src": "wm-23995543"
+    },
+    {
+     "t0": 105.445,
+     "len": 2.6,
+     "seg": 5,
+     "src": "wm-23995543"
+    },
+    {
+     "t0": 121.91,
+     "len": 2.6,
+     "seg": 6,
+     "src": "wm-23995597"
+    },
+    {
+     "t0": 124.51,
+     "len": 2.6,
+     "seg": 6,
+     "src": "wm-23995597"
+    },
+    {
+     "t0": 140.64,
+     "len": 2.6,
+     "seg": 7,
+     "src": "wm-23995644"
+    },
+    {
+     "t0": 143.24,
+     "len": 2.6,
+     "seg": 7,
+     "src": "wm-23995644"
+    }
+   ],
+   "play": {
+    "file": "thunder.play.ogg",
+    "sha256": "984b597432b590de84267a3f443104b69b6869c5f32498c205e9a18aabe84bee",
+    "bytes": 1096728,
+    "kbps": 160,
+    "sec": 60.4,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 22.31
+     },
+     {
+      "i": 1,
+      "t0": 22.31,
+      "len": 19.55
+     },
+     {
+      "i": 2,
+      "t0": 41.86,
+      "len": 18.54
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "bsb-2719",
+     "title": "Rain and Thunder",
+     "creator": "Joseph SARDIN",
+     "landing": "https://bigsoundbank.com/storm-and-rain-4-s2719.html",
+     "provider": "bigsoundbank",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "4067dff3791e36b8711b44bded318895c4c122eec3d11a0ef21a672eede45675",
+     "grade": "A",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -15.1,
+     "lossy_orig": false,
+     "no_training": true,
+     "page_copy": "pages/bsb-2719.html.gz"
+    },
+    {
+     "id": "nps-nri-Thunder",
+     "title": "Thunder — Audio recording of thunder, NPS Natural Sounds and Night Skies Division.",
+     "creator": "NPS",
+     "landing": "https://www.nps.gov/subjects/sound/sounds-thunder.htm#nri-Thunder.mp3",
+     "provider": "nps_gov",
+     "license": "pd",
+     "license_version": "",
+     "basis": "us-gov-pd",
+     "license_url": "https://www.nps.gov/subjects/sound/gallery.htm",
+     "credit_required": false,
+     "credit_requested": "National Park Service",
+     "credit_text": "Thunder — Audio recording of thunder, NPS Natural Sounds and Night Skies Division. — National Park Service (NPS)",
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "54d6a7fc85b5c7b0c65dd36ff3c5f398d698c37e733bfc98a234a6724c2d0a49",
+     "grade": "B",
+     "channels_orig": 1,
+     "bits_orig": 24,
+     "peak_dbfs_orig": 0,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/nps-nri-Thunder.html.gz"
+    },
+    {
+     "id": "nps-yell-Thunderandbirds140704",
+     "title": "Thunder (and American robin) — A summer thunderstorm, accompanied by the calls of an American robin.",
+     "creator": "NPS/Jennifer Jerrett",
+     "landing": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-thunder.htm#yell-Thunderandbirds140704.mp3",
+     "provider": "nps_gov",
+     "license": "pd",
+     "license_version": "",
+     "basis": "us-gov-pd",
+     "license_url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+     "credit_required": false,
+     "credit_requested": "National Park Service",
+     "credit_text": "Thunder (and American robin) — A summer thunderstorm, accompanied by the calls of an American robin. — National Park Service (NPS/Jennifer Jerrett)",
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "e5d88deaa66591b41a7f0b7a0f6c84d0f688375227767db316906eff0b646032",
+     "grade": "B",
+     "channels_orig": 1,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -6.2,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/nps-yell-Thunderandbirds140704.html.gz"
+    },
+    {
+     "id": "wm-23995543",
+     "title": "Thunderstorm after hot summer day 17 minutes 02 of 04.ogg",
+     "creator": "stephan",
+     "landing": "https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "95048d5c2069324dc649b9bda89b2117706f561363bce62d8ce5d4f1efa05927",
+     "grade": "B",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -1.2,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23995543.html.gz"
+    },
+    {
+     "id": "wm-23995597",
+     "title": "Thunderstorm after hot summer day 17 minutes 03 of 04.ogg",
+     "creator": "stephan",
+     "landing": "https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_03_of_04.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "436c4000052b50af84c6ee5ac2c7a614ceaf6280f37da920ddc40df43c853a62",
+     "grade": "B",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -3.3,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23995597.html.gz"
+    },
+    {
+     "id": "wm-23995644",
+     "title": "Thunderstorm after hot summer day 17 minutes 04 of 04.ogg",
+     "creator": "stephan",
+     "landing": "https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_04_of_04.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "e633ce50ad243bfa5d23f7f0e5cfadd10c531990ab17159ccd21bfb8d3b9e704",
+     "grade": "B",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -1.2,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23995644.html.gz"
     }
    ]
   },
@@ -4369,6 +4949,620 @@
      "lossy_orig": true,
      "no_training": false,
      "page_copy": "pages/wm-23998943.html.gz"
+    }
+   ]
+  },
+  "paper": {
+   "file": "paper.ogg",
+   "sha256": "1b03fafbf8467302f449da6b3b330e015f182588349d8b084a0e9610b148128e",
+   "bytes": 258350,
+   "kbps": 32,
+   "file_hq": "paper.hq.ogg",
+   "sha256_hq": "846f1ba9996752a4dc18fe1e63ca0a790b8119a8e9887d89c4574cbb4434a82b",
+   "bytes_hq": 397054,
+   "kbps_hq": 48,
+   "channels": 1,
+   "near": true,
+   "sec": 65.27,
+   "lufs": -35.6,
+   "tp_db": -2,
+   "play_gain_db": 16.38,
+   "target_db": -16.9,
+   "seg_len": 12,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 10.73,
+     "src": "bsb-0669",
+     "at_s": 1.23,
+     "own": 0.667,
+     "state": {
+      "s": {
+       "rms_db": -51.12,
+       "peak_db": -30.15,
+       "centroid_hz": 1786,
+       "b3_db": [
+        -17.55,
+        -0.37,
+        -11.99
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -48.14,
+       "peak_db": -16.19,
+       "centroid_hz": 4655,
+       "b3_db": [
+        -21.59,
+        -2.34,
+        -3.88
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 10.73,
+     "len": 14.34,
+     "src": "bsb-0669",
+     "at_s": 28.96,
+     "own": 0.833,
+     "state": {
+      "s": {
+       "rms_db": -52.23,
+       "peak_db": -31.89,
+       "centroid_hz": 3449,
+       "b3_db": [
+        -16.06,
+        -1.86,
+        -4.9
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -59.89,
+       "peak_db": -30.54,
+       "centroid_hz": 2051,
+       "b3_db": [
+        -9.78,
+        -1.21,
+        -8.59
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 4
+      }
+     }
+    },
+    {
+     "t0": 25.07,
+     "len": 13.91,
+     "src": "bsb-0669",
+     "at_s": 59.51,
+     "own": 0.542,
+     "state": {
+      "s": {
+       "rms_db": -53.4,
+       "peak_db": -25.03,
+       "centroid_hz": 4054,
+       "b3_db": [
+        -19.93,
+        -1.39,
+        -5.8
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -50.61,
+       "peak_db": -29.71,
+       "centroid_hz": 3169,
+       "b3_db": [
+        -17.28,
+        -1.35,
+        -6.04
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 38.98,
+     "len": 14.41,
+     "src": "bsb-0669",
+     "at_s": 76.18,
+     "own": 0.833,
+     "state": {
+      "s": {
+       "rms_db": -47.23,
+       "peak_db": -27.68,
+       "centroid_hz": 3012,
+       "b3_db": [
+        -16.29,
+        -1.5,
+        -5.71
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -50.06,
+       "peak_db": -27.32,
+       "centroid_hz": 4219,
+       "b3_db": [
+        -19.66,
+        -2.31,
+        -3.96
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      }
+     }
+    },
+    {
+     "t0": 53.39,
+     "len": 11.88,
+     "src": "bsb-1251",
+     "at_s": 13.62,
+     "own": 0.625,
+     "state": {
+      "s": {
+       "rms_db": -60.2,
+       "peak_db": -25.55,
+       "centroid_hz": 2873,
+       "b3_db": [
+        -22.05,
+        -1.31,
+        -5.96
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -79.37,
+       "peak_db": -52.85,
+       "centroid_hz": 4199,
+       "b3_db": [
+        -8.3,
+        -3.06,
+        -4.46
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 0
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      2,
+      2.53
+     ],
+     [
+      3,
+      2.723
+     ]
+    ],
+    "1": [
+     [
+      0,
+      5.323
+     ],
+     [
+      2,
+      6.222
+     ]
+    ],
+    "2": [
+     [
+      1,
+      2.023
+     ],
+     [
+      3,
+      2.396
+     ]
+    ],
+    "3": [
+     [
+      2,
+      1.481
+     ],
+     [
+      1,
+      2.22
+     ]
+    ],
+    "4": [
+     [
+      1,
+      11.898
+     ],
+     [
+      2,
+      11.978
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.165,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 2.765,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 5.365,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 7.965,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 11.4,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 14,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 16.6,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 25.525,
+     "len": 2.6,
+     "seg": 2,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 28.125,
+     "len": 2.6,
+     "seg": 2,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 30.725,
+     "len": 2.6,
+     "seg": 2,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 39.685,
+     "len": 2.6,
+     "seg": 3,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 42.285,
+     "len": 2.6,
+     "seg": 3,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 44.885,
+     "len": 2.6,
+     "seg": 3,
+     "src": "bsb-0669"
+    },
+    {
+     "t0": 54.13,
+     "len": 2.6,
+     "seg": 4,
+     "src": "bsb-1251"
+    },
+    {
+     "t0": 56.73,
+     "len": 2.6,
+     "seg": 4,
+     "src": "bsb-1251"
+    },
+    {
+     "t0": 59.33,
+     "len": 2.6,
+     "seg": 4,
+     "src": "bsb-1251"
+    }
+   ],
+   "play": {
+    "file": "paper.play.ogg",
+    "sha256": "8cb2bfb9dc7503060ea2512d26bdea9082351f4e2189c5462daa050b5622a056",
+    "bytes": 213150,
+    "kbps": 32,
+    "sec": 53.39,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 10.73
+     },
+     {
+      "i": 1,
+      "t0": 10.73,
+      "len": 14.34
+     },
+     {
+      "i": 2,
+      "t0": 25.07,
+      "len": 13.91
+     },
+     {
+      "i": 3,
+      "t0": 38.98,
+      "len": 14.41
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "bsb-0669",
+     "title": "Newspaper page",
+     "creator": "Joseph SARDIN",
+     "landing": "https://bigsoundbank.com/newspaper-page-s0669.html",
+     "provider": "bigsoundbank",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "f74c6875d24a66da53582166c6436d9eff1d0ce4f6b23f576cd40b2181c553ab",
+     "grade": "A",
+     "channels_orig": 1,
+     "bits_orig": 16,
+     "peak_dbfs_orig": -0.3,
+     "lossy_orig": false,
+     "no_training": true,
+     "page_copy": "pages/bsb-0669.html.gz"
+    },
+    {
+     "id": "bsb-1251",
+     "title": "News Paper, Manipulations",
+     "creator": "Joseph SARDIN",
+     "landing": "https://bigsoundbank.com/news-paper-manipulations-s1251.html",
+     "provider": "bigsoundbank",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "73ab8e36bcdb256ab8781a8f163db26ff805a048278169ef3e46fea7512acac6",
+     "grade": "A",
+     "channels_orig": 1,
+     "bits_orig": 24,
+     "peak_dbfs_orig": 0,
+     "lossy_orig": false,
+     "no_training": true,
+     "page_copy": "pages/bsb-1251.html.gz"
+    }
+   ]
+  },
+  "cups": {
+   "file": "cups.ogg",
+   "sha256": "ddff14419d7bcd8d6b5a4f792202b19ccc28c02827bf89cec661b9e39918f47b",
+   "bytes": 134562,
+   "kbps": 48,
+   "file_hq": "cups.hq.ogg",
+   "sha256_hq": "7ddd9c1681a2b6456118ba0850411c1973bc476d1012d187dceaf035c611998c",
+   "bytes_hq": 179182,
+   "kbps_hq": 64,
+   "channels": 1,
+   "near": true,
+   "sec": 24.63,
+   "lufs": -30.5,
+   "tp_db": -2,
+   "play_gain_db": 6.88,
+   "target_db": -21.2,
+   "seg_len": 12,
+   "segments": [
+    {
+     "t0": 0,
+     "len": 14.59,
+     "src": "bsb-1193",
+     "at_s": 10.4,
+     "own": 0.667,
+     "state": {
+      "s": {
+       "rms_db": -38.52,
+       "peak_db": -15.09,
+       "centroid_hz": 5164,
+       "b3_db": [
+        -36.89,
+        -1.98,
+        -4.37
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 4
+      },
+      "e": {
+       "rms_db": -71.94,
+       "peak_db": -53.12,
+       "centroid_hz": 4992,
+       "b3_db": [
+        -14.91,
+        -1.76,
+        -5.21
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 14.59,
+     "len": 10.04,
+     "src": "bsb-1193",
+     "at_s": 43.2,
+     "own": 0.875,
+     "state": {
+      "s": {
+       "rms_db": -25.48,
+       "peak_db": -2.25,
+       "centroid_hz": 3303,
+       "b3_db": [
+        -34.84,
+        -0.58,
+        -9.02
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -34.52,
+       "peak_db": -11.22,
+       "centroid_hz": 3344,
+       "b3_db": [
+        -37.95,
+        -1.1,
+        -6.51
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 4
+      }
+     }
+    }
+   ],
+   "neighbors": {
+    "0": [
+     [
+      1,
+      19.755
+     ]
+    ],
+    "1": [
+     [
+      0,
+      2.927
+     ]
+    ]
+   },
+   "grains": [
+    {
+     "t0": 0.795,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 3.395,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 5.995,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 8.595,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 11.195,
+     "len": 2.6,
+     "seg": 0,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 15.71,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 18.31,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-1193"
+    },
+    {
+     "t0": 20.91,
+     "len": 2.6,
+     "seg": 1,
+     "src": "bsb-1193"
+    }
+   ],
+   "play": {
+    "file": "cups.play.ogg",
+    "sha256": "ddff14419d7bcd8d6b5a4f792202b19ccc28c02827bf89cec661b9e39918f47b",
+    "bytes": 134562,
+    "kbps": 48,
+    "sec": 24.63,
+    "segs": [
+     {
+      "i": 0,
+      "t0": 0,
+      "len": 14.59
+     },
+     {
+      "i": 1,
+      "t0": 14.59,
+      "len": 10.04
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "bsb-1193",
+     "title": "Cutlery, Manipulations on Plate",
+     "creator": "Joseph SARDIN",
+     "landing": "https://bigsoundbank.com/cutlery-manipulations-on-plate-s1193.html",
+     "provider": "bigsoundbank",
+     "license": "cc0",
+     "license_version": "1.0",
+     "basis": "cc0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "97f9d9d589467caf70a9b1ab049cad3199d2466efe9117eaac5ddcb3c1890f7a",
+     "grade": "A",
+     "channels_orig": 1,
+     "bits_orig": 16,
+     "peak_dbfs_orig": 0,
+     "lossy_orig": false,
+     "no_training": true,
+     "page_copy": "pages/bsb-1193.html.gz"
     }
    ]
   }
