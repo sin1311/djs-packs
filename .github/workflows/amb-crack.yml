@@ -1,6 +1,10 @@
 name: amb-crack
 # 12-06 천둥 균열 층 재료 잘라 보기 — 장부(amb-v3-ledger 의 thunder.json)에서 균열 재료 판정을 통과한 원본만 받아 4초씩 자름 → 릴리스 amb-crack
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      len: { description: '자를 길이(초 · 꼭대기 앞 1초부터)', required: false, default: '4' }
+      suf: { description: '파일 이름 꼬리(crack · roll)', required: false, default: 'crack' }
 permissions: { contents: write }
 jobs:
   cut:
@@ -15,9 +19,9 @@ jobs:
       - name: 규칙 시험
         run: node scripts/amb-rules.test.mjs
       - name: 자르기
-        run: git fetch -q --depth 1 origin amb-v3-ledger && git show FETCH_HEAD:thunder.json > thunder.json && node scripts/amb-crack-cut.mjs thunder.json crack
+        run: git fetch -q --depth 1 origin amb-v3-ledger && git show FETCH_HEAD:thunder.json > thunder.json && CUT_LEN="${{ github.event.inputs.len || '4' }}" CUT_SUF="${{ github.event.inputs.suf || 'crack' }}" node scripts/amb-crack-cut.mjs thunder.json crack
       - name: 릴리스
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh release view amb-crack >/dev/null 2>&1 || gh release create amb-crack -t 'amb-crack — 천둥 균열 층 재료 후보(장부 균열 판정 통과 · 4초 조각)' -n '앱 저장소 docs/research/AMB_THUNDER_1206.md 2-2 · 원본 · 라이선스는 crack-cands.json'
-          gh release upload amb-crack crack/*.flac crack/crack-cands.json --clobber
+          gh release upload amb-crack crack/*.flac crack/*-cands.json --clobber
