@@ -14,11 +14,11 @@
  "kinds": {
   "waves": {
    "file": "waves.ogg",
-   "sha256": "752048c665f5a0d7ee2c4cbf556e78e4eae67788516fc33e494f8b982a199a91",
+   "sha256": "03ca8008159e46ef478c38a6390977ec9485e17b293156dfb5c7166d5131bff5",
    "bytes": 1294085,
    "kbps": 64,
    "file_hq": "waves.hq.ogg",
-   "sha256_hq": "26e69145fa90089bba3ef7a937063e79cef89e096787dfba2e1325b860560cc8",
+   "sha256_hq": "c5541cd00793cf339d2897add75f40ac0264d998d74b4ab769713ddb8fffd440",
    "bytes_hq": 3356027,
    "kbps_hq": 160,
    "channels": 2,
@@ -36,6 +36,8 @@
      "src": "bsb-1445",
      "at_s": 18.5,
      "own": 0.537,
+     "c": 1329,
+     "r": -20.49,
      "state": {
       "s": {
        "rms_db": -33.02,
@@ -71,6 +73,8 @@
      "src": "bsb-1445",
      "at_s": 68.68,
      "own": 0.634,
+     "c": 1385,
+     "r": -20.83,
      "state": {
       "s": {
        "rms_db": -35.64,
@@ -106,6 +110,8 @@
      "src": "bsb-1445",
      "at_s": 119.86,
      "own": 0.634,
+     "c": 1340,
+     "r": -20.36,
      "state": {
       "s": {
        "rms_db": -34.82,
@@ -141,6 +147,8 @@
      "src": "bsb-1445",
      "at_s": 178.72,
      "own": 0.512,
+     "c": 1446,
+     "r": -22.2,
      "state": {
       "s": {
        "rms_db": -37.65,
@@ -176,6 +184,8 @@
      "src": "bsb-1448",
      "at_s": 0.11,
      "own": 0.707,
+     "c": 1434,
+     "r": -22.44,
      "state": {
       "s": {
        "rms_db": -42.56,
@@ -211,6 +221,8 @@
      "src": "bsb-1448",
      "at_s": 38.02,
      "own": 0.683,
+     "c": 1316,
+     "r": -22.65,
      "state": {
       "s": {
        "rms_db": -37.03,
@@ -246,6 +258,8 @@
      "src": "bsb-1448",
      "at_s": 121.95,
      "own": 0.756,
+     "c": 1350,
+     "r": -22.44,
      "state": {
       "s": {
        "rms_db": -42.18,
@@ -281,6 +295,8 @@
      "src": "bsb-1448",
      "at_s": 190.1,
      "own": 0.659,
+     "c": 1421,
+     "r": -23.21,
      "state": {
       "s": {
        "rms_db": -42.47,
@@ -316,6 +332,8 @@
      "src": "bsb-1448",
      "at_s": 300.94,
      "own": 0.707,
+     "c": 1332,
+     "r": -22.55,
      "state": {
       "s": {
        "rms_db": -46.21,
@@ -538,7 +556,7 @@
    ],
    "play": {
     "file": "waves.play.ogg",
-    "sha256": "aeb355c195701c88004f35a2025e4464eae53b93f81724e36542423a2a8a8f0e",
+    "sha256": "0454ff9492b5ab5b43f8007b95931316b1abfe9e14568b76f9766ad7b60dcae5",
     "bytes": 531383,
     "kbps": 64,
     "sec": 75.53,
@@ -612,11 +630,11 @@
   },
   "rain": {
    "file": "rain.ogg",
-   "sha256": "013da338b5da70ff097fe7b36d298ad991aa31a544520fb6ddfea24b3ebeb512",
-   "bytes": 710296,
+   "sha256": "e73bdc74acaf458709cce4f259013dac8dd4e1507d9567c72dc5cb69d259e60f",
+   "bytes": 710297,
    "kbps": 128,
    "file_hq": "rain.hq.ogg",
-   "sha256_hq": "0500882ca2c2671379ca9f298997713e437db6cf336c8d1f2540526d84205a89",
+   "sha256_hq": "77afe16ff3b80e71f417c931f31a6d078537b41f4a57775cc215ab6579334dd3",
    "bytes_hq": 892064,
    "kbps_hq": 160,
    "channels": 2,
@@ -634,6 +652,8 @@
      "src": "bsb-1019",
      "at_s": 8,
      "own": 0.545,
+     "c": 2378,
+     "r": -31.63,
      "state": {
       "s": {
        "rms_db": -34.23,
@@ -669,6 +689,8 @@
      "src": "bsb-1019",
      "at_s": 48,
      "own": 0.667,
+     "c": 2121,
+     "r": -35.33,
      "state": {
       "s": {
        "rms_db": -31.43,
@@ -704,6 +726,8 @@
      "src": "bsb-1019",
      "at_s": 88,
      "own": 0.576,
+     "c": 2244,
+     "r": -36.62,
      "state": {
       "s": {
        "rms_db": -33.16,
@@ -866,8 +890,8 @@
    ],
    "play": {
     "file": "rain.play.ogg",
-    "sha256": "013da338b5da70ff097fe7b36d298ad991aa31a544520fb6ddfea24b3ebeb512",
-    "bytes": 710296,
+    "sha256": "e73bdc74acaf458709cce4f259013dac8dd4e1507d9567c72dc5cb69d259e60f",
+    "bytes": 710297,
     "kbps": 128,
     "sec": 48,
     "segs": [
@@ -914,11 +938,11 @@
   },
   "wind": {
    "file": "wind.ogg",
-   "sha256": "7e64497c1b3b0134692cd00d6af479b34f8139db3d437a683e408a26d63823a9",
+   "sha256": "ff98143a7873ae3bd2fb39e229e1248bf3e3d8fed465cb0579c14ae550fabe38",
    "bytes": 163229,
    "kbps": 96,
    "file_hq": "wind.hq.ogg",
-   "sha256_hq": "65e0ebc0221163f781469e1f962d9ea28416fb2800b999077c8c9d2606ae55a0",
+   "sha256_hq": "3ea67f4d81128068bbf11b6138d5989c6a0585b01baa7524293431164b918c86",
    "bytes_hq": 286789,
    "kbps_hq": 160,
    "channels": 2,
@@ -936,6 +960,8 @@
      "src": "bsb-0904",
      "at_s": 8,
      "own": 0.848,
+     "c": 2189,
+     "r": -39.04,
      "state": {
       "s": {
        "rms_db": -44.44,
@@ -1009,7 +1035,7 @@
    ],
    "play": {
     "file": "wind.play.ogg",
-    "sha256": "7e64497c1b3b0134692cd00d6af479b34f8139db3d437a683e408a26d63823a9",
+    "sha256": "ff98143a7873ae3bd2fb39e229e1248bf3e3d8fed465cb0579c14ae550fabe38",
     "bytes": 163229,
     "kbps": 96,
     "sec": 16,
@@ -1047,11 +1073,11 @@
   },
   "city": {
    "file": "city.ogg",
-   "sha256": "06f26a85676912bd62792009dfeeec5a45d8531557eff72c5f78c26ee167f353",
+   "sha256": "bef8cd11f78adc3f989d13b373be19128f3418b5a2ab0045e27c52b172324920",
    "bytes": 1870282,
    "kbps": 96,
    "file_hq": "city.hq.ogg",
-   "sha256_hq": "bc220902eb9573ea4be0207f39452682d4fa4098151245b9c3a9b7b88b0f6b8e",
+   "sha256_hq": "407de76efcf89385877ffc007b34ddf1bfb16b2d63749f44ef3ac3a756928a2b",
    "bytes_hq": 3182941,
    "kbps_hq": 160,
    "channels": 2,
@@ -1069,6 +1095,8 @@
      "src": "bsb-1438",
      "at_s": 64,
      "own": 1,
+     "c": 713,
+     "r": -27.83,
      "state": {
       "s": {
        "rms_db": -37.5,
@@ -1104,6 +1132,8 @@
      "src": "bsb-1438",
      "at_s": 88,
      "own": 0.97,
+     "c": 666,
+     "r": -26.97,
      "state": {
       "s": {
        "rms_db": -32.32,
@@ -1139,6 +1169,8 @@
      "src": "bsb-1438",
      "at_s": 112,
      "own": 1,
+     "c": 635,
+     "r": -26.57,
      "state": {
       "s": {
        "rms_db": -35.41,
@@ -1174,6 +1206,8 @@
      "src": "bsb-1438",
      "at_s": 160,
      "own": 1,
+     "c": 647,
+     "r": -24.3,
      "state": {
       "s": {
        "rms_db": -33.27,
@@ -1209,6 +1243,8 @@
      "src": "bsb-1438",
      "at_s": 192,
      "own": 1,
+     "c": 718,
+     "r": -26.53,
      "state": {
       "s": {
        "rms_db": -30.19,
@@ -1244,6 +1280,8 @@
      "src": "bsb-1438",
      "at_s": 224,
      "own": 0.97,
+     "c": 632,
+     "r": -26.59,
      "state": {
       "s": {
        "rms_db": -27.19,
@@ -1279,6 +1317,8 @@
      "src": "bsb-1438",
      "at_s": 264,
      "own": 1,
+     "c": 588,
+     "r": -26.45,
      "state": {
       "s": {
        "rms_db": -37.4,
@@ -1314,6 +1354,8 @@
      "src": "bsb-1438",
      "at_s": 296,
      "own": 0.97,
+     "c": 681,
+     "r": -24.89,
      "state": {
       "s": {
        "rms_db": -29.76,
@@ -1349,6 +1391,8 @@
      "src": "bsb-1438",
      "at_s": 320,
      "own": 0.97,
+     "c": 617,
+     "r": -27.22,
      "state": {
       "s": {
        "rms_db": -37.38,
@@ -1384,6 +1428,8 @@
      "src": "bsb-1438",
      "at_s": 344,
      "own": 1,
+     "c": 684,
+     "r": -26.88,
      "state": {
       "s": {
        "rms_db": -30.9,
@@ -1419,6 +1465,8 @@
      "src": "bsb-1438",
      "at_s": 384,
      "own": 1,
+     "c": 430,
+     "r": -25.44,
      "state": {
       "s": {
        "rms_db": -28.2,
@@ -1669,7 +1717,7 @@
    ],
    "play": {
     "file": "city.play.ogg",
-    "sha256": "321ea2b042a575d741f70d4dded4b8add559e2b053903df1e53d944b3b8894a6",
+    "sha256": "6613d43ee098bd559d4965d95c4a566b6d3847ce9660c9568af5f5e4bfa76c67",
     "bytes": 682217,
     "kbps": 96,
     "sec": 64,
@@ -1722,11 +1770,11 @@
   },
   "birds": {
    "file": "birds.ogg",
-   "sha256": "d783870abecfe7410f8d71533ede96a87836cbc9600d0b0ec914606306ade0f8",
-   "bytes": 1016728,
+   "sha256": "35025e729e77c803886aeb201dd44b82eafbe97e986b1609ef53505c0996622e",
+   "bytes": 1016730,
    "kbps": 64,
    "file_hq": "birds.hq.ogg",
-   "sha256_hq": "b5bbcd0390195344117d5c14f4713ce2fd558bcd521e11737f4c12fb976f1fff",
+   "sha256_hq": "c4ad5117d066dee0768257f61baad5cb91731e97071e98f5833aee788afec018",
    "bytes_hq": 1488857,
    "kbps_hq": 96,
    "channels": 2,
@@ -1744,6 +1792,8 @@
      "src": "bsb-1906",
      "at_s": 32,
      "own": 1,
+     "c": 4116,
+     "r": -26.91,
      "state": {
       "s": {
        "rms_db": -37.71,
@@ -1779,6 +1829,8 @@
      "src": "bsb-1906",
      "at_s": 64,
      "own": 1,
+     "c": 4209,
+     "r": -27.04,
      "state": {
       "s": {
        "rms_db": -38.48,
@@ -1814,6 +1866,8 @@
      "src": "bsb-1906",
      "at_s": 152,
      "own": 1,
+     "c": 4253,
+     "r": -27.07,
      "state": {
       "s": {
        "rms_db": -44.25,
@@ -1849,6 +1903,8 @@
      "src": "bsb-1859",
      "at_s": 16,
      "own": 0.848,
+     "c": 2389,
+     "r": -34.45,
      "state": {
       "s": {
        "rms_db": -55.61,
@@ -1884,6 +1940,8 @@
      "src": "bsb-1859",
      "at_s": 72,
      "own": 1,
+     "c": 2340,
+     "r": -33.25,
      "state": {
       "s": {
        "rms_db": -43.57,
@@ -1919,6 +1977,8 @@
      "src": "bsb-1859",
      "at_s": 104,
      "own": 1,
+     "c": 2888,
+     "r": -33.83,
      "state": {
       "s": {
        "rms_db": -34.27,
@@ -1954,6 +2014,8 @@
      "src": "nps-yell-YELLDawnChorus",
      "at_s": 40,
      "own": 0.939,
+     "c": 4609,
+     "r": -34.81,
      "state": {
       "s": {
        "rms_db": -52.99,
@@ -1989,6 +2051,8 @@
      "src": "ia-img-20200518-0500324",
      "at_s": 256,
      "own": 1,
+     "c": 2503,
+     "r": -32.64,
      "state": {
       "s": {
        "rms_db": -40.09,
@@ -2201,7 +2265,7 @@
    ],
    "play": {
     "file": "birds.play.ogg",
-    "sha256": "51868069cb688e5069fa3497c2534a572ca7154545489c4b1fae816aae74ff71",
+    "sha256": "bc9ef88bc1fd6b51a0274bd98fc4a3d5e4c17e3c7a91195ee31431c13c1839da",
     "bytes": 427821,
     "kbps": 64,
     "sec": 48,
@@ -2318,11 +2382,11 @@
   },
   "stream": {
    "file": "stream.ogg",
-   "sha256": "21bee1073788dfb8c9794aca7a47a2b51dcc636494066cb8857a64be9decdf1c",
+   "sha256": "d389af7e47c89bd0196268942f03b443af4b2670f146db3d0ba2eea3bcc4ea49",
    "bytes": 950851,
    "kbps": 64,
    "file_hq": "stream.hq.ogg",
-   "sha256_hq": "21bee1073788dfb8c9794aca7a47a2b51dcc636494066cb8857a64be9decdf1c",
+   "sha256_hq": "d389af7e47c89bd0196268942f03b443af4b2670f146db3d0ba2eea3bcc4ea49",
    "bytes_hq": 950851,
    "kbps_hq": 64,
    "channels": 2,
@@ -2340,6 +2404,8 @@
      "src": "bsb-2754",
      "at_s": 40,
      "own": 1,
+     "c": 3246,
+     "r": -25.01,
      "state": {
       "s": {
        "rms_db": -30.99,
@@ -2375,6 +2441,8 @@
      "src": "bsb-2754",
      "at_s": 96,
      "own": 1,
+     "c": 3255,
+     "r": -25.01,
      "state": {
       "s": {
        "rms_db": -31.16,
@@ -2410,6 +2478,8 @@
      "src": "bsb-2754",
      "at_s": 208,
      "own": 1,
+     "c": 3259,
+     "r": -25.01,
      "state": {
       "s": {
        "rms_db": -31.22,
@@ -2445,6 +2515,8 @@
      "src": "bsb-2755",
      "at_s": 112,
      "own": 1,
+     "c": 3025,
+     "r": -24.45,
      "state": {
       "s": {
        "rms_db": -30.66,
@@ -2480,6 +2552,8 @@
      "src": "bsb-2755",
      "at_s": 136,
      "own": 1,
+     "c": 3005,
+     "r": -24.45,
      "state": {
       "s": {
        "rms_db": -30.52,
@@ -2515,6 +2589,8 @@
      "src": "bsb-2755",
      "at_s": 248,
      "own": 1,
+     "c": 3039,
+     "r": -24.45,
      "state": {
       "s": {
        "rms_db": -30.96,
@@ -2550,6 +2626,8 @@
      "src": "nps-yell-030401GeyserHillStreamOffBoardwalkBackgroundGeyserRumblesAndWindBinaural0101",
      "at_s": 16,
      "own": 0.606,
+     "c": 220,
+     "r": -37.19,
      "state": {
       "s": {
        "rms_db": -43.08,
@@ -2585,6 +2663,8 @@
      "src": "wm-38317953",
      "at_s": 336,
      "own": 1,
+     "c": 2321,
+     "r": -63.15,
      "state": {
       "s": {
        "rms_db": -70.09,
@@ -2620,6 +2700,8 @@
      "src": "wm-38317953",
      "at_s": 520,
      "own": 1,
+     "c": 2313,
+     "r": -63.16,
      "state": {
       "s": {
        "rms_db": -69.67,
@@ -2655,6 +2737,8 @@
      "src": "wm-38317953",
      "at_s": 576,
      "own": 1,
+     "c": 2327,
+     "r": -63.16,
      "state": {
       "s": {
        "rms_db": -69.93,
@@ -2923,7 +3007,7 @@
    ],
    "play": {
     "file": "stream.play.ogg",
-    "sha256": "0f9d4220f183c00538a91d4adaedd2887c30a13aa297ee940b63fafdd7c0812a",
+    "sha256": "906a0ffa5a911186980fb4c8489219dbce44dca19281dc1fbcd71bc9e2f295d5",
     "bytes": 288665,
     "kbps": 64,
     "sec": 48,
@@ -3044,12 +3128,12 @@
   },
   "fire": {
    "file": "fire.ogg",
-   "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
-   "bytes": 516584,
+   "sha256": "59bba8c99ebc8a84786164f80ad3114e00f10a9f8a22f8efdfc5a35059d31c19",
+   "bytes": 516582,
    "kbps": 128,
    "file_hq": "fire.hq.ogg",
-   "sha256_hq": "351c08dae82c03f2207d677f639cdf1d3ac994e18d773d89a1bc383cbde11fb0",
-   "bytes_hq": 650407,
+   "sha256_hq": "4423086558cf934719f1754a0315229729e429f589f040cbc627c261f451ca81",
+   "bytes_hq": 650403,
    "kbps_hq": 160,
    "channels": 2,
    "near": false,
@@ -3066,6 +3150,8 @@
      "src": "nps-yell-YELLMapleFire20160814T04ms3",
      "at_s": 0,
      "own": 0.758,
+     "c": 285,
+     "r": -33.02,
      "state": {
       "s": {
        "rms_db": -52.09,
@@ -3101,6 +3187,8 @@
      "src": "nps-yell-YELLMapleFire20160814T04ms3",
      "at_s": 30.16,
      "own": 0.848,
+     "c": 352,
+     "r": -29.93,
      "state": {
       "s": {
        "rms_db": -24.28,
@@ -3221,8 +3309,8 @@
    ],
    "play": {
     "file": "fire.play.ogg",
-    "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
-    "bytes": 516584,
+    "sha256": "59bba8c99ebc8a84786164f80ad3114e00f10a9f8a22f8efdfc5a35059d31c19",
+    "bytes": 516582,
     "kbps": 128,
     "sec": 32.87,
     "segs": [
@@ -3266,19 +3354,19 @@
   },
   "thunder": {
    "file": "thunder.ogg",
-   "sha256": "701b6cb1a6afcb8f4fb2ec07dd35bb006eefe6f32d7cf0357ee3a824e96ddad3",
-   "bytes": 2824698,
+   "sha256": "5b0756829889b2bf520f4090f5918258adcf4f4d2bd52b7edcdb484262038a6e",
+   "bytes": 3053386,
    "kbps": 160,
    "file_hq": "thunder.hq.ogg",
-   "sha256_hq": "701b6cb1a6afcb8f4fb2ec07dd35bb006eefe6f32d7cf0357ee3a824e96ddad3",
-   "bytes_hq": 2824698,
+   "sha256_hq": "5b0756829889b2bf520f4090f5918258adcf4f4d2bd52b7edcdb484262038a6e",
+   "bytes_hq": 3053386,
    "kbps_hq": 160,
    "channels": 2,
    "near": false,
-   "sec": 164.26,
+   "sec": 176.44,
    "lufs": -26,
-   "tp_db": -4.9,
-   "play_gain_db": -0.44,
+   "tp_db": -6,
+   "play_gain_db": -0.25,
    "target_db": -24,
    "seg_len": 20,
    "segments": [
@@ -3288,10 +3376,12 @@
      "src": "bsb-2719",
      "at_s": 98.88,
      "own": 0.585,
+     "c": 474,
+     "r": -46.07,
      "state": {
       "s": {
-       "rms_db": -59.27,
-       "peak_db": -44.02,
+       "rms_db": -64.07,
+       "peak_db": -48.82,
        "centroid_hz": 3020,
        "b3_db": [
         -13.65,
@@ -3303,8 +3393,8 @@
        "events_per_s": 2
       },
       "e": {
-       "rms_db": -56.03,
-       "peak_db": -43.8,
+       "rms_db": -60.83,
+       "peak_db": -48.6,
        "centroid_hz": 1686,
        "b3_db": [
         -3.34,
@@ -3319,84 +3409,90 @@
     },
     {
      "t0": 22.31,
-     "len": 19.55,
+     "len": 22.68,
      "src": "bsb-2719",
-     "at_s": 208.65,
-     "own": 0.512,
+     "at_s": 318.91,
+     "own": 0.659,
+     "c": 307,
+     "r": -42.64,
      "state": {
       "s": {
-       "rms_db": -60.05,
-       "peak_db": -46.79,
-       "centroid_hz": 3159,
+       "rms_db": -65.31,
+       "peak_db": -51.7,
+       "centroid_hz": 3258,
        "b3_db": [
-        -13.78,
+        -14.16,
         -1.6,
-        -5.75
+        -5.69
        ],
-       "lr_corr": -0.005,
-       "bal_db": -0.48,
+       "lr_corr": 0.008,
+       "bal_db": -0.27,
        "events_per_s": 2
       },
       "e": {
-       "rms_db": -57.27,
-       "peak_db": -44.51,
-       "centroid_hz": 1668,
+       "rms_db": -61.41,
+       "peak_db": -49.52,
+       "centroid_hz": 853,
        "b3_db": [
-        -3.64,
-        -3.56,
-        -8.97
+        -2.31,
+        -4.43,
+        -12.89
        ],
-       "lr_corr": 0.273,
-       "bal_db": -0.62,
-       "events_per_s": 0
-      }
-     }
-    },
-    {
-     "t0": 41.86,
-     "len": 18.54,
-     "src": "bsb-2719",
-     "at_s": 251.83,
-     "own": 0.561,
-     "state": {
-      "s": {
-       "rms_db": -60.88,
-       "peak_db": -47.24,
-       "centroid_hz": 2949,
-       "b3_db": [
-        -12.71,
-        -1.45,
-        -6.37
-       ],
-       "lr_corr": 0.015,
-       "bal_db": -0.44,
-       "events_per_s": 2
-      },
-      "e": {
-       "rms_db": -55.16,
-       "peak_db": -42.21,
-       "centroid_hz": 610,
-       "b3_db": [
-        -1.25,
-        -6.67,
-        -14.52
-       ],
-       "lr_corr": 0.597,
-       "bal_db": -0.93,
+       "lr_corr": 0.449,
+       "bal_db": -0.58,
        "events_per_s": 6
       }
      }
     },
     {
-     "t0": 60.4,
+     "t0": 44.99,
+     "len": 20.7,
+     "src": "bsb-2719",
+     "at_s": 459.86,
+     "own": 0.561,
+     "c": 221,
+     "r": -36.8,
+     "state": {
+      "s": {
+       "rms_db": -39.57,
+       "peak_db": -25.93,
+       "centroid_hz": 217,
+       "b3_db": [
+        -0.89,
+        -7.35,
+        -29.47
+       ],
+       "lr_corr": 0.787,
+       "bal_db": -0.85,
+       "events_per_s": 8
+      },
+      "e": {
+       "rms_db": -61.15,
+       "peak_db": -48.51,
+       "centroid_hz": 1245,
+       "b3_db": [
+        -2.88,
+        -4,
+        -10.65
+       ],
+       "lr_corr": 0.358,
+       "bal_db": -0.72,
+       "events_per_s": 2
+      }
+     }
+    },
+    {
+     "t0": 65.69,
      "len": 18.96,
      "src": "nps-nri-Thunder",
      "at_s": 21.54,
      "own": 0.561,
+     "c": 117,
+     "r": -28.37,
      "state": {
       "s": {
-       "rms_db": -27.55,
-       "peak_db": -16.09,
+       "rms_db": -32.35,
+       "peak_db": -20.89,
        "centroid_hz": 104,
        "b3_db": [
         -0.23,
@@ -3408,8 +3504,8 @@
        "events_per_s": 10
       },
       "e": {
-       "rms_db": -40.26,
-       "peak_db": -30.02,
+       "rms_db": -45.06,
+       "peak_db": -34.82,
        "centroid_hz": 199,
        "b3_db": [
         -0.29,
@@ -3423,15 +3519,17 @@
      }
     },
     {
-     "t0": 79.36,
+     "t0": 84.65,
      "len": 22.93,
      "src": "nps-yell-Thunderandbirds140704",
      "at_s": 149.02,
      "own": 0.585,
+     "c": 190,
+     "r": -25.49,
      "state": {
       "s": {
-       "rms_db": -31.96,
-       "peak_db": -19.57,
+       "rms_db": -36.76,
+       "peak_db": -24.37,
        "centroid_hz": 357,
        "b3_db": [
         -3.03,
@@ -3443,8 +3541,8 @@
        "events_per_s": 6
       },
       "e": {
-       "rms_db": -44.68,
-       "peak_db": -31.82,
+       "rms_db": -49.48,
+       "peak_db": -36.62,
        "centroid_hz": 252,
        "b3_db": [
         -0.55,
@@ -3458,107 +3556,113 @@
      }
     },
     {
-     "t0": 102.29,
-     "len": 19.31,
+     "t0": 107.58,
+     "len": 22.13,
      "src": "wm-23995543",
-     "at_s": 101.49,
-     "own": 0.659,
+     "at_s": 218.21,
+     "own": 0.78,
+     "c": 271,
+     "r": -18.55,
      "state": {
       "s": {
-       "rms_db": -29.83,
-       "peak_db": -18.15,
-       "centroid_hz": 240,
+       "rms_db": -45.26,
+       "peak_db": -32.87,
+       "centroid_hz": 691,
        "b3_db": [
-        -0.7,
-        -8.44,
-        -22.76
+        -1.38,
+        -6.37,
+        -13.88
        ],
-       "lr_corr": 0.697,
-       "bal_db": -1.35,
-       "events_per_s": 8
-      },
-      "e": {
-       "rms_db": -34.38,
-       "peak_db": -22.83,
-       "centroid_hz": 761,
-       "b3_db": [
-        -1.61,
-        -5.81,
-        -13.25
-       ],
-       "lr_corr": 0.726,
-       "bal_db": -1.81,
-       "events_per_s": 2
-      }
-     }
-    },
-    {
-     "t0": 121.6,
-     "len": 18.82,
-     "src": "wm-23995597",
-     "at_s": 100.78,
-     "own": 0.732,
-     "state": {
-      "s": {
-       "rms_db": -41.41,
-       "peak_db": -29.27,
-       "centroid_hz": 721,
-       "b3_db": [
-        -1.46,
-        -6.11,
-        -13.95
-       ],
-       "lr_corr": 0.743,
-       "bal_db": -1.33,
+       "lr_corr": 0.737,
+       "bal_db": -0.95,
        "events_per_s": 4
       },
       "e": {
-       "rms_db": -27.83,
-       "peak_db": -14.3,
-       "centroid_hz": 217,
+       "rms_db": -37.41,
+       "peak_db": -24.15,
+       "centroid_hz": 309,
        "b3_db": [
-        -0.82,
-        -7.7,
-        -26.84
+        -0.78,
+        -8.21,
+        -18.98
        ],
-       "lr_corr": 0.814,
-       "bal_db": -1.36,
-       "events_per_s": 2
+       "lr_corr": 0.782,
+       "bal_db": -1.95,
+       "events_per_s": 4
       }
      }
     },
     {
-     "t0": 140.42,
-     "len": 23.84,
-     "src": "wm-23995644",
-     "at_s": 168,
-     "own": 0.951,
+     "t0": 129.71,
+     "len": 23.4,
+     "src": "wm-23995597",
+     "at_s": 188.34,
+     "own": 0.829,
+     "c": 316,
+     "r": -18.57,
      "state": {
       "s": {
-       "rms_db": -28.2,
-       "peak_db": -15.89,
-       "centroid_hz": 189,
+       "rms_db": -34.08,
+       "peak_db": -22.21,
+       "centroid_hz": 173,
        "b3_db": [
-        -0.94,
-        -7.11,
-        -30.6
+        -0.42,
+        -10.53,
+        -25.69
        ],
-       "lr_corr": 0.778,
-       "bal_db": -1.3,
+       "lr_corr": 0.818,
+       "bal_db": -1.1,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -40.67,
+       "peak_db": -30.37,
+       "centroid_hz": 485,
+       "b3_db": [
+        -1.08,
+        -7.09,
+        -16.03
+       ],
+       "lr_corr": 0.737,
+       "bal_db": -0.59,
+       "events_per_s": 6
+      }
+     }
+    },
+    {
+     "t0": 153.11,
+     "len": 23.33,
+     "src": "wm-23995644",
+     "at_s": 78.02,
+     "own": 0.707,
+     "c": 144,
+     "r": -22.04,
+     "state": {
+      "s": {
+       "rms_db": -33.72,
+       "peak_db": -21.96,
+       "centroid_hz": 193,
+       "b3_db": [
+        -0.54,
+        -9.53,
+        -23.38
+       ],
+       "lr_corr": 0.819,
+       "bal_db": -1.45,
        "events_per_s": 8
       },
       "e": {
-       "rms_db": -38.67,
-       "peak_db": -28.04,
-       "centroid_hz": 179,
+       "rms_db": -39.19,
+       "peak_db": -28.82,
+       "centroid_hz": 210,
        "b3_db": [
-        -0.3,
-        -12.09,
-        -23.47
+        -0.33,
+        -11.66,
+        -22.54
        ],
-       "lr_corr": 0.831,
-       "bal_db": -1.18,
-       "events_per_s": 8
+       "lr_corr": 0.77,
+       "bal_db": -1.84,
+       "events_per_s": 6
       }
      }
     }
@@ -3566,82 +3670,82 @@
    "neighbors": {
     "0": [
      [
-      2,
-      5.086
+      1,
+      5.485
      ],
      [
-      1,
-      5.162
+      2,
+      17.717
      ]
     ],
     "1": [
      [
       0,
-      4.632
+      8.141
      ],
      [
       2,
-      5.071
+      14.229
      ]
     ],
     "2": [
      [
       0,
-      10.407
+      5.726
      ],
      [
       1,
-      10.923
+      6.564
      ]
     ],
     "3": [
      [
-      5,
-      5.741
+      2,
+      4.124
      ],
      [
       7,
-      6.5
+      5.331
      ]
     ],
     "4": [
      [
-      6,
-      6.379
+      2,
+      6.037
      ],
      [
       5,
-      7.075
+      6.436
      ]
     ],
     "5": [
      [
-      6,
-      3.289
+      4,
+      3.593
      ],
      [
-      4,
-      6.721
+      2,
+      4.068
      ]
     ],
     "6": [
      [
-      7,
-      2.484
+      5,
+      3.434
      ],
      [
-      5,
-      3.105
+      4,
+      4.41
      ]
     ],
     "7": [
      [
-      5,
-      4.51
+      2,
+      2.068
      ],
      [
-      4,
-      6.816
+      6,
+      2.966
      ]
     ]
    },
@@ -3659,85 +3763,85 @@
      "src": "bsb-2719"
     },
     {
-     "t0": 22.985,
+     "t0": 23.25,
      "len": 2.6,
      "seg": 1,
      "src": "bsb-2719"
     },
     {
-     "t0": 25.585,
+     "t0": 25.85,
      "len": 2.6,
      "seg": 1,
      "src": "bsb-2719"
     },
     {
-     "t0": 42.03,
+     "t0": 46.24,
      "len": 2.6,
      "seg": 2,
      "src": "bsb-2719"
     },
     {
-     "t0": 44.63,
+     "t0": 48.84,
      "len": 2.6,
      "seg": 2,
      "src": "bsb-2719"
     },
     {
-     "t0": 60.78,
+     "t0": 66.07,
      "len": 2.6,
      "seg": 3,
      "src": "nps-nri-Thunder"
     },
     {
-     "t0": 63.38,
+     "t0": 68.67,
      "len": 2.6,
      "seg": 3,
      "src": "nps-nri-Thunder"
     },
     {
-     "t0": 80.425,
+     "t0": 85.715,
      "len": 2.6,
      "seg": 4,
      "src": "nps-yell-Thunderandbirds140704"
     },
     {
-     "t0": 83.025,
+     "t0": 88.315,
      "len": 2.6,
      "seg": 4,
      "src": "nps-yell-Thunderandbirds140704"
     },
     {
-     "t0": 102.845,
+     "t0": 108.245,
      "len": 2.6,
      "seg": 5,
      "src": "wm-23995543"
     },
     {
-     "t0": 105.445,
+     "t0": 110.845,
      "len": 2.6,
      "seg": 5,
      "src": "wm-23995543"
     },
     {
-     "t0": 121.91,
+     "t0": 131.01,
      "len": 2.6,
      "seg": 6,
      "src": "wm-23995597"
     },
     {
-     "t0": 124.51,
+     "t0": 133.61,
      "len": 2.6,
      "seg": 6,
      "src": "wm-23995597"
     },
     {
-     "t0": 140.64,
+     "t0": 154.375,
      "len": 2.6,
      "seg": 7,
      "src": "wm-23995644"
     },
     {
-     "t0": 143.24,
+     "t0": 156.975,
      "len": 2.6,
      "seg": 7,
      "src": "wm-23995644"
@@ -3745,10 +3849,10 @@
    ],
    "play": {
     "file": "thunder.play.ogg",
-    "sha256": "a8de1c0e9324dbca6b7a44ab7496c4ebcd094dd31199f8e53a93dea6818eb209",
-    "bytes": 1096729,
+    "sha256": "c29519a377a4b78235342a5ac36929acfaae9fe284f24a6276cf231ed4a9f92d",
+    "bytes": 1198915,
     "kbps": 160,
-    "sec": 60.4,
+    "sec": 65.69,
     "segs": [
      {
       "i": 0,
@@ -3758,12 +3862,12 @@
      {
       "i": 1,
       "t0": 22.31,
-      "len": 19.55
+      "len": 22.68
      },
      {
       "i": 2,
-      "t0": 41.86,
-      "len": 18.54
+      "t0": 44.99,
+      "len": 20.7
      }
     ]
    },
@@ -3902,11 +4006,11 @@
   },
   "insects": {
    "file": "insects.ogg",
-   "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
+   "sha256": "a57b6b448b785db2f10847b95776e9d9516c892a327fb1ccfc7d02eb61a713a8",
    "bytes": 776254,
    "kbps": 128,
    "file_hq": "insects.hq.ogg",
-   "sha256_hq": "9c7cc211076137e24235697ce93b2617c12f3978d2158de892080ea505e5060c",
+   "sha256_hq": "e870ec8f8cfe3df420b16acef7e2ae6da62e546cba4a68a89f2cd89973fc9595",
    "bytes_hq": 947532,
    "kbps_hq": 160,
    "channels": 2,
@@ -3924,6 +4028,8 @@
      "src": "ia-grills-diferents-collserola",
      "at_s": 32,
      "own": 0.667,
+     "c": 6709,
+     "r": -38.22,
      "state": {
       "s": {
        "rms_db": -40.71,
@@ -3959,6 +4065,8 @@
      "src": "ia-grills-diferents-collserola",
      "at_s": 88,
      "own": 0.818,
+     "c": 7306,
+     "r": -32.73,
      "state": {
       "s": {
        "rms_db": -36.08,
@@ -3994,6 +4102,8 @@
      "src": "ia-grills-diferents-collserola",
      "at_s": 136,
      "own": 0.727,
+     "c": 4317,
+     "r": -30.56,
      "state": {
       "s": {
        "rms_db": -34.57,
@@ -4029,6 +4139,8 @@
      "src": "ia-grills-diferents-collserola",
      "at_s": 160,
      "own": 0.788,
+     "c": 4859,
+     "r": -26.95,
      "state": {
       "s": {
        "rms_db": -29.48,
@@ -4201,7 +4313,7 @@
    ],
    "play": {
     "file": "insects.play.ogg",
-    "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
+    "sha256": "a57b6b448b785db2f10847b95776e9d9516c892a327fb1ccfc7d02eb61a713a8",
     "bytes": 776254,
     "kbps": 128,
     "sec": 64,
@@ -4258,11 +4370,11 @@
   },
   "typing": {
    "file": "typing.ogg",
-   "sha256": "6f26b7a4358197e76462ee84083f3b7e7eb6e4c049bc0fcb1049175e67dc0169",
+   "sha256": "112bed4e8b6969390130e3b66e0c23ad11b1272dd140d18a5d120459c807c67b",
    "bytes": 681923,
    "kbps": 32,
    "file_hq": "typing.hq.ogg",
-   "sha256_hq": "db7fe5d934a1b96f5244bb6c0c5c57754abbdd44e53e8760c361a048f53b9ca5",
+   "sha256_hq": "0c5219904ba3f1c514ccb6ade45d82133d40ce6a1c8d5bd71c41bf43a056cade",
    "bytes_hq": 1060607,
    "kbps_hq": 48,
    "channels": 1,
@@ -4280,6 +4392,8 @@
      "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
      "at_s": 106.41,
      "own": 1,
+     "c": 5152,
+     "r": -48.8,
      "state": {
       "s": {
        "rms_db": -45.66,
@@ -4315,6 +4429,8 @@
      "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
      "at_s": 160.57,
      "own": 1,
+     "c": 5467,
+     "r": -48.78,
      "state": {
       "s": {
        "rms_db": -41.85,
@@ -4350,6 +4466,8 @@
      "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
      "at_s": 214.61,
      "own": 1,
+     "c": 5047,
+     "r": -48.8,
      "state": {
       "s": {
        "rms_db": -37.68,
@@ -4385,6 +4503,8 @@
      "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
      "at_s": 294,
      "own": 1,
+     "c": 4491,
+     "r": -48.86,
      "state": {
       "s": {
        "rms_db": -39.31,
@@ -4420,6 +4540,8 @@
      "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
      "at_s": 310.07,
      "own": 1,
+     "c": 4269,
+     "r": -49.1,
      "state": {
       "s": {
        "rms_db": -42.27,
@@ -4455,6 +4577,8 @@
      "src": "ov-9b7f95f2-e651-4227-8e1c-258db7786f8f",
      "at_s": 552.38,
      "own": 1,
+     "c": 5512,
+     "r": -49.05,
      "state": {
       "s": {
        "rms_db": -41.8,
@@ -4490,6 +4614,8 @@
      "src": "wm-23993190",
      "at_s": 5.91,
      "own": 0.917,
+     "c": 2311,
+     "r": -45.69,
      "state": {
       "s": {
        "rms_db": -39.17,
@@ -4525,6 +4651,8 @@
      "src": "wm-23993190",
      "at_s": 25.19,
      "own": 0.917,
+     "c": 2251,
+     "r": -46.24,
      "state": {
       "s": {
        "rms_db": -41.23,
@@ -4560,6 +4688,8 @@
      "src": "wm-23993201",
      "at_s": 5.21,
      "own": 0.958,
+     "c": 2556,
+     "r": -46.37,
      "state": {
       "s": {
        "rms_db": -39.68,
@@ -4595,6 +4725,8 @@
      "src": "wm-23993201",
      "at_s": 24.3,
      "own": 1,
+     "c": 2471,
+     "r": -46.28,
      "state": {
       "s": {
        "rms_db": -35.84,
@@ -4630,6 +4762,8 @@
      "src": "wm-23998943",
      "at_s": 17.74,
      "own": 1,
+     "c": 805,
+     "r": -36.24,
      "state": {
       "s": {
        "rms_db": -32.4,
@@ -4665,6 +4799,8 @@
      "src": "wm-23998943",
      "at_s": 35.79,
      "own": 1,
+     "c": 969,
+     "r": -36.47,
      "state": {
       "s": {
        "rms_db": -31.25,
@@ -4700,6 +4836,8 @@
      "src": "wm-23998943",
      "at_s": 65.57,
      "own": 1,
+     "c": 911,
+     "r": -36.46,
      "state": {
       "s": {
        "rms_db": -28.98,
@@ -4962,7 +5100,7 @@
    ],
    "play": {
     "file": "typing.play.ogg",
-    "sha256": "d2b9d67fabb4c504172acbfac0df181694a7501193e86653e990acbbdae0ccf3",
+    "sha256": "f140e58156334b0ded4bbc7b4369ed1ee0c544aac0ba7179dba44c53bcfb2c13",
     "bytes": 288020,
     "kbps": 32,
     "sec": 68.6,
@@ -5087,19 +5225,19 @@
   },
   "paper": {
    "file": "paper.ogg",
-   "sha256": "b9094c2fc0a3b1fa55fbc4f28e7d4d7b39a3724eb4099f7e734e2f9c000f8294",
-   "bytes": 258350,
+   "sha256": "aea9b20feeefa6e8da9ca26319b813ef6270beb9ef159a60191de61aff3d1068",
+   "bytes": 303362,
    "kbps": 32,
    "file_hq": "paper.hq.ogg",
-   "sha256_hq": "a6824c12a63ae95b78a81fac7973d7ff32d375907c570f2c708df00549301fee",
-   "bytes_hq": 397054,
+   "sha256_hq": "a141c781985358607f09e1c7d88b0dfaec6912f5bd50ef5969a66004cc0b9303",
+   "bytes_hq": 466207,
    "kbps_hq": 48,
    "channels": 1,
    "near": true,
-   "sec": 65.27,
-   "lufs": -35.6,
+   "sec": 77.42,
+   "lufs": -34.7,
    "tp_db": -2,
-   "play_gain_db": 16.38,
+   "play_gain_db": 15.56,
    "target_db": -16.9,
    "seg_len": 12,
    "segments": [
@@ -5109,6 +5247,8 @@
      "src": "bsb-0669",
      "at_s": 1.23,
      "own": 0.667,
+     "c": 3095,
+     "r": -39.87,
      "state": {
       "s": {
        "rms_db": -51.12,
@@ -5144,6 +5284,8 @@
      "src": "bsb-0669",
      "at_s": 28.96,
      "own": 0.833,
+     "c": 3720,
+     "r": -38.73,
      "state": {
       "s": {
        "rms_db": -52.23,
@@ -5179,6 +5321,8 @@
      "src": "bsb-0669",
      "at_s": 59.51,
      "own": 0.542,
+     "c": 3436,
+     "r": -40.35,
      "state": {
       "s": {
        "rms_db": -53.4,
@@ -5214,6 +5358,8 @@
      "src": "bsb-0669",
      "at_s": 76.18,
      "own": 0.833,
+     "c": 3379,
+     "r": -40.16,
      "state": {
       "s": {
        "rms_db": -47.23,
@@ -5249,6 +5395,8 @@
      "src": "bsb-1251",
      "at_s": 13.62,
      "own": 0.625,
+     "c": 5777,
+     "r": -38.32,
      "state": {
       "s": {
        "rms_db": -60.2,
@@ -5275,6 +5423,43 @@
        "lr_corr": null,
        "bal_db": 0,
        "events_per_s": 0
+      }
+     }
+    },
+    {
+     "t0": 65.27,
+     "len": 12.15,
+     "src": "wm-23994945",
+     "at_s": 48.21,
+     "own": 0.583,
+     "c": 4273,
+     "r": -37.13,
+     "state": {
+      "s": {
+       "rms_db": -54.69,
+       "peak_db": -34.58,
+       "centroid_hz": 4911,
+       "b3_db": [
+        -9.25,
+        -4.12,
+        -3.06
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
+      },
+      "e": {
+       "rms_db": -40.68,
+       "peak_db": -14.03,
+       "centroid_hz": 4999,
+       "b3_db": [
+        -22.74,
+        -2.78,
+        -3.3
+       ],
+       "lr_corr": null,
+       "bal_db": 0,
+       "events_per_s": 6
       }
      }
     }
@@ -5322,12 +5507,22 @@
     ],
     "4": [
      [
-      1,
-      11.898
+      5,
+      10.463
      ],
      [
-      2,
-      11.978
+      1,
+      11.898
+     ]
+    ],
+    "5": [
+     [
+      3,
+      4.49
+     ],
+     [
+      1,
+      5.687
      ]
     ]
    },
@@ -5346,12 +5541,6 @@
     },
     {
      "t0": 5.365,
-     "len": 2.6,
-     "seg": 0,
-     "src": "bsb-0669"
-    },
-    {
-     "t0": 7.965,
      "len": 2.6,
      "seg": 0,
      "src": "bsb-0669"
@@ -5423,15 +5612,21 @@
      "src": "bsb-1251"
     },
     {
-     "t0": 59.33,
+     "t0": 66.145,
      "len": 2.6,
-     "seg": 4,
-     "src": "bsb-1251"
+     "seg": 5,
+     "src": "wm-23994945"
+    },
+    {
+     "t0": 68.745,
+     "len": 2.6,
+     "seg": 5,
+     "src": "wm-23994945"
     }
    ],
    "play": {
     "file": "paper.play.ogg",
-    "sha256": "a3312c329756bb7da4d3f993d52fb7496e7849e79627a89b01667fbb2ebef655",
+    "sha256": "8cb2bfb9dc7503060ea2512d26bdea9082351f4e2189c5462daa050b5622a056",
     "bytes": 213150,
     "kbps": 32,
     "sec": 53.39,
@@ -5500,16 +5695,37 @@
      "lossy_orig": false,
      "no_training": true,
      "page_copy": "pages/bsb-1251.html.gz"
+    },
+    {
+     "id": "wm-23994945",
+     "title": "Book paper pages assorted.ogg",
+     "creator": "stephan",
+     "landing": "https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg",
+     "provider": "wikimedia_commons",
+     "license": "pdm",
+     "license_version": "",
+     "basis": "pdm",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "credit_required": false,
+     "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+     "orig_sha256": "7725928b65296676cff33f2d2c6f1489e810acf27c1a48a9c452263c26fd2a08",
+     "grade": "B",
+     "channels_orig": 2,
+     "bits_orig": 24,
+     "peak_dbfs_orig": -1.9,
+     "lossy_orig": true,
+     "no_training": false,
+     "page_copy": "pages/wm-23994945.html.gz"
     }
    ]
   },
   "cups": {
    "file": "cups.ogg",
-   "sha256": "72f9bb78521ceccf0ef2401260c02fe633a7aec7e5a975f59d0ebb2427944b14",
+   "sha256": "ddff14419d7bcd8d6b5a4f792202b19ccc28c02827bf89cec661b9e39918f47b",
    "bytes": 134562,
    "kbps": 48,
    "file_hq": "cups.hq.ogg",
-   "sha256_hq": "8353cec12d854b93935279a053731b94c0eaca69440ce6dd96d277f4654739fe",
+   "sha256_hq": "7ddd9c1681a2b6456118ba0850411c1973bc476d1012d187dceaf035c611998c",
    "bytes_hq": 179182,
    "kbps_hq": 64,
    "channels": 1,
@@ -5527,6 +5743,8 @@
      "src": "bsb-1193",
      "at_s": 10.4,
      "own": 0.667,
+     "c": 3864,
+     "r": -34.39,
      "state": {
       "s": {
        "rms_db": -38.52,
@@ -5562,6 +5780,8 @@
      "src": "bsb-1193",
      "at_s": 43.2,
      "own": 0.875,
+     "c": 3233,
+     "r": -32.65,
      "state": {
       "s": {
        "rms_db": -25.48,
@@ -5658,7 +5878,7 @@
    ],
    "play": {
     "file": "cups.play.ogg",
-    "sha256": "72f9bb78521ceccf0ef2401260c02fe633a7aec7e5a975f59d0ebb2427944b14",
+    "sha256": "ddff14419d7bcd8d6b5a4f792202b19ccc28c02827bf89cec661b9e39918f47b",
     "bytes": 134562,
     "kbps": 48,
     "sec": 24.63,

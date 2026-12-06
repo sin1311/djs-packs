@@ -628,6 +628,28 @@
    "page_copy": "pages/bsb-1251.html.gz"
   },
   {
+   "kind": "paper",
+   "id": "wm-23994945",
+   "title": "Book paper pages assorted.ogg",
+   "creator": "stephan",
+   "landing": "https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg",
+   "provider": "wikimedia_commons",
+   "license": "pdm",
+   "license_version": "",
+   "basis": "pdm",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "credit_required": false,
+   "modified": "잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)",
+   "orig_sha256": "7725928b65296676cff33f2d2c6f1489e810acf27c1a48a9c452263c26fd2a08",
+   "grade": "B",
+   "channels_orig": 2,
+   "bits_orig": 24,
+   "peak_dbfs_orig": -1.9,
+   "lossy_orig": true,
+   "no_training": false,
+   "page_copy": "pages/wm-23994945.html.gz"
+  },
+  {
    "kind": "cups",
    "id": "bsb-1193",
    "title": "Cutlery, Manipulations on Plate",
