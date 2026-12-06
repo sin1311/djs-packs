@@ -64,7 +64,7 @@ export function libTag(tags) { return libTagText(Object.values(tags || {}).map((
 const BANNED_PROVIDER = /bbc|sonniss|pixabay|zapsplat|soundsnap|epidemic/i
 const MUSIC_WORDS = /\b(music|song|loop|beat|melod|piano|guitar|synth|drum|sing|vocal|voice|speech|talk|narrat|podcast|radio|tv|announc|chant|choir|crowd|applause|concert)\w*/i
 /* 제외 규칙 — 이유 목록(빈 목록 = 통과). rec 는 장부 칸(측정 칸이 없으면 그 검사는 건너뜀) */
-export function exclude(rec, { final = true, role = 'bed' } = {}) { /* 12-06 role 'crack' = 천둥 균열 층 재료: 짧아도 됨(한 번 치는 녹음) · 그 종류 창 비율 안 봄(한 번 친 뒤 조용함) · 대신 균열음 모양(crackOk)이 필요 — 다른 검사는 그대로 */ /* final = 받아서 잰 뒤 마지막 판정(받기 전 미리 걸러 보기는 final: false) */
+export function exclude(rec, { final = true, role = 'bed' } = {}) { /* 12-06 role 'crack' = 천둥 균열 층 재료: 짧아도 됨(한 번 치는 녹음) · 그 종류 창 비율은 바탕 문턱 대신 2 % 만(한 번 친 뒤 조용함) · 대신 균열음 모양(crackOk)이 필요 — 다른 검사는 그대로 */ /* final = 받아서 잰 뒤 마지막 판정(받기 전 미리 걸러 보기는 final: false) */
   const why = []
   if (!KINDS.includes(rec.kind)) why.push('모르는 종류')
   const tier = licenseTier(rec.license, rec.license_version); if (!tier) why.push('라이선스 안 씀: ' + rec.license)
@@ -106,6 +106,7 @@ export function exclude(rec, { final = true, role = 'bed' } = {}) { /* 12-06 rol
   if (s) {
     if (s.speech > 0.05) why.push(`말소리 ${s.speech.toFixed(2)}`)
     if (s.music > 0.05) why.push(`음악 ${s.music.toFixed(2)}`)
+    if (role === 'crack' && s.own_share < CRACK.ownMin) why.push(`천둥 창 없음(창 중 ${Math.round(s.own_share * 100)} % — 균열 재료도 기계 귀가 천둥으로 들은 창이 있어야 함)`)
     if (role !== 'crack' && s.own_share < (OWN_LOOSE[rec.kind] ?? 0.3)) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
   }
   /* 12-04 닫힌 쪽으로 실패: 통과는 받고 · 재고 · 기계 귀를 거치고 · 등급 A · B 일 때만(전엔 MIDI 파일이 측정 실패로 빈 채 통과함) */
@@ -156,7 +157,7 @@ export function kindCoverage(recs) {
    0.5 ~ 4 kHz 5 ms 포락선의 튀는 꼭대기(가운데값 + 12 dB 이상)마다 꼭대기 −15 dB 에서 꼭대기까지 오름 시간 · 꼭대기 ±100 ms 저역(250 Hz 아래) / 중역 비 ·
    치기 전 1초(오름이 시작되기 10 ms 전까지) 4 kHz 위 가운데값이 꼭대기보다 얼마나 낮은가(빗소리 · 쉭 잡음 바닥 — 균열 자신의 꼬리는 안 셈) — 오름 ≤ 100 ms 인 것 중 가장 큰 것, 없으면 가장 빠른 것을 돌려줌.
    제외 규칙이 아님(천둥 바탕 · 여운은 굴림이 맞음) — 장부에 measure.crack · crack_ok 로 적고 팩 공장이 균열 층 재료를 고를 때 씀 */
-export const CRACK = { riseMs: 100, lowMidDb: 6, overMedDb: 12, rainDb: -30 }
+export const CRACK = { riseMs: 100, lowMidDb: 6, overMedDb: 12, rainDb: -30, ownMin: 0.02 } /* ownMin 12-06: 첫 장부 돌림에서 'Getting set to chat'(자판 · 웃음 · 창문 — 천둥 창 0 %)이 빠른 꼭대기 27개로 통과 → 균열 재료도 천둥 창이 조금은 있어야 함(통과한 진짜 천둥은 16 ~ 60 %) */
 function biq(x, sr, type, f, q = Math.SQRT1_2) { /* RBJ 2차 · 앞으로만 */
   const w = 2 * Math.PI * f / sr, c = Math.cos(w), al = Math.sin(w) / (2 * q)
   const [b0, b1, b2] = type === 'lp' ? [(1 - c) / 2, 1 - c, (1 - c) / 2] : [(1 + c) / 2, -(1 + c), (1 + c) / 2], a0 = 1 + al, a1 = -2 * c, a2 = 1 - al

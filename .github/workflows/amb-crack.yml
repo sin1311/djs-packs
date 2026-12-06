@@ -1,0 +1,23 @@
+name: amb-crack
+# 12-06 천둥 균열 층 재료 잘라 보기 — 장부(amb-v3-ledger 의 thunder.json)에서 균열 재료 판정을 통과한 원본만 받아 4초씩 자름 → 릴리스 amb-crack
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: 도구
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: 규칙 시험
+        run: node scripts/amb-rules.test.mjs
+      - name: 자르기
+        run: git fetch -q --depth 1 origin amb-v3-ledger && git show FETCH_HEAD:thunder.json > thunder.json && node scripts/amb-crack-cut.mjs thunder.json crack
+      - name: 릴리스
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view amb-crack >/dev/null 2>&1 || gh release create amb-crack -t 'amb-crack — 천둥 균열 층 재료 후보(장부 균열 판정 통과 · 4초 조각)' -n '앱 저장소 docs/research/AMB_THUNDER_1206.md 2-2 · 원본 · 라이선스는 crack-cands.json'
+          gh release upload amb-crack crack/*.flac crack/crack-cands.json --clobber

@@ -54,6 +54,6 @@ ok('12-06 지은이: 빅사운드뱅크는 페이지에서 읽은 지은이(Pier
 { /* 12-06 균열 층 재료 판정(role crack): 짧은 한 방 녹음 통과 · 굴림은 제외 · 바탕 판정은 그대로 45초 */
   const cr = { rise_ms: 30, low_mid_db: 0, rain_db: -40, over_med_db: 30 }
   const C = (m, s, role) => A.exclude({ ...base, kind: 'thunder', measure: { ...base.measure, duration: 8, ...m }, screen: { ...base.screen, own_share: 0.05, ...s } }, { role })
-  ok('12-06 균열 층 재료: 8초 한 방 녹음 + 균열 모양 = 통과 · 굴림(오름 300 ms) 제외 · 바탕 판정은 짧음 · 창 비율로 그대로 제외 · 말소리는 균열도 제외', !C({ crack: cr }, {}, 'crack').length && C({ crack: { ...cr, rise_ms: 300 } }, {}, 'crack').some((w) => /균열음 모양/.test(w)) && C({ crack: cr }, {}).some((w) => /너무 짧음/.test(w)) && C({ crack: cr }, { speech: 0.2 }, 'crack').some((w) => /말소리/.test(w)) && C({}, {}, 'crack').some((w) => /튀는 꼭대기 없음/.test(w)))
+  ok('12-06 균열 층 재료: 8초 한 방 녹음 + 균열 모양 = 통과 · 굴림(오름 300 ms) 제외 · 바탕 판정은 짧음 · 창 비율로 그대로 제외 · 말소리 · 천둥 창 0 %(Getting set to chat)는 균열도 제외', !C({ crack: cr }, {}, 'crack').length && C({ crack: { ...cr, rise_ms: 300 } }, {}, 'crack').some((w) => /균열음 모양/.test(w)) && C({ crack: cr }, {}).some((w) => /너무 짧음/.test(w)) && C({ crack: cr }, { speech: 0.2 }, 'crack').some((w) => /말소리/.test(w)) && C({}, {}, 'crack').some((w) => /튀는 꼭대기 없음/.test(w)) && C({ crack: cr }, { own_share: 0 }, 'crack').some((w) => /천둥 창 없음/.test(w)))
 }
 console.log(`\n${pass} PASS / ${fail} FAIL`); process.exit(fail ? 1 : 0)
