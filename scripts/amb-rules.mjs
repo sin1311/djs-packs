@@ -6,6 +6,9 @@
 export const KINDS = ['waves', 'rain', 'wind', 'city', 'birds', 'stream', 'fire', 'thunder', 'insects', 'typing', 'paper', 'cups']
 export const NEAR = ['typing', 'paper', 'cups'] /* 가까운 소리(모노 괜찮음 · 잔향 문턱은 더 엄격한 0.45초 — 12-04 사용자: 길이 등 다른 기준은 모든 종류 같게) */
 export const PHASE_R = -0.2 /* 12-06 위상 반전 문턱: 전엔 r < 0 이면 뺐는데 r ≈ 0 은 넓은 스테레오(ORTF · AB — 좌우가 서로 독립)의 자연스러운 값이라 빅사운드뱅크 파도 2개(r −0.005 · −0.018)가 잘못 빠짐 · 모노로 합쳐 사라지는 진짜 반전은 r 이 크게 음수 */
+export const HANDLING_SKIP = ['thunder', 'paper', 'cups'] /* 12-06 손 잡음 검사 빼는 종류(사용자 승인 · 권장안): 천둥은 낮은 우르릉 자체가 '저역만 튐'(빅사운드뱅크 0740 · 0820 · 2719 의 13 ~ 86번은 천둥 소리) · 종이 · 컵은 손으로 다루는 소리 자체(0669 · 1251 · 1193 이 3 ~ 7번으로 빠짐) — 바람 마이크 · 대역 · 험 검사는 그대로 */
+export const OWN_LOOSE = { thunder: 0.15 } /* 12-06 띄엄띄엄 오는 사건 종류의 '그 종류 같음' 문턱: 천둥은 몇 번 치고 그 사이는 비라 창 중 25 % 면 진짜 천둥 녹음(2719 — 기계 귀 상위 Thunderstorm 0.37 · Thunder 0.32) · 다른 종류는 0.3 그대로 */
+export const WORD_NEED = { wind: /\b(wind|winds|windy|breeze|gust|gusts|gale|storm|blizzard|vent|venteux)\b/i } /* 12-06 기계 귀가 바람을 잡음 · 바깥 소리로만 들어 제 종류 이름을 넓혔으니(장부 OWN_EXTRA) 그만큼 제목 · 설명에 바람 낱말이 있어야 함 — 'Campaign at night'(빅사운드뱅크 1469 · 먼 도로 소리)가 바람으로 통과하던 것 막음 · 꼬리표는 안 봄(검색어 종류가 꼬리표로 붙음) */
 export const SUB_LOOSE = ['waves', 'thunder'] /* 초저역이 소리 자체인 종류 — 바람 마이크 문턱만 18 dB(두 외부 답 모두 종류별 문턱 권고 · 12 dB 면 진짜 천둥 · 파도가 다 빠짐) · 손 잡음 검사는 다른 종류와 같게(저역만 튀고 고역은 그대로인 것만 잡아 천둥 · 파도 부서짐은 안 걸림) */
 export const UNHEARD = ['stream', 'thunder', 'typing', 'paper'] /* 귀 비교 6 에 안 넣은 종류 — 자동은 그대로지만 재료 기준은 똑같이 엄격(12-04 사용자 · 예외 없음 · 시험) */
 
@@ -77,6 +80,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')
   const words = `${rec.title || ''} ${(rec.tags || []).join(' ')}`
   const mw = words.match(MUSIC_WORDS); if (mw) why.push('음악 · 말 낱말: ' + mw[0])
+  if (WORD_NEED[rec.kind] && !WORD_NEED[rec.kind].test(`${rec.title || ''} ${rec.description || ''}`)) why.push('제목 · 설명에 그 종류 낱말 없음(기계 귀가 이름을 거의 못 붙이는 종류라 제목으로 확인)')
   if (/derived|excerpt from|recorded (at|during) (a |the )?(concert|opera|performance)/i.test(rec.description || '')) why.push('공연 · 음악 녹음에서 잘라낸 것')
   const m = rec.measure
   if (m && m.duration != null) {
@@ -89,7 +93,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
     if (m.dropout_s >= 2) why.push(`중간 끊김 ${m.dropout_s}초`)
     const subLim = SUB_LOOSE.includes(rec.kind) ? 18 : 12
     if (m.r_sub_db != null && (m.r_sub_db > subLim || (!SUB_LOOSE.includes(rec.kind) && m.r_sub_db > 6 && m.sub_sd_db > 6))) why.push(`바람 마이크 잡음(초저역 비 ${m.r_sub_db} dB · 흔들림 ${m.sub_sd_db} dB)`)
-    if (m.handling_events > 0) why.push(`손 잡음(저역만 튐 ${m.handling_events}번)`)
+    if (m.handling_events > 0 && !HANDLING_SKIP.includes(rec.kind)) why.push(`손 잡음(저역만 튐 ${m.handling_events}번)`)
     if (m.hum_db != null && (m.hum_db >= 10 || (m.hum_db >= 6 && m.hum_harm_db >= 6))) why.push(`전기 험 ${m.hum_f0} Hz +${m.hum_db} dB`)
     if (m.rt60_s != null && m.rt60_s > (near ? 0.45 : 0.7)) why.push(`잔향 김 RT60 ${m.rt60_s}초`)
     if (m.lib_tag) why.push('상용 라이브러리 · 권리 유보 흔적: ' + m.lib_tag)
@@ -99,7 +103,7 @@ export function exclude(rec, { final = true } = {}) { /* final = 받아서 잰 �
   if (s) {
     if (s.speech > 0.05) why.push(`말소리 ${s.speech.toFixed(2)}`)
     if (s.music > 0.05) why.push(`음악 ${s.music.toFixed(2)}`)
-    if (s.own_share < 0.3) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
+    if (s.own_share < (OWN_LOOSE[rec.kind] ?? 0.3)) why.push(`그 종류 같지 않음(창 중 ${Math.round(s.own_share * 100)} %)`)
   }
   /* 12-04 닫힌 쪽으로 실패: 통과는 받고 · 재고 · 기계 귀를 거치고 · 등급 A · B 일 때만(전엔 MIDI 파일이 측정 실패로 빈 채 통과함) */
   if (final && !why.length) {
