@@ -1,0 +1,62 @@
+[
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViola2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViola2012.html",
+  "type": "text/html",
+  "length": "61660",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 296,
+  "text_len": 10935
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISCello2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISCello2012.html",
+  "type": "text/html",
+  "length": "60764",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 287,
+  "text_len": 10783
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISDoubleBass2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISDoubleBass2012.html",
+  "type": "text/html",
+  "length": "64097",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 302,
+  "text_len": 11023
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISviola2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISviola2012.html",
+  "type": "text/html",
+  "length": "44483",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 221,
+  "text_len": 7140
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIScello2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIScello2012.html",
+  "type": "text/html",
+  "length": "28490",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 191,
+  "text_len": 6027
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISdoublebass2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISdoublebass2012.html",
+  "type": "text/html",
+  "length": "50098",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 251,
+  "text_len": 7922
+ }
+]
