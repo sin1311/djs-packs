@@ -1,0 +1,43 @@
+# 솔로 현 팩 공장(앱 6-2 ⓑ · 클로드가 시작): Iowa MIS 2012 현악 → scripts/mis-strings.mjs → mis-str 가지(앱은 커밋을 고정해 받음)
+name: mis-strings
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: '악기만(쉼표 · 비우면 넷 다)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency:
+  group: mis-strings
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: 팩 만들기
+        env: { ONLY: "${{ github.event.inputs.only }}" }
+        run: |
+          case "$ONLY" in *[!a-z,]*) echo "악기 이름은 영문 소문자 · 쉼표만"; exit 1;; esac
+          if [ -n "$ONLY" ]; then node scripts/mis-strings.mjs --out out/mis --only "$ONLY"; else node scripts/mis-strings.mjs --out out/mis; fi
+          du -sh out/mis; ls -la out/mis
+      - name: 기록 남기기
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mis-record
+          path: |
+            out/mis/report.json
+            out/mis/sources.json
+            .cache/mis-src/MIS-terms.html
+          if-no-files-found: ignore
+      - name: 가지에 올리기
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          cp README.md out/mis/README.md
+          cd out/mis && git init -q -b mis-str && git add -A && git commit -q -m "솔로 현 팩 (Iowa MIS 2012)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" mis-str
+          echo "커밋: $(git rev-parse HEAD)"

@@ -6,7 +6,7 @@
 //  · 같은 조건 공유(SA) 자산은 "SA 팩"에만 — 기본 팩(core)에 섞으면 그 팩 전체가 SA 조건을 물려받으니 거절해요.
 //    예외: 통계만 뽑고 원문을 배포하지 않는 데이터(use: 'stats') — 사실 · 숫자에는 SA 조건이 따라오지 않아 경고만.
 //  · 사생활: 실제 거리 · 사람이 찍힌 이미지 · 파노라마 · 영상은 얼굴 · 번호판 흐림 처리 기록이 있어야 통과
-export const OPEN = { 'PD': '퍼블릭 도메인', 'CC0-1.0': 'CC0', 'MIT': 'MIT', 'Apache-2.0': 'Apache 2.0', 'BSD-2-Clause': 'BSD', 'BSD-3-Clause': 'BSD', 'OFL-1.1': 'SIL OFL', 'ISC': 'ISC', 'Zlib': 'zlib' }
+export const OPEN = { 'PD': '퍼블릭 도메인', 'CC0-1.0': 'CC0', 'MIT': 'MIT', 'Apache-2.0': 'Apache 2.0', 'BSD-2-Clause': 'BSD', 'BSD-3-Clause': 'BSD', 'OFL-1.1': 'SIL OFL', 'ISC': 'ISC', 'Zlib': 'zlib', 'LicenseRef-UIowa-MIS': 'Iowa MIS 사용 조건(제한 없음 — theremin.music.uiowa.edu/MIS.html 원문 12-07 확인)' }
 export const ATTRIB = { 'CC-BY-4.0': 'CC BY 4.0', 'CC-BY-3.0': 'CC BY 3.0', 'CC-BY-2.0': 'CC BY 2.0' }
 export const SHAREALIKE = { 'CC-BY-SA-4.0': 'CC BY-SA 4.0', 'CC-BY-SA-3.0': 'CC BY-SA 3.0', 'CC-BY-SA-2.0': 'CC BY-SA 2.0', 'ODbL-1.0': 'ODbL' }
 export const LIMITED = { 'CC-BY-NC-4.0': '비상업 전용', 'CC-BY-NC-SA-4.0': '비상업 전용', 'CC-BY-NC-3.0': '비상업 전용', 'OpenRAIL': '용도 제한 조항', 'OpenRAIL-M': '용도 제한 조항', 'Stability-Community': '연 매출 제한', 'AGPL-3.0': '네트워크 공개 의무(카피레프트)', 'GPL-3.0': '카피레프트', 'Custom-Review': '개별 검토 필요' }
