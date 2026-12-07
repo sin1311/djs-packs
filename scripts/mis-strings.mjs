@@ -89,7 +89,7 @@ const toMidi = (f) => (f > 0 ? 69 + 12 * Math.log2(f / 440) : null)
 /* 조각의 음높이: 시작 0.15 초 뒤 · 가운데 · 3/4 세 곳의 중앙값(활 시작 · 끝의 흔들림을 피함) */
 export function segPitch(chs, g, pizz = false) {
   const mono = new Float32Array(g.e - g.s); for (let i = 0; i < mono.length; i++) mono[i] = chs[0][g.s + i] + chs[1][g.s + i]
-  const L = mono.length, at = (pizz ? [Math.round(SR * 0.03), Math.round(SR * 0.08), Math.round(SR * 0.14)] : [Math.round(SR * 0.15), Math.round(L * 0.4), Math.round(L * 0.65)]) /* 피치카토는 빨리 사라져서 앞쪽 셋 */.map((x) => Math.min(Math.max(0, L - 8192), x))
+  const L = mono.length, at = (pizz ? [Math.round(SR * 0.03), Math.round(SR * 0.08), Math.round(SR * 0.14)] : [Math.round(SR * 0.15), Math.round(L * 0.25), Math.round(L * 0.4), Math.round(L * 0.55), Math.round(L * 0.7), Math.round(L * 0.85)]) /* 활: 여섯 곳 중앙값(비브라토 · 활 바꿈 흔들림을 고르게) */ /* 피치카토는 빨리 사라져서 앞쪽 셋 */.map((x) => Math.min(Math.max(0, L - 8192), x))
   const ms = at.map((s) => toMidi(yinAt(mono, s))).filter((x) => x != null).sort((a, b) => a - b)
   return ms.length ? ms[Math.floor(ms.length / 2)] : null
 }
@@ -148,7 +148,7 @@ async function main() {
       const parts = picked.map((q) => ({ ...q, layer: { pp: 0, mf: 1, ff: 2 }[q.dyn], c: q.c })).sort((a, b) => a.midi - b.midi || a.layer - b.layer)
       let pk = 0; for (const q of parts) for (const x of q.c) for (let i = 0; i < x.length; i++) pk = Math.max(pk, Math.abs(x[i]))
       const norm = 0.89 / (pk || 1), gap = Math.round(SR * 0.08), MAXSEC = Math.floor((12 * 1048576 * 8) / (KBPS * 1000)), sprites = [], zones = []; let cur = null
-      for (const q of parts) { const n = q.c[0].length; if (!cur || (cur.t + n) / SR > MAXSEC) { cur = { parts: [], t: gap }; sprites.push(cur) } zones.push({ root: q.midi, layer: q.layer, rr: 0, t0: +(cur.t / SR).toFixed(5), len: +(n / SR).toFixed(5), ...(sprites.length > 1 ? { f: sprites.length - 1 } : {}), cents: q.det != null ? Math.round((q.det - q.midi) * 100) : null, str: q.str }); cur.parts.push(q.c); cur.t += n + gap }
+      for (const q of parts) { const n = q.c[0].length; if (!cur || (cur.t + n) / SR > MAXSEC) { cur = { parts: [], t: gap }; sprites.push(cur) } zones.push({ root: q.det != null ? +(q.midi + (q.det - q.midi)).toFixed(3) : q.midi /* 음 맞춤: 잰 음높이를 뿌리음으로(소수 — 두 코어는 m − root 로 재생 비율을 셈 → 연주자 음정 차 ± 60 센트까지 고침 · 못 잰 음은 이름 그대로) */, midi: q.midi, layer: q.layer, rr: 0, t0: +(cur.t / SR).toFixed(5), len: +(n / SR).toFixed(5), ...(sprites.length > 1 ? { f: sprites.length - 1 } : {}), cents: q.det != null ? Math.round((q.det - q.midi) * 100) : null, str: q.str }); cur.parts.push(q.c); cur.t += n + gap }
       const fl = sprites.map((sp, k) => { const out = [new Float32Array(sp.t), new Float32Array(sp.t)]; let o = gap; for (const c of sp.parts) { out[0].set(c[0].map((v) => v * norm), o); out[1].set(c[1].map((v) => v * norm), o); o += c[0].length + gap } const f = iid + (sprites.length > 1 ? '-' + k : '') + '.ogg'; encodeOpus(out, join(OUT, f)); return f })
       for (const f of fl) { const b = readFileSync(join(OUT, f)); files[f] = { sha256: sha(b), bytes: b.length } }
       instruments[iid] = { title: D.title + (art === 'pizz' ? ' 피치카토' : '') + ' (Iowa MIS)', file: fl[0], ...(fl.length > 1 ? { files: fl } : {}), ch: 2, layers: 3, rr: 1, env: art === 'arco' ? { a: 0.012, r: 0.3 } : { a: 0.002, r: 0.2 }, zones }
