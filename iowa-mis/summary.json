@@ -1,0 +1,32 @@
+[
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS.html",
+  "type": "text/html",
+  "length": "16906",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 88,
+  "text_len": 4805
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViolin2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViolin2012.html",
+  "type": "text/html",
+  "length": "58099",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 275,
+  "text_len": 10302
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISviolin2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISviolin2012.html",
+  "type": "text/html",
+  "length": "47666",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 237,
+  "text_len": 7722
+ }
+]
