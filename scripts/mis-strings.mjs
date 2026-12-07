@@ -13,7 +13,7 @@ import { join } from 'node:path'
 import { validatePack } from '../src/learn/core/license.js'
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d }
-const OUT = arg('out', 'out/mis'), SRC = arg('src', '.cache/mis-src'), LOCAL = arg('local', ''), ONLY = arg('only', ''), SR = 48000, KBPS = +arg('kbps', 96)
+const OUT = arg('out', 'out/mis'), SRC = arg('src', '.cache/mis-src'), LOCAL = arg('local', ''), ONLY = arg('only', ''), SR = 48000, KBPS = +arg('kbps', 80) /* 악기 하나 받는 크기를 줄이려 80 kbps 스테레오(현 · 무향실 — 귀로 다시 봄) */
 const BASE = 'https://theremin.music.uiowa.edu/'
 export const TERMS_URL = BASE + 'MIS.html'
 export const TERMS = 'may be downloaded and used for any projects, without restrictions'
@@ -21,10 +21,10 @@ const NOTE = { C: 0, 'C#': 1, Db: 1, D: 2, 'D#': 3, Eb: 3, E: 4, F: 5, 'F#': 6, 
 export const nm = (s) => { const m = /^([A-G](?:#|b)?)(-?\d)$/.exec(s); return m ? 12 * (+m[2] + 1) + NOTE[m[1]] : null }
 /* 악기: 페이지 · 현(열린 현 MIDI) · 길이 상한(초 — 활 · 피치카토) */
 export const INST = {
-  violin: { page: 'MISviolin2012.html', notes: 'MIS-Pitches-2012/MISViolin2012.html', title: '바이올린', strings: { G: 55, D: 62, A: 69, E: 76 }, cap: { arco: 4, pizz: 1.4 } },
-  viola: { page: 'MISviola2012.html', notes: 'MIS-Pitches-2012/MISViola2012.html', title: '비올라', strings: { C: 48, G: 55, D: 62, A: 69 }, cap: { arco: 4, pizz: 1.6 } },
-  cello: { page: 'MIScello2012.html', notes: 'MIS-Pitches-2012/MISCello2012.html', title: '첼로', strings: { C: 36, G: 43, D: 50, A: 57 }, cap: { arco: 4.5, pizz: 2 } },
-  dbass: { page: 'MISdoublebass2012.html', notes: 'MIS-Pitches-2012/MISDoubleBass2012.html', title: '더블베이스', strings: { C: 24, E: 28, A: 33, D: 38, G: 43 }, cap: { arco: 4.5, pizz: 2.4 } }, /* C 현 = C 확장(C1 ~ Eb1) */
+  violin: { page: 'MISviolin2012.html', notes: 'MIS-Pitches-2012/MISViolin2012.html', title: '바이올린', strings: { G: 55, D: 62, A: 69, E: 76 }, cap: { arco: 3.2, pizz: 1.4 } },
+  viola: { page: 'MISviola2012.html', notes: 'MIS-Pitches-2012/MISViola2012.html', title: '비올라', strings: { C: 48, G: 55, D: 62, A: 69 }, cap: { arco: 3.2, pizz: 1.6 } },
+  cello: { page: 'MIScello2012.html', notes: 'MIS-Pitches-2012/MISCello2012.html', title: '첼로', strings: { C: 36, G: 43, D: 50, A: 57 }, cap: { arco: 3.6, pizz: 2 } },
+  dbass: { page: 'MISdoublebass2012.html', notes: 'MIS-Pitches-2012/MISDoubleBass2012.html', title: '더블베이스', strings: { C: 24, E: 28, A: 33, D: 38, G: 43 }, cap: { arco: 3.6, pizz: 2.4 } }, /* C 현 = C 확장(C1 ~ Eb1) */
 }
 /* 파일 이름 → { inst, art, dyn, str, lo, hi } — 두 가지 순서가 섞여 있어요(Violin.arco.ff.sulA.A4B4 · Viola.arco.sulA.ff.A4B4) */
 export function parseName(file) {
@@ -45,8 +45,8 @@ async function get(url, as = 'buf') {
 const links = (html) => [...html.matchAll(/href\s*=\s*"([^"]+)"/gi)].map((m) => new URL(m[1].replace(/&amp;/g, '&'), BASE).href.replace(/%20/g, ' '))
 
 /* ---------------- 오디오 */
-function decode(file) {
-  const r = spawnSync('ffmpeg', ['-v', 'error', '-i', file, '-ac', '2', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 })
+function decode(file, srFix = 0) {
+  const r = spawnSync('ffmpeg', ['-v', 'error', '-i', file, ...(srFix ? ['-af', `asetrate=${srFix},aresample=${SR}`] : []), '-ac', '2', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 }) /* srFix = 머리글 표본율이 틀린 파일(비올라 반음계 — 96 kHz 소리에 44.1 kHz 머리글: 모든 음이 13.5 반음 낮게 · 2.18 배 길게)을 진짜 표본율로 다시 읽기 */
   if (r.status !== 0) throw new Error('ffmpeg 해독 실패: ' + file + ' ' + r.stderr)
   const b = r.stdout, f = new Float32Array(b.buffer, b.byteOffset, b.length / 4), n = f.length / 2, L = new Float32Array(n), R = new Float32Array(n)
   for (let i = 0; i < n; i++) { L[i] = f[2 * i]; R[i] = f[2 * i + 1] }
@@ -74,10 +74,11 @@ export function segment(chs, { on = -40, off = -52, hold = 0.12, minLen = 0.12 }
   const H = Math.round(SR * 0.01), n = chs[0].length, F = Math.floor(n / H), db = new Float64Array(F)
   for (let f = 0; f < F; f++) { let s = 0; for (let i = f * H; i < (f + 1) * H; i++) { const a = chs[0][i], b = chs[1][i]; s += a * a + b * b } db[f] = 10 * Math.log10(s / (2 * H) + 1e-20) }
   let top = -200; for (const v of db) if (v > top) top = v
+  const fl = Float64Array.from(db).sort()[Math.floor(F * 0.1)], ON = Math.max(top + on, fl + 16), OFF = Math.max(top + off, fl + 8) /* 잡음 바닥(10 백분위) 위로 — 조용한 파일(mf 꼭대기 −28 dB)에서 꺼짐 문턱이 바닥 아래라 음이 붙던 것 */
   const segs = [], hf = Math.round(hold / 0.01); let st = -1, low = 0
   for (let f = 0; f < F; f++) {
-    if (st < 0) { if (db[f] > top + on) { st = f; low = 0 } continue }
-    if (db[f] < top + off) { low++; if (low >= hf) { segs.push([st, f - low + 1]); st = -1 } } else low = 0
+    if (st < 0) { if (db[f] > ON) { st = f; low = 0 } continue }
+    if (db[f] < OFF) { low++; if (low >= hf) { segs.push([st, f - low + 1]); st = -1 } } else low = 0
   }
   if (st >= 0) segs.push([st, F])
   return segs.filter(([a, b]) => (b - a) * 0.01 >= minLen).map(([a, b]) => ({ s: Math.max(0, a * H - Math.round(SR * 0.02)), e: Math.min(n, b * H) }))
@@ -86,16 +87,16 @@ export function segment(chs, { on = -40, off = -52, hold = 0.12, minLen = 0.12 }
 function envStats(chs) { const H = 480, F = Math.floor(chs[0].length / H), d = []; for (let f = 0; f < F; f++) { let s = 0; for (let i = f * H; i < (f + 1) * H; i++) s += chs[0][i] * chs[0][i] + chs[1][i] * chs[1][i]; d.push(10 * Math.log10(s / (2 * H) + 1e-20)) } d.sort((a, b) => a - b); const q = (x) => +d[Math.floor(x * (d.length - 1))].toFixed(1); return { top: q(1), p10: q(0.1), p50: q(0.5), p90: q(0.9) } }
 const toMidi = (f) => (f > 0 ? 69 + 12 * Math.log2(f / 440) : null)
 /* 조각의 음높이: 시작 0.15 초 뒤 · 가운데 · 3/4 세 곳의 중앙값(활 시작 · 끝의 흔들림을 피함) */
-export function segPitch(chs, g) {
+export function segPitch(chs, g, pizz = false) {
   const mono = new Float32Array(g.e - g.s); for (let i = 0; i < mono.length; i++) mono[i] = chs[0][g.s + i] + chs[1][g.s + i]
-  const L = mono.length, at = [Math.round(SR * 0.15), Math.round(L * 0.4), Math.round(L * 0.65)].map((x) => Math.min(Math.max(0, L - 8192), x))
+  const L = mono.length, at = (pizz ? [Math.round(SR * 0.03), Math.round(SR * 0.08), Math.round(SR * 0.14)] : [Math.round(SR * 0.15), Math.round(L * 0.4), Math.round(L * 0.65)]) /* 피치카토는 빨리 사라져서 앞쪽 셋 */.map((x) => Math.min(Math.max(0, L - 8192), x))
   const ms = at.map((s) => toMidi(yinAt(mono, s))).filter((x) => x != null).sort((a, b) => a - b)
   return ms.length ? ms[Math.floor(ms.length / 2)] : null
 }
 /* 이름 붙이기: 조각 수 = 범위 음 수면 순서대로(YIN 이 ±0.6 반음 · 옥타브 오차 안에서 맞는지 확인) · 아니면 YIN 반올림으로(범위 안 · 같은 음은 긴 조각) */
 export function label(segs, pitches, lo, hi) {
   const want = hi - lo + 1, near = (p, m) => p != null && [0, 12, -12, 19, 24].some((o) => Math.abs(p - o - m) < 0.6)
-  if (segs.length === want) { const ok = segs.every((g, i) => pitches[i] == null || near(pitches[i], lo + i)); if (ok) return { how: 'order', notes: segs.map((g, i) => ({ ...g, midi: lo + i, det: pitches[i] })) } }
+  if (segs.length === want) { const ok = segs.every((g, i) => pitches[i] == null || near(pitches[i], lo + i)); if (ok) return { how: 'order', notes: segs.map((g, i) => ({ ...g, midi: lo + i, det: pitches[i] != null && Math.abs(pitches[i] - lo - i) < 0.6 ? pitches[i] : null })) } } /* 옥타브 틀린 YIN 값은 센트 기록에 안 씀 */
   const best = new Map()
   segs.forEach((g, i) => { const p = pitches[i]; if (p == null) return; const m = Math.round(p); if (m < lo - 3 || m > hi + 3 || Math.abs(p - m) > 0.45) return; /* 파일 이름 범위가 실제와 조금 다른 것이 있음(예: sulG.C4B5 에 12음) → ± 3 반음 여유 */ const o = best.get(m); if (!o || g.e - g.s > o.e - o.s) best.set(m, { ...g, midi: m, det: p }) })
   return { how: 'yin', notes: [...best.values()].sort((a, b) => a.midi - b.midi) }
@@ -129,10 +130,12 @@ async function main() {
       const p = parseName(L.url); if (!p) { report[id].bad.push('이름: ' + L.url.split('/').pop()); continue }
       let path = L.local
       if (!path) { path = join(SRC, id, L.url.split('/').pop()); if (!existsSync(path)) { mkdirSync(join(SRC, id), { recursive: true }); writeFileSync(path, await get(L.url)) } }
-      const raw = readFileSync(path), chs = decode(path); sources.push({ url: L.url, sha256: sha(raw), bytes: raw.length })
-      const segs = segment(chs, p.art === 'pizz' ? { off: -50, hold: 0.08, minLen: 0.06 } : {}), pit = segs.map((g) => segPitch(chs, g))
+      const raw = readFileSync(path), so = p.art === 'pizz' ? { off: -50, hold: 0.08, minLen: 0.06 } : {}, pz = p.art === 'pizz'; sources.push({ url: L.url, sha256: sha(raw), bytes: raw.length })
+      let chs = decode(path), segs = segment(chs, so), pit = segs.map((g) => segPitch(chs, g, pz))
+      { const v = pit.filter((x) => x != null).sort((a, b) => a - b), med = v.length ? v[Math.floor(v.length / 2)] : null, sh = 12 * Math.log2(96000 / 44100)
+        if (med != null && !L.one && Math.abs((p.lo + p.hi) / 2 - med - sh) < 3.5) { chs = decode(path, 96000); segs = segment(chs, so); pit = segs.map((g) => segPitch(chs, g, pz)); report[id].srFix = (report[id].srFix || 0) + 1 } } /* 가운데 음이 이름보다 13.5 반음(96/44.1) 낮으면 표본율 고침 */
       let lab
-      if (L.one) { let b = -1; segs.forEach((g, i) => { if (b < 0 || g.e - g.s > segs[b].e - segs[b].s) b = i }); const pp = b >= 0 ? pit[b] : null, near = pp == null || [0, 12, -12, 19, 24].some((o) => Math.abs(pp - o - p.lo) < 0.6); lab = { how: 'one', notes: b >= 0 && near ? [{ ...segs[b], midi: p.lo, det: pp != null && Math.abs(pp - p.lo) < 0.6 ? pp : null }] : [] } }
+      if (L.one) { let b = -1; segs.forEach((g, i) => { if (b < 0 || g.e - g.s > segs[b].e - segs[b].s) b = i }); const pp = b >= 0 ? pit[b] : null, near = pp == null || [0, 12, -12, 19, 24].some((o) => Math.abs(pp - o - p.lo) < 0.6); if (!near) report[id].offName = (report[id].offName || 0) + 1; lab = { how: 'one', notes: b >= 0 ? [{ ...segs[b], midi: p.lo, det: pp != null && Math.abs(pp - p.lo) < 0.6 ? pp : null }] : [] } } /* 한 음씩 파일 = Iowa 가 자르고 이름 붙임 → 이름을 믿음(YIN 이 못 맞힌 수만 기록 · 재생 음높이는 앱 시험 unit247 이 다시 봄) */
       else lab = label(segs, pit, p.lo, p.hi)
       if (report[id].diag.length < 8 && !L.one && lab.notes.length < p.hi - p.lo + 1) report[id].diag.push({ f: L.url.split('/').pop(), sec: +(chs[0].length / SR).toFixed(1), ...envStats(chs), segs: segs.slice(0, 30).map((g, i) => [+(g.s / SR).toFixed(2), +((g.e - g.s) / SR).toFixed(2), pit[i] == null ? null : +pit[i].toFixed(2)]) })
       report[id].how[lab.how] = (report[id].how[lab.how] || 0) + 1
