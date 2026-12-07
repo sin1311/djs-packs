@@ -1,6 +1,6 @@
 {
  "format": "djs-amb/2",
- "made": "2026-12-06",
+ "made": "2026-12-07",
  "ledger": "a9a84d734b64935804baf2a134e906005188b685",
  "rules": "djs-packs scripts/amb-pack.mjs · amb-packlib.mjs(시험 amb-packlib.test.mjs)",
  "note": "장면 소리 팩 v3 — 장부(amb-v3-ledger)에서 통과한 원본만 · 원본에서 한 번만 인코딩(손실 원본 B 는 한 번 더 손실) · 출처마다 권리 근거가 다름(credits.json · licenses/) · 학습 금지 표시(no_training)가 있는 원본은 어떤 모델 학습에도 쓰지 않음",
@@ -14,11 +14,11 @@
  "kinds": {
   "waves": {
    "file": "waves.ogg",
-   "sha256": "03ca8008159e46ef478c38a6390977ec9485e17b293156dfb5c7166d5131bff5",
+   "sha256": "752048c665f5a0d7ee2c4cbf556e78e4eae67788516fc33e494f8b982a199a91",
    "bytes": 1294085,
    "kbps": 64,
    "file_hq": "waves.hq.ogg",
-   "sha256_hq": "c5541cd00793cf339d2897add75f40ac0264d998d74b4ab769713ddb8fffd440",
+   "sha256_hq": "26e69145fa90089bba3ef7a937063e79cef89e096787dfba2e1325b860560cc8",
    "bytes_hq": 3356027,
    "kbps_hq": 160,
    "channels": 2,
@@ -556,9 +556,13 @@
    ],
    "play": {
     "file": "waves.play.ogg",
-    "sha256": "0454ff9492b5ab5b43f8007b95931316b1abfe9e14568b76f9766ad7b60dcae5",
+    "sha256": "aeb355c195701c88004f35a2025e4464eae53b93f81724e36542423a2a8a8f0e",
     "bytes": 531383,
     "kbps": 64,
+    "file_hq": "waves.play.hq.ogg",
+    "sha256_hq": "1c05816ab7963e461fe5f3ea4a43d024abe393e3da7973dbad4ebae86839d279",
+    "bytes_hq": 1371434,
+    "kbps_hq": 160,
     "sec": 75.53,
     "segs": [
      {
@@ -630,11 +634,11 @@
   },
   "rain": {
    "file": "rain.ogg",
-   "sha256": "e73bdc74acaf458709cce4f259013dac8dd4e1507d9567c72dc5cb69d259e60f",
-   "bytes": 710297,
+   "sha256": "013da338b5da70ff097fe7b36d298ad991aa31a544520fb6ddfea24b3ebeb512",
+   "bytes": 710296,
    "kbps": 128,
    "file_hq": "rain.hq.ogg",
-   "sha256_hq": "77afe16ff3b80e71f417c931f31a6d078537b41f4a57775cc215ab6579334dd3",
+   "sha256_hq": "0500882ca2c2671379ca9f298997713e437db6cf336c8d1f2540526d84205a89",
    "bytes_hq": 892064,
    "kbps_hq": 160,
    "channels": 2,
@@ -890,9 +894,13 @@
    ],
    "play": {
     "file": "rain.play.ogg",
-    "sha256": "e73bdc74acaf458709cce4f259013dac8dd4e1507d9567c72dc5cb69d259e60f",
-    "bytes": 710297,
+    "sha256": "013da338b5da70ff097fe7b36d298ad991aa31a544520fb6ddfea24b3ebeb512",
+    "bytes": 710296,
     "kbps": 128,
+    "file_hq": "rain.play.hq.ogg",
+    "sha256_hq": "0500882ca2c2671379ca9f298997713e437db6cf336c8d1f2540526d84205a89",
+    "bytes_hq": 892064,
+    "kbps_hq": 160,
     "sec": 48,
     "segs": [
      {
@@ -938,11 +946,11 @@
   },
   "wind": {
    "file": "wind.ogg",
-   "sha256": "ff98143a7873ae3bd2fb39e229e1248bf3e3d8fed465cb0579c14ae550fabe38",
+   "sha256": "7e64497c1b3b0134692cd00d6af479b34f8139db3d437a683e408a26d63823a9",
    "bytes": 163229,
    "kbps": 96,
    "file_hq": "wind.hq.ogg",
-   "sha256_hq": "3ea67f4d81128068bbf11b6138d5989c6a0585b01baa7524293431164b918c86",
+   "sha256_hq": "65e0ebc0221163f781469e1f962d9ea28416fb2800b999077c8c9d2606ae55a0",
    "bytes_hq": 286789,
    "kbps_hq": 160,
    "channels": 2,
@@ -1035,9 +1043,13 @@
    ],
    "play": {
     "file": "wind.play.ogg",
-    "sha256": "ff98143a7873ae3bd2fb39e229e1248bf3e3d8fed465cb0579c14ae550fabe38",
+    "sha256": "7e64497c1b3b0134692cd00d6af479b34f8139db3d437a683e408a26d63823a9",
     "bytes": 163229,
     "kbps": 96,
+    "file_hq": "wind.play.hq.ogg",
+    "sha256_hq": "65e0ebc0221163f781469e1f962d9ea28416fb2800b999077c8c9d2606ae55a0",
+    "bytes_hq": 286789,
+    "kbps_hq": 160,
     "sec": 16,
     "segs": [
      {
@@ -1073,11 +1085,11 @@
   },
   "city": {
    "file": "city.ogg",
-   "sha256": "bef8cd11f78adc3f989d13b373be19128f3418b5a2ab0045e27c52b172324920",
+   "sha256": "06f26a85676912bd62792009dfeeec5a45d8531557eff72c5f78c26ee167f353",
    "bytes": 1870282,
    "kbps": 96,
    "file_hq": "city.hq.ogg",
-   "sha256_hq": "407de76efcf89385877ffc007b34ddf1bfb16b2d63749f44ef3ac3a756928a2b",
+   "sha256_hq": "bc220902eb9573ea4be0207f39452682d4fa4098151245b9c3a9b7b88b0f6b8e",
    "bytes_hq": 3182941,
    "kbps_hq": 160,
    "channels": 2,
@@ -1717,9 +1729,13 @@
    ],
    "play": {
     "file": "city.play.ogg",
-    "sha256": "6613d43ee098bd559d4965d95c4a566b6d3847ce9660c9568af5f5e4bfa76c67",
+    "sha256": "321ea2b042a575d741f70d4dded4b8add559e2b053903df1e53d944b3b8894a6",
     "bytes": 682217,
     "kbps": 96,
+    "file_hq": "city.play.hq.ogg",
+    "sha256_hq": "74a511e6b0ada36796f549b5fd3fb05ca2c72c1c3d72eefc8041bf6bb2aeb698",
+    "bytes_hq": 1160205,
+    "kbps_hq": 160,
     "sec": 64,
     "segs": [
      {
@@ -1770,11 +1786,11 @@
   },
   "birds": {
    "file": "birds.ogg",
-   "sha256": "35025e729e77c803886aeb201dd44b82eafbe97e986b1609ef53505c0996622e",
-   "bytes": 1016730,
+   "sha256": "d783870abecfe7410f8d71533ede96a87836cbc9600d0b0ec914606306ade0f8",
+   "bytes": 1016728,
    "kbps": 64,
    "file_hq": "birds.hq.ogg",
-   "sha256_hq": "c4ad5117d066dee0768257f61baad5cb91731e97071e98f5833aee788afec018",
+   "sha256_hq": "b5bbcd0390195344117d5c14f4713ce2fd558bcd521e11737f4c12fb976f1fff",
    "bytes_hq": 1488857,
    "kbps_hq": 96,
    "channels": 2,
@@ -2265,9 +2281,13 @@
    ],
    "play": {
     "file": "birds.play.ogg",
-    "sha256": "bc9ef88bc1fd6b51a0274bd98fc4a3d5e4c17e3c7a91195ee31431c13c1839da",
+    "sha256": "51868069cb688e5069fa3497c2534a572ca7154545489c4b1fae816aae74ff71",
     "bytes": 427821,
     "kbps": 64,
+    "file_hq": "birds.play.hq.ogg",
+    "sha256_hq": "87aaf927f207fdc6d3c6e1b09b8229d8e700db41651b4896a89edad610c984b5",
+    "bytes_hq": 621984,
+    "kbps_hq": 96,
     "sec": 48,
     "segs": [
      {
@@ -2382,11 +2402,11 @@
   },
   "stream": {
    "file": "stream.ogg",
-   "sha256": "d389af7e47c89bd0196268942f03b443af4b2670f146db3d0ba2eea3bcc4ea49",
+   "sha256": "21bee1073788dfb8c9794aca7a47a2b51dcc636494066cb8857a64be9decdf1c",
    "bytes": 950851,
    "kbps": 64,
    "file_hq": "stream.hq.ogg",
-   "sha256_hq": "d389af7e47c89bd0196268942f03b443af4b2670f146db3d0ba2eea3bcc4ea49",
+   "sha256_hq": "21bee1073788dfb8c9794aca7a47a2b51dcc636494066cb8857a64be9decdf1c",
    "bytes_hq": 950851,
    "kbps_hq": 64,
    "channels": 2,
@@ -3007,9 +3027,13 @@
    ],
    "play": {
     "file": "stream.play.ogg",
-    "sha256": "906a0ffa5a911186980fb4c8489219dbce44dca19281dc1fbcd71bc9e2f295d5",
+    "sha256": "0f9d4220f183c00538a91d4adaedd2887c30a13aa297ee940b63fafdd7c0812a",
     "bytes": 288665,
     "kbps": 64,
+    "file_hq": "stream.play.ogg",
+    "sha256_hq": "0f9d4220f183c00538a91d4adaedd2887c30a13aa297ee940b63fafdd7c0812a",
+    "bytes_hq": 288665,
+    "kbps_hq": 64,
     "sec": 48,
     "segs": [
      {
@@ -3128,12 +3152,12 @@
   },
   "fire": {
    "file": "fire.ogg",
-   "sha256": "59bba8c99ebc8a84786164f80ad3114e00f10a9f8a22f8efdfc5a35059d31c19",
-   "bytes": 516582,
+   "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
+   "bytes": 516584,
    "kbps": 128,
    "file_hq": "fire.hq.ogg",
-   "sha256_hq": "4423086558cf934719f1754a0315229729e429f589f040cbc627c261f451ca81",
-   "bytes_hq": 650403,
+   "sha256_hq": "351c08dae82c03f2207d677f639cdf1d3ac994e18d773d89a1bc383cbde11fb0",
+   "bytes_hq": 650407,
    "kbps_hq": 160,
    "channels": 2,
    "near": false,
@@ -3309,9 +3333,13 @@
    ],
    "play": {
     "file": "fire.play.ogg",
-    "sha256": "59bba8c99ebc8a84786164f80ad3114e00f10a9f8a22f8efdfc5a35059d31c19",
-    "bytes": 516582,
+    "sha256": "7a9a8024b1a787376983b29aeb32d9056ad9a4a40339101fa13fe710feedda51",
+    "bytes": 516584,
     "kbps": 128,
+    "file_hq": "fire.play.hq.ogg",
+    "sha256_hq": "351c08dae82c03f2207d677f639cdf1d3ac994e18d773d89a1bc383cbde11fb0",
+    "bytes_hq": 650407,
+    "kbps_hq": 160,
     "sec": 32.87,
     "segs": [
      {
@@ -3354,11 +3382,11 @@
   },
   "thunder": {
    "file": "thunder.ogg",
-   "sha256": "5b0756829889b2bf520f4090f5918258adcf4f4d2bd52b7edcdb484262038a6e",
+   "sha256": "fccd0849ae5b82bb37a3e680f3d4a7e3054d093b5223c901004c32ff83329467",
    "bytes": 3053386,
    "kbps": 160,
    "file_hq": "thunder.hq.ogg",
-   "sha256_hq": "5b0756829889b2bf520f4090f5918258adcf4f4d2bd52b7edcdb484262038a6e",
+   "sha256_hq": "fccd0849ae5b82bb37a3e680f3d4a7e3054d093b5223c901004c32ff83329467",
    "bytes_hq": 3053386,
    "kbps_hq": 160,
    "channels": 2,
@@ -3849,9 +3877,13 @@
    ],
    "play": {
     "file": "thunder.play.ogg",
-    "sha256": "c29519a377a4b78235342a5ac36929acfaae9fe284f24a6276cf231ed4a9f92d",
-    "bytes": 1198915,
+    "sha256": "1d14e8bfe34cb99ea118593de8e21eca16d540fe871486e7c33eb943649a953c",
+    "bytes": 1198916,
     "kbps": 160,
+    "file_hq": "thunder.play.ogg",
+    "sha256_hq": "1d14e8bfe34cb99ea118593de8e21eca16d540fe871486e7c33eb943649a953c",
+    "bytes_hq": 1198916,
+    "kbps_hq": 160,
     "sec": 65.69,
     "segs": [
      {
@@ -4006,11 +4038,11 @@
   },
   "insects": {
    "file": "insects.ogg",
-   "sha256": "a57b6b448b785db2f10847b95776e9d9516c892a327fb1ccfc7d02eb61a713a8",
+   "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
    "bytes": 776254,
    "kbps": 128,
    "file_hq": "insects.hq.ogg",
-   "sha256_hq": "e870ec8f8cfe3df420b16acef7e2ae6da62e546cba4a68a89f2cd89973fc9595",
+   "sha256_hq": "9c7cc211076137e24235697ce93b2617c12f3978d2158de892080ea505e5060c",
    "bytes_hq": 947532,
    "kbps_hq": 160,
    "channels": 2,
@@ -4313,9 +4345,13 @@
    ],
    "play": {
     "file": "insects.play.ogg",
-    "sha256": "a57b6b448b785db2f10847b95776e9d9516c892a327fb1ccfc7d02eb61a713a8",
+    "sha256": "5765849db70bf0aae685c3f80fe6ef5a99001cc5894ed1531937669d6abe362b",
     "bytes": 776254,
     "kbps": 128,
+    "file_hq": "insects.play.hq.ogg",
+    "sha256_hq": "9c7cc211076137e24235697ce93b2617c12f3978d2158de892080ea505e5060c",
+    "bytes_hq": 947532,
+    "kbps_hq": 160,
     "sec": 64,
     "segs": [
      {
@@ -4370,11 +4406,11 @@
   },
   "typing": {
    "file": "typing.ogg",
-   "sha256": "112bed4e8b6969390130e3b66e0c23ad11b1272dd140d18a5d120459c807c67b",
+   "sha256": "6f26b7a4358197e76462ee84083f3b7e7eb6e4c049bc0fcb1049175e67dc0169",
    "bytes": 681923,
    "kbps": 32,
    "file_hq": "typing.hq.ogg",
-   "sha256_hq": "0c5219904ba3f1c514ccb6ade45d82133d40ce6a1c8d5bd71c41bf43a056cade",
+   "sha256_hq": "db7fe5d934a1b96f5244bb6c0c5c57754abbdd44e53e8760c361a048f53b9ca5",
    "bytes_hq": 1060607,
    "kbps_hq": 48,
    "channels": 1,
@@ -5100,9 +5136,13 @@
    ],
    "play": {
     "file": "typing.play.ogg",
-    "sha256": "f140e58156334b0ded4bbc7b4369ed1ee0c544aac0ba7179dba44c53bcfb2c13",
+    "sha256": "d2b9d67fabb4c504172acbfac0df181694a7501193e86653e990acbbdae0ccf3",
     "bytes": 288020,
     "kbps": 32,
+    "file_hq": "typing.play.hq.ogg",
+    "sha256_hq": "3a335a79d9cf34652ae0f895b4302518b3fb34081edeab91be820d0f15e61295",
+    "bytes_hq": 460428,
+    "kbps_hq": 48,
     "sec": 68.6,
     "segs": [
      {
@@ -5225,11 +5265,11 @@
   },
   "paper": {
    "file": "paper.ogg",
-   "sha256": "aea9b20feeefa6e8da9ca26319b813ef6270beb9ef159a60191de61aff3d1068",
+   "sha256": "adbb82fb84c958bae3effb28bea544d526e5ebe92449e4144e8c3b1092364696",
    "bytes": 303362,
    "kbps": 32,
    "file_hq": "paper.hq.ogg",
-   "sha256_hq": "a141c781985358607f09e1c7d88b0dfaec6912f5bd50ef5969a66004cc0b9303",
+   "sha256_hq": "112ace1e41fa1b2adacc1098674070808ad9b3f800964a9190f077c775c407ba",
    "bytes_hq": 466207,
    "kbps_hq": 48,
    "channels": 1,
@@ -5626,9 +5666,13 @@
    ],
    "play": {
     "file": "paper.play.ogg",
-    "sha256": "8cb2bfb9dc7503060ea2512d26bdea9082351f4e2189c5462daa050b5622a056",
+    "sha256": "a3312c329756bb7da4d3f993d52fb7496e7849e79627a89b01667fbb2ebef655",
     "bytes": 213150,
     "kbps": 32,
+    "file_hq": "paper.play.hq.ogg",
+    "sha256_hq": "10c2b84556a9f06d03a11e62ed923c69dbd03ce639c65fe314b75377dc416f4f",
+    "bytes_hq": 328235,
+    "kbps_hq": 48,
     "sec": 53.39,
     "segs": [
      {
@@ -5721,11 +5765,11 @@
   },
   "cups": {
    "file": "cups.ogg",
-   "sha256": "ddff14419d7bcd8d6b5a4f792202b19ccc28c02827bf89cec661b9e39918f47b",
+   "sha256": "72f9bb78521ceccf0ef2401260c02fe633a7aec7e5a975f59d0ebb2427944b14",
    "bytes": 134562,
    "kbps": 48,
    "file_hq": "cups.hq.ogg",
-   "sha256_hq": "7ddd9c1681a2b6456118ba0850411c1973bc476d1012d187dceaf035c611998c",
+   "sha256_hq": "8353cec12d854b93935279a053731b94c0eaca69440ce6dd96d277f4654739fe",
    "bytes_hq": 179182,
    "kbps_hq": 64,
    "channels": 1,
@@ -5878,9 +5922,13 @@
    ],
    "play": {
     "file": "cups.play.ogg",
-    "sha256": "ddff14419d7bcd8d6b5a4f792202b19ccc28c02827bf89cec661b9e39918f47b",
+    "sha256": "72f9bb78521ceccf0ef2401260c02fe633a7aec7e5a975f59d0ebb2427944b14",
     "bytes": 134562,
     "kbps": 48,
+    "file_hq": "cups.play.hq.ogg",
+    "sha256_hq": "8353cec12d854b93935279a053731b94c0eaca69440ce6dd96d277f4654739fe",
+    "bytes_hq": 179182,
+    "kbps_hq": 64,
     "sec": 24.63,
     "segs": [
      {

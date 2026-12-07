@@ -1,4 +1,4 @@
-# 장면 소리 팩 v3 (djs-amb/2 · 2026-12-06)
+# 장면 소리 팩 v3 (djs-amb/2 · 2026-12-07)
 
 - 만든 곳: djs-packs `scripts/amb-pack.mjs` · 장부 `amb-v3-ledger` a9a84d734b64935804baf2a134e906005188b685
 - 종류: waves · rain · wind · city · birds · stream · fire · thunder · insects · typing · paper · cups (나머지 종류는 앱이 합성으로)
