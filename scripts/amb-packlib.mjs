@@ -103,6 +103,7 @@ export function gridChoose(rows, origBw) { const s = [...rows].sort((a, b) => a.
 /* 권리 근거(P7): 장부 줄 → 근거 종류 · 공식 주소 · 크레딧 */
 export function rightsBasis(r) { const l = String(r.license || '').toLowerCase(), mod = '잘라냄 · 20 Hz 고역 통과 · 크기 맞춤 · Opus 로 다시 인코딩(djs-packs scripts/amb-pack.mjs)'
   if (/^cc0/.test(l)) return { basis: 'cc0', license_url: 'https://creativecommons.org/publicdomain/zero/1.0/', credit_required: false, modified: mod }
+  if (/^pdm/.test(l) && r.human && r.human.rights_ok && r.human.basis === 'pd-author' && /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(String(r.landing || ''))) return { basis: 'pd-author', license_url: r.landing, credit_required: false, modified: mod } /* 12-08 위키미디어 "Public domain" 틀 중 작성자 본인 포기(PD-author · pdsounds.org 옮김) — PDM 공식 주소를 달면 틀린 표시라 원본 페이지(포기 문구 · 대체 허락이 적힘)를 근거로 */
   if (/^pdm/.test(l)) return { basis: 'pdm', license_url: 'https://creativecommons.org/publicdomain/mark/1.0/', credit_required: false, modified: mod }
   if (/^pd/.test(l) && /nps/.test(String(r.provider || '')) && /^https:\/\/www\.nps\.gov\//.test(String(r.license_url || ''))) return { basis: 'us-gov-pd', license_url: r.license_url, credit_required: false, credit_requested: 'National Park Service', credit_text: `${r.title} — National Park Service (${r.creator})`, modified: mod }
   if (/^(cc-)?by(-[\d.]+)?$/.test(l) && /creativecommons\.org\/licenses\/by\//.test(String(r.license_url || ''))) return { basis: 'by', license_url: r.license_url, credit_required: true, credit_text: `"${r.title}" — ${r.creator} — CC BY ${r.license_version || ''} — ${r.landing} — ${mod}`.replace(/\s+—\s+—/g, ' —'), modified: mod }
@@ -117,7 +118,7 @@ export function checkPack(m, kinds) { const bad = []
     for (const g of o.grains || []) if (!(g.len >= 2.45)) bad.push(k + ' 조각 길이')
     if (![1, 2].includes(o.channels)) bad.push(k + ' 채널')
     if (!(o.sources || []).length) bad.push(k + ' 출처 없음')
-    for (const s of o.sources || []) { if (!['cc0', 'pdm', 'us-gov-pd', 'by'].includes(s.basis)) bad.push(k + ' 권리 근거 ' + s.id); if (s.basis === 'by' && !s.credit_text) bad.push(k + ' BY 크레딧 ' + s.id); if (!/^[0-9a-f]{64}$/.test(s.orig_sha256 || '')) bad.push(k + ' 원본 sha ' + s.id) }
+    for (const s of o.sources || []) { if (!['cc0', 'pdm', 'pd-author', 'us-gov-pd', 'by'].includes(s.basis)) bad.push(k + ' 권리 근거 ' + s.id); if (s.basis === 'by' && !s.credit_text) bad.push(k + ' BY 크레딧 ' + s.id); if (!/^[0-9a-f]{64}$/.test(s.orig_sha256 || '')) bad.push(k + ' 원본 sha ' + s.id) }
     const ids = new Set((o.sources || []).map((s) => s.id)); for (const g of o.segments || []) if (!ids.has(g.src)) bad.push(k + ' 구간 출처 ' + g.src)
     { const pl = o.play, S = o.segments || []; if (!pl || !pl.file || !/^[0-9a-f]{64}$/.test(pl.sha256 || '') || !(pl.segs || []).length || pl.segs.length > 16) bad.push(k + ' 재생 묶음'); else { let t = 0; for (const q of pl.segs) { if (!S[q.i] || Math.abs(S[q.i].len - q.len) > 0.011 || Math.abs(q.t0 - t) > 0.011) bad.push(k + ' 재생 구간 ' + q.i); t += q.len } if (!(pl.sec >= t - 0.02)) bad.push(k + ' 재생 길이') } } /* ⓐ-4 재생 묶음: 구간 번호가 있고 · 길이 같음 · 이어 붙인 자리 그대로 · 16개 이하(앱 은행 구역 = 16 × 종류 + 번호) */
   }
