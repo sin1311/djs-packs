@@ -77,7 +77,7 @@ export function exclude(rec, { final = true, role = 'bed' } = {}) { /* 12-06 rol
   if (/pixabay|mixkit|zapsplat|soundsnap|epidemic sound|envato|audiojungle|storyblocks/i.test(prov)) why.push('안 쓰는 출처의 사본(픽사베이 · 믹스킷 등 — 단독 재배포 금지 약관)')
   if (/sunset editorial|usc cinema|sound ideas|hollywood edge|bbc sound effects|sonniss|boom library|pro sound effects/i.test(prov)) why.push('효과음 라이브러리 사본(권리 사슬 불명)')
   if (rec.hold && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — ' + rec.hold)
-  if (/^pdm|public-domain-mark/.test(String(rec.license || '').toLowerCase()) && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — 공유 저작물 "표시"(PDM)는 권리 포기가 아님 · 최근 녹음이면 표시를 잘못 붙였을 수 있음 · 페이지에서 작성자 포기 문구나 보호 기간 끝남을 확인하기 전엔 보류(12-08 외부 검토 AMB_RIGHTS 2 · 원래 팩에 든 위키미디어 7개는 pdsounds.org 작성자 포기 = amb-human.json)')
+  if (/^pdm|public-domain-mark/.test(String(rec.license || '').toLowerCase()) && !(rec.human && rec.human.rights_ok)) why.push('사람 확인 필요 — 공유 저작물 "표시"(PDM)는 권리 포기가 아님 · 최근 녹음이면 표시를 잘못 붙였을 수 있음 · 페이지에서 작성자 포기 문구나 보호 기간 끝남을 확인하기 전엔 보류(12-08 외부 검토 AMB_RIGHTS 2 · 팩의 위키미디어 7개 중 5개는 pdsounds.org 작성자 포기 = amb-human.json · 타자 2개는 작성자 이름 어긋남으로 보류 — 12-08 챗지피티 6)')
   if (rec.human && rec.human.rights_ok === false) why.push('사람 확인: 권리 안 됨 — ' + String(rec.human.evidence || '').slice(0, 80))
   if (rec.page && rec.page.ok === false) why.push('원본 페이지 확인 실패: ' + (rec.page.why || ''))
   if (/\.(mid|midi|kar|pdf|svg|png|jpe?g|gif|tiff?|ogv|mp4|mov)(\?|$)/i.test(rec.url || '')) why.push('오디오 녹음 아님(MIDI · 그림 · 영상 파일)')
