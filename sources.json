@@ -1,0 +1,2251 @@
+{
+ "sources": [
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_pp_rr1.wav",
+   "sha256": "a0b622090a8fc07c369b81ed80d4bea1fb1d4e60ba9721b17a700d6d2da51ef4",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_pp_rr2.wav",
+   "sha256": "489d19549c77d0729fa5b5fa5c25b6c4033fa144bfa858f136e859dbbd70f6c4",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_pp_rr3.wav",
+   "sha256": "baa86ed38abdb10d28317d0ed3d47cff544b772e09c40b82cf2c3dad0f84daea",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_p_rr1.wav",
+   "sha256": "11ec8c37d9510d1b23416a611e34c4c6212afa5d51edc51e02768b5b2350f120",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_p_rr2.wav",
+   "sha256": "d08cb139e3c21874210cfded463e42d434576cccf353dc7f18b2db312a37f7a4",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_p_rr3.wav",
+   "sha256": "44226046b4c145fcca1fb5d5901c78659c68c6726b21b691e9326a842e0f5167",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_f_rr1.wav",
+   "sha256": "6a51d063354b0cdc1a6f36d97b6110a6aafb5a88bd97646999997080e0d8bb49",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_f_rr2.wav",
+   "sha256": "733f77f2acb8da9aeec5829e03429c14a651df1e8ab554d58cd34e6e0162b052",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_f_rr3.wav",
+   "sha256": "c9f44d6275e150d6769aff0f7a916e040580c183700f436b0a78639504d5d6ba",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_ff_rr1.wav",
+   "sha256": "f0ec51ed1352a444ba24f8f9a7c4d489bcbe092c8784277ad978db61f7ece679",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_ff_rr2.wav",
+   "sha256": "2c2972d436e1f6ebd3bcfe481e29123049587c3316959a9788f5088a5727388d",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/db2_ff_rr3.wav",
+   "sha256": "40b315c9263467f34df285b2eefa5c3fbb669d57b1e415858483cf6e285e05c2",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_pp_rr1.wav",
+   "sha256": "2c8d85c57e6c817cc8843592b7dddb6910fa042797e7d5fc5d498207008315cf",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_pp_rr2.wav",
+   "sha256": "1de987dff871c3de0a767ea7607b670d5e6807f6c9edb5b6a2474453d8c43f05",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_pp_rr3.wav",
+   "sha256": "c954ebd47ba7dcd972280f41412170ab77d3340ccb90e2387fb3125f90d0e0b8",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_p_rr1.wav",
+   "sha256": "f70a409ffe1c217faf793366063f5bd62f562d6add7da1a023867dd862436299",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_p_rr2.wav",
+   "sha256": "a48cab9526f7684d495e856c2afa2a30c595ab647073acce2f0ff35b7f0b696e",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_p_rr3.wav",
+   "sha256": "931527bc34035ba24d6dae54912b20598dc7b22f18e3ed9fe872a67b23edb586",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_f_rr1.wav",
+   "sha256": "ab8ea422e3a4210390977d750e7e441bb5d9d3fabcbed5e6702c058ca106e058",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_f_rr2.wav",
+   "sha256": "fd6a79ccccebda2b80f7b9dfabb6f953a6a060062fba484590784aa066d473f8",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_f_rr3.wav",
+   "sha256": "1a49a7dfe3c43763c5bf830bc3adb35470e93b93bfd3fd5a0d22c238df7f7fc3",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_ff_rr1.wav",
+   "sha256": "139e7fa0c1f1e2263996d8664daaafaf926bff47cabf63e0c76a42b70441b2c2",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_ff_rr2.wav",
+   "sha256": "b2d4474a427ae8a196a9d05d498f00b42277fe38ffac2c611baa4644dd7cbaf1",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/e2_ff_rr3.wav",
+   "sha256": "f9a03dc958f02ebd34d06cf1aeafee79b9967776979e3393fd71c5a21dc26f3c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_pp_rr1.wav",
+   "sha256": "5813fbcfe3a54da388e3c72d7b3067a00d9bfdb961644d08f5274d89e139afc7",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_pp_rr2.wav",
+   "sha256": "7a2e0e2010e591d36637278402b68c71963eac59062548096d3cf6ef456c1cc0",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_pp_rr3.wav",
+   "sha256": "ea3c9a9cc0fe7d9e12188d71f83e1754fd382f268fcaceb52c1694aa4f81eebc",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_p_rr1.wav",
+   "sha256": "28c2e486a3899ec650c7d59780acccd3ae37b322b9b4ff6190a93e6bff141ee9",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_p_rr2.wav",
+   "sha256": "67c102fe311f1b84f0075fdbeb8a6e747cbf208a9fa1aa7069865ea69a2b6b3f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_p_rr3.wav",
+   "sha256": "b572901a2f8242555b6fd551bf2201df6eea5ec1b9a2a3b9793a0643b3422b9e",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_f_rr1.wav",
+   "sha256": "ae7199b00fad32a084d3195031fbd8be10713ba9de4b03a27f5c99aaee6eb260",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_f_rr2.wav",
+   "sha256": "e4e86c63e4da9e695b077e22fba2b4611c0f27d308d75db05a37796ada5aab82",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_f_rr3.wav",
+   "sha256": "20a19ba103613fb1922dee6f3487afadb2a47428544a1a85a582fca2bd3f72b3",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_ff_rr1.wav",
+   "sha256": "83f66f8a4146d23bbfaae2db48ba917951d0d36ffabf35e35c9e2e794f96ab58",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_ff_rr2.wav",
+   "sha256": "2ae3e174a4fcb4c05d82626a848f83a361c67bfe9f4ae57a05a4703853516bac",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb2_ff_rr3.wav",
+   "sha256": "44103df05c223964cd223730fe3b0375e90ccc5a2797d365f436d78db7daf9d7",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_pp_rr1.wav",
+   "sha256": "64cd024cbef4721719350fac019cd9d438e0594571d9278cc9dde359e259b299",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_pp_rr2.wav",
+   "sha256": "465fe84e764b39ae5c35d78747a1f2df6e9623f8551c0cd97ed4bfcb13b4de32",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_pp_rr3.wav",
+   "sha256": "f26d194b778d2ebbb1f9f1148b3495ffe5db62a04c32cc4c2c07bb3fd60c28bc",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_p_rr1.wav",
+   "sha256": "090a7c3ad84997af92d41b9176d35ab45db0a663e6087ce7966b9649df1e62f1",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_p_rr2.wav",
+   "sha256": "c6e02ac73fd17cc054295920f1428ed11b51d833d2c585b473907543e8e6c401",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_p_rr3.wav",
+   "sha256": "0882f67b495f2cd484dea1ab288b5e5e60555ab7fa2f6a1796737badc501edd4",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_f_rr1.wav",
+   "sha256": "a82372dfddf56c39ea5879adec1bde79d2f40902fa8fcb75ad2d6f5d90db3bf3",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_f_rr2.wav",
+   "sha256": "c2acdaee792a99df5076df43b81f45b8de110aa95e27aed7ca99a7d447439440",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_f_rr3.wav",
+   "sha256": "d7261055d6e43b2f8ce79ba46e2053dbe6279277ee055a0cafd8e2400784981b",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_ff_rr1.wav",
+   "sha256": "da948b5432378d683dc89d4a877884998c0b38fd7d352fcc85f24900a09d6284",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_ff_rr2.wav",
+   "sha256": "35cdb56987bbafc137662e09c41dc8ec59eed3d29178d7c4a756fcbe26aa3487",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a2_ff_rr3.wav",
+   "sha256": "595a6969bd22540d2190cf484b935e78e6f72fcc38183a74648f15042910662a",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_pp_rr1.wav",
+   "sha256": "df90d2bc8a70c1bf3804ea41e68a21f2535ba2e463fdf975b9f971034d121a1a",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_pp_rr2.wav",
+   "sha256": "31d3d208fc2988ddc06addc0ea44ca947273e2ce2a00f450ad65f386ae698b59",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_pp_rr3.wav",
+   "sha256": "9699efd04dcff0ff5d696eff2ff2ca213eb4056095801d195a8d8455d53385b5",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_p_rr1.wav",
+   "sha256": "c9d7757254ab3587a76e0e3da2791b13784a93611fd7713158cda817c5ae3baf",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_p_rr2.wav",
+   "sha256": "b603fddd4be5918a668931fb29de65431236bbb0402e4f1d62c4c243a5179e02",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_p_rr3.wav",
+   "sha256": "5e113c3a99a853bcd76bbaf935eba642eb08d24d010f69bc46740087b1362805",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_f_rr1.wav",
+   "sha256": "aecf86a56cca457c330e04fab89f1008be44d3d31e48912943ace153089009fb",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_f_rr2.wav",
+   "sha256": "031ca0f31e42974332aff6ec13318aae37460fdefa3a6cb065de5e9e1cee3d59",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_f_rr3.wav",
+   "sha256": "107f2d6f54d7b929785d04280716440ef355db93867bf8aaecc169b874ff54de",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_ff_rr1.wav",
+   "sha256": "7414814bab850dd25e7e282e10f021827a87a0acbdacfe35c06e47581eaa04a7",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_ff_rr2.wav",
+   "sha256": "353bc408718a15c3ed99812b5ae20a12a802daeee783a4a31145e4d679e92a17",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c3_ff_rr3.wav",
+   "sha256": "95f34d3170a3e51394f67affc28dc8dfa39c8aa3d9462f4aa61bd3005f6a7916",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_pp_rr1.wav",
+   "sha256": "6427bd5488746da6443c324807a419a83d770134fbc3cdaf0ada43aea945dbf2",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_pp_rr2.wav",
+   "sha256": "4ecf1c9f793008ce3313cd4c0d042e30c3c1968074eb9b13eb0fbedffc52d90a",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_pp_rr3.wav",
+   "sha256": "9a0bb819500ccb5c8cb2414914491c16bb0e16430ff737dbc2c5c1388761a12c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_p_rr1.wav",
+   "sha256": "d687b3b29d292bc68a46ebecc5fd783b2636cfb3195bf8e871da82a806ec8d35",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_p_rr2.wav",
+   "sha256": "0342fc152b2215ad657bcd2617d634ad338095c88cc11dec328ca4ab0d1d98ea",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_p_rr3.wav",
+   "sha256": "a99c3445811f4a5e02e602d23e299b4dc755756fb9a38a16886f6538f633f37e",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_f_rr1.wav",
+   "sha256": "3271914e197edf34a1c366b22be633e0aaac24cb83f653afdb246ffff48ff178",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_f_rr2.wav",
+   "sha256": "43fc7e28552e256f094fae3fe7cac260c0cb5a6145a25515915cc11d58abfcdd",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_f_rr3.wav",
+   "sha256": "177019b8db61d5101b2acec691f2a4d12f6f5f20599503169d9f6a2317bd7a08",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_ff_rr1.wav",
+   "sha256": "5dfb3de4f868be9315b6e1d024eec0c257300b5940feb4a982374dcb638f8ba2",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_ff_rr2.wav",
+   "sha256": "543e1d2ebc1d8c7bce62fde1999f78ba96c8016a811d6471246bcf622b2ff289",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb3_ff_rr3.wav",
+   "sha256": "19aa3957a32d4590c4e11940b68aac0ca55e3713f7b15c3c5101db538f5b4360",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_pp_rr1.wav",
+   "sha256": "4922d0bbf351d42ffe13a0053096a899911a41643aeee74626c20ce397d24f1f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_pp_rr2.wav",
+   "sha256": "c39805e7f994d9641860e825c7b302441b3990ff6088b893bf37d0cc8a97905e",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_pp_rr3.wav",
+   "sha256": "f75ab5f4fb262fdb16f94736a4f1466dcf343ff4398441cd9ace3ab8cf3f4464",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_p_rr1.wav",
+   "sha256": "4c605f3229d4f43c9ca178c6284741e957f2732886df78aeccf8d862d001b77b",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_p_rr2.wav",
+   "sha256": "5d41331bd0a9dda83d32c3ed4bea0024576e4db7b234ebf05896cc90ba34b610",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_p_rr3.wav",
+   "sha256": "f08490536c08fe83745d8f08e2666de58e0b22110354827cebce676587e63a99",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_f_rr1.wav",
+   "sha256": "595b0f1c18147c72e1cf3e894afdcdd09a5a21922f09d17072eab95bbbf15a09",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_f_rr2.wav",
+   "sha256": "b956020319e370356af5a9efd789072dcd3869b84ea622d6dc884054d25dc70c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_f_rr3.wav",
+   "sha256": "de3e18e1888ed597f961eb861451980cd9156ec1e4fa8f9704989ef4073d3335",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_ff_rr1.wav",
+   "sha256": "2bdcb9be08d75177a8d220591e6fd37430d9f13d72563e5a83d0b7721f4054f3",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_ff_rr2.wav",
+   "sha256": "7565673fd60d9aeea4f6c6b783b18fcb0599a38e4221fbff7b38f087fe3aa817",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb3_ff_rr3.wav",
+   "sha256": "32f78c22f1f15652e92e5141c568f060ac3e09dfc4019bb6d7c6154796b5bbd5",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_pp_rr1.wav",
+   "sha256": "84b1e165a9e15af7ff6c27d53dd1c8a19ded8ecdaff592256bcade830c24ef36",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_pp_rr2.wav",
+   "sha256": "05cf5cc8704e9a6f9a1f138c201e9ef03732410d517e441fc25b6f42c50c50c0",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_pp_rr3.wav",
+   "sha256": "9c0abb3d20289126eec256d2e5d7086a03c41e8954e7e78eb0866c29cf67a26a",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_p_rr1.wav",
+   "sha256": "dcc8e08275c55d4ec3cdd9ed2aed4ce3a64f53d815384f968c1f1cf8657b5350",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_p_rr2.wav",
+   "sha256": "3f127d3ab2758d5c6ced1b2a546881c036bd8bd180b63df1dd0d8ddf115055dc",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_p_rr3.wav",
+   "sha256": "fd8c1770fbfc029739e7f1e20fa21c03fe4dc634c33b00e5de88a4f91f955b1f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_f_rr1.wav",
+   "sha256": "990d071388e30c550391c245957c89109437c8bdc1c6fdc94e3d1cf3ce99443d",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_f_rr2.wav",
+   "sha256": "4c4487ebe094efa2fe4a1545c4de8f0e9f5e1458da4b78ae059884ea718e7d69",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_f_rr3.wav",
+   "sha256": "c94c10b4fa216502de32b0bb9ee9672f47c9d40821097999fafa81d810b220c7",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_ff_rr1.wav",
+   "sha256": "c1b9741db3827a433ac742f8f16a0dca0c079a39528e75d61592dc1643523ef7",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_ff_rr2.wav",
+   "sha256": "ad1926380d8b282a3ba5d031956d542c7a6f410fe9ad5d6f1bab1ce57760054f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a3_ff_rr3.wav",
+   "sha256": "4f3950d82f71850f18d0f5e399e55f7f53ae5fa4206070506ff50702659fd22c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_pp_rr1.wav",
+   "sha256": "9975bf28b9255da5afbd8d1038b5c0b0352fd17050db19b779efd22925842114",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_pp_rr2.wav",
+   "sha256": "27e1052a95bfc319e2cf026a3e5bda27d72c6dad787ee24cb7b7320a1f09ee0b",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_pp_rr3.wav",
+   "sha256": "4d3dd8e5bfa53028a3586c2d9e0e09c2c891fbefb53e14bafccb1684e87d731f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_p_rr1.wav",
+   "sha256": "780976fab1a39299733f4a264c2a08a538bfdb77b35812e275e71c60ecff76fd",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_p_rr2.wav",
+   "sha256": "31a5b620677da8310a0db0f2900a2ec986066c2314023097d47953c895d2d75a",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_p_rr3.wav",
+   "sha256": "bcbfece8adb4afc26081d8bba2c9cff1e78b248b087df3bf2226f679fba12af8",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_f_rr1.wav",
+   "sha256": "80659acdf74f7d6fc39ff3d6d864a5aa3367f5ed25b966093e369367c3f8311b",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_f_rr2.wav",
+   "sha256": "1a7c5a459607c4918d2108837d11b30dc74639478529ce59475fea68c7123bec",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_f_rr3.wav",
+   "sha256": "5de7289c5c8d5085a47e687b89bcdf19c0ec00e05f5d266e3af7a3fddc93371b",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_ff_rr1.wav",
+   "sha256": "2db2db872e184940a1cbfb3ebc5c97784788be84f3344c704b4cf995e89724e1",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_ff_rr2.wav",
+   "sha256": "9a5ae5ae6969db9777c8c7977e6cca8f0725df24366db111c3674b6adb1b1c23",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c4_ff_rr3.wav",
+   "sha256": "2e24608ad5a1872d74322f31047951244afc890cfb9c3a6e2dc506da3a0e6082",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_pp_rr1.wav",
+   "sha256": "e33ce0a4de5583e188f8ac408c8cdb86c7c889011d7d63d19a394b99fd916e2c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_pp_rr2.wav",
+   "sha256": "ef7835975370c81a5c744ae254b4b5c63e49fd2c8451ba5f99149dbf7d29252e",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_pp_rr3.wav",
+   "sha256": "443afda7b4bb17e7937d516a04bee5aefecc7e1e510560d7ea0a8f78f006b737",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_p_rr1.wav",
+   "sha256": "b5351c47618ef30833fd379937c78365a427c88482454dfe005ba41a350011ad",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_p_rr2.wav",
+   "sha256": "f40e23eb2bc397de0d6db3bd7ae6327a50bf813cecead0726b562a7f250f9cce",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_p_rr3.wav",
+   "sha256": "faec50141521295cc10fa6c790e53aee2b4eb87f0db87a527e6bed92b0d56786",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_f_rr1.wav",
+   "sha256": "3435959e638aadf6b9e0af6bdbad5f11b32a4cfa00d86267bdcaf8a06883ee1d",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_f_rr2.wav",
+   "sha256": "acd7612a8e368c36f9465046c318c2b81784bef16ee4862cd04c45b018d3262c",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_f_rr3.wav",
+   "sha256": "dcfdf252b52fae8af90d4888ee67f57c0e99457e6982da3483c85b92392ca2ba",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_ff_rr1.wav",
+   "sha256": "f191dc384b25c6dc5dc442fde66b042dceb8d413bdb8212ac6b12bde6b5d6b69",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_ff_rr2.wav",
+   "sha256": "aba7600ce2981e70951a54b7f3ce2415011803bd2710b6c4324b8c692f21c844",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb4_ff_rr3.wav",
+   "sha256": "d116b93a06daae388dd76c399ff51bedef0ee579822db497d8b0b1ba9eabd09c",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_pp_rr1.wav",
+   "sha256": "7d96497846f15bd7aac95cdd08174e3454f66a48799a9519a8996a70f3d77ad0",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_pp_rr2.wav",
+   "sha256": "270c73abd34ddeffb4e23a29d734e85a0b9a277c944ce099eaf9cbadcab61ace",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_pp_rr3.wav",
+   "sha256": "e62ac7c09c1ec0db2d471a2cf15de4f70ab8f2c68bc41fd7cd936a27521f82a4",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_p_rr1.wav",
+   "sha256": "efb3c05ed932e3ae68af8d82bbad70fa4e82792dbe4a7d35b285ef7405afb0b7",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_p_rr2.wav",
+   "sha256": "111a16d302af6056a8aa74fae35c4c554cda50e25490539fc6b07f8cefc2d065",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_p_rr3.wav",
+   "sha256": "0a1691f43357170a53d4bbec66e708e7fd65609759be2897d12397b998830af5",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_f_rr1.wav",
+   "sha256": "20d23297773af684643e205527dca55807edfbe62c2550900c26c05cbfd076ad",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_f_rr2.wav",
+   "sha256": "1d8bb141ce20bbea05fbd7b7cc0f38f2f941dd958ba1722cd40de003b570c12c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_f_rr3.wav",
+   "sha256": "05edc6bec13b91e75c26182763c764226a5748dd7f9c38667595c6f2890d32d9",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_ff_rr1.wav",
+   "sha256": "cd40ac87265bc6847a24852e7bace11a49ba31ab35fe12090fa1f41110420784",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_ff_rr2.wav",
+   "sha256": "ad18a14ef6096185abb99cdc821a2d1dc3b0b69f13a7ecf84231442fb53bf5eb",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/gb4_ff_rr3.wav",
+   "sha256": "202f28cae0a3afc0612d1592e55f6e7c9fc941080fbe7225694232faefe320bb",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_pp_rr1.wav",
+   "sha256": "cfcb3856c875855ab8fc2fee666bb32e0b01b93326bd78bb1e4866c527814e87",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_pp_rr2.wav",
+   "sha256": "548ab0df8c80f5f9a365c912dd5786e3d06eb2f3904390a0d0fbbb29da3ed438",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_pp_rr3.wav",
+   "sha256": "a6a07c480dfccc9a56589c0653bb6475d9e9f77f71332cdc4daae0c0da6d72d2",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_p_rr1.wav",
+   "sha256": "e3575876019acdf6f9eab992cea47bfa411fae59ee0c6e7f8818a91d3e5c888d",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_p_rr2.wav",
+   "sha256": "7b3437c21d36c7d6af6a5af9c1cbc14d87678ceea7e2d4de4e821d4e7d7e13e0",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_p_rr3.wav",
+   "sha256": "5485f35ab89db1c96869a1dd3bdab848ccd4e12eeccbbfae9377e6d645001a8c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_f_rr1.wav",
+   "sha256": "4b4898bb072ca44eb65ebe76dbb3a1e416919d97a69699711d3a8c2e1d65399c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_f_rr2.wav",
+   "sha256": "be5b4117d8cd76db24447ed9315db7c7f3f6dd9ff058fe9e2c8942e330e28372",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_f_rr3.wav",
+   "sha256": "7042108be47b7989c3366b844e74117a8e538852925773f170fa45da78b64ddc",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_ff_rr1.wav",
+   "sha256": "e9f14e8dbb2d731c9b9da7bd6b84154267ea8d9f1dba486629d4ef622abac8d1",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_ff_rr2.wav",
+   "sha256": "12a9fd3db17127def5ce0ab618cc6919829d9f8319529649f7c3782345b3e62e",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/a4_ff_rr3.wav",
+   "sha256": "c12fe24b3345e52f28199e9503f84657064c18bb700659d74fbf91d72fa0cb23",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_pp_rr1.wav",
+   "sha256": "118c1133895a4858fe9a8ba388c0a2a770681eb1f79f5f2d6411c45b1ac97c74",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_pp_rr2.wav",
+   "sha256": "3a0de7d7ce005665eefb00a443b6fffafb664c034c424552c0b1b36a70a8e6ba",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_pp_rr3.wav",
+   "sha256": "48310ea0c86f8a0af807eb8fa6d59d4f820567daaecbb7026bbcff96aa69932c",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_p_rr1.wav",
+   "sha256": "584af78d1f6eb61a48b119ad7d75c41a0c940dd4f76e85074b94a90e5b3895f6",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_p_rr2.wav",
+   "sha256": "0ed1f723c5a06d5333ee824c80b3203c3c662ad30910fdb4f0f13eccedeb642a",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_p_rr3.wav",
+   "sha256": "8730f993e990cf5479450e032d2e9966c7e7686a03c8af26aa43e1c32b1fd05f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_f_rr1.wav",
+   "sha256": "849929b198c9e5ab92d3c2772167a8f18ae0daa7ebae6926b08fef0d551afc8b",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_f_rr2.wav",
+   "sha256": "af5222ccca55dcecae62dc1ac5550420e41283e098c7f8f931f65e296612dc1f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_f_rr3.wav",
+   "sha256": "a53c584f2c656f4c46157670e5a85e5a72fc4fdcb01315192d7b8c82fc6794da",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_ff_rr1.wav",
+   "sha256": "80155a75c3cf1764574a3178eeb804842f6a5cc1b91787320103a3eb8270e0f4",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_ff_rr2.wav",
+   "sha256": "78eb9a041088d415c8cc9e02ae789bf64338a60db11081cdc489b6149edfb017",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/c5_ff_rr3.wav",
+   "sha256": "6a864498ee6680a4403ed0ba71b51d074cba76ed09f4a853d9eda4dcfee9a1f9",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_pp_rr1.wav",
+   "sha256": "c7995439afc4b5c2e13ebb945475cd75e1c3ed1ebe146ed3695fc0575ac62194",
+   "bytes": 796606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_pp_rr2.wav",
+   "sha256": "54599ec68c124711da2b42db34512d9915c161380944d1d256cb1f3caf1e154d",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_pp_rr3.wav",
+   "sha256": "6b68d4eb6bd2a2597bd979ceae3a9f379b9127f4aea01b35e4aa09d6a796f38f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_p_rr1.wav",
+   "sha256": "77847a5ed4ea3d8976a5c4fb44293c0b4928e41f1149ee623652e35324c8de09",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_p_rr2.wav",
+   "sha256": "5185cb1ecbbe02ba680ca391477d658e6e2b6ed0a15b8470556cbc253090240f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_p_rr3.wav",
+   "sha256": "6b3c593b09167381613540f1dcf5dcc53145f3c4c16c924db7973cba1ecc0f1a",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_f_rr1.wav",
+   "sha256": "f5f3582a416bacb5536d111ebcfba80aa133cc4a956e573e4c197dc41e2de2a2",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_f_rr2.wav",
+   "sha256": "0f1e5e15ad49fecc0d3cadf286b38e39f60e19423ff43cb8143bc4bb7743eaaf",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_f_rr3.wav",
+   "sha256": "354626e9dbc126ef503ca427e0274fec7ac7bd8c44abdee5bd5e0219c0761b1f",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_ff_rr1.wav",
+   "sha256": "bedd6e334df8d64f688c8cb9e619f0151abf98239a58bf7cb7ed3f0e89050a61",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_ff_rr2.wav",
+   "sha256": "54b03e6770c2f534b50196b8d6b467be6870303b6f9e279411f5287fc7c84463",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.growlybass",
+   "commit": "4f483268fc66b5a6d5781d421c0d11b8d08d3fc6",
+   "file": "sustain/eb5_ff_rr3.wav",
+   "sha256": "ef3c170b7741684ff8f7baae5410f2d2019f2cb294fe122924af0bc45b05fce1",
+   "bytes": 796608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_p_rr3.wav",
+   "sha256": "ed45a7ce4f84270ae5117c8c3b1799db99af13ed95ea8756050dbe996dac3436",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_p_rr4.wav",
+   "sha256": "696e0bf4369a8d18e6b8cb508687cf1b225a291409c78696e4a451590f34d9b0",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_p_rr2.wav",
+   "sha256": "a31d53015377697f61ad84d0522a9ab86fae29b0a19e66efeea1dcabf5eeddd7",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_f_rr1.wav",
+   "sha256": "55dd5b42a0546bba5e0a4631f6a138185e2318052fdaf01bd9ada4e7c3429b00",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_f_rr2.wav",
+   "sha256": "47b049e76f230806258e6014c88f6f4f4154a57ae1e96ae011cfeb5e70877e76",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_f_rr3.wav",
+   "sha256": "32048f9f617dcf51e790f3db76bb414bd97d92ca4c4f9ccda55a52d7e562f9bf",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_fff_rr1.wav",
+   "sha256": "84394d3ce6657e47ab1619ab445bacae1bea56d53e302c121da9e3a316fde19d",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_fff_rr2.wav",
+   "sha256": "347d935c9e45a35ee8c2ddfe4f2857ed1a0d08577035e1e35302479f55e2de4c",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a1_fff_rr3.wav",
+   "sha256": "1cc0102d65835eff2d7b7f9b97da7184f1324446563636da8734188df5cc2778",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_p_rr1.wav",
+   "sha256": "2e89622854b9ca8b96fd218667ca19e49783756b06ab8a316f211cc53b699ecf",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_p_rr2.wav",
+   "sha256": "6f1ce2d1c183ea675744cc61c5e273845eb4b9c64151a8035ebf8d815cad0456",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_p_rr3.wav",
+   "sha256": "bac837b5cd61a1c16083b646c9c8af3063bc7ff0b14e51e574612de9f56d832a",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_f_rr1.wav",
+   "sha256": "76ad76f7620e8c640c701108b34348dbb669bcd6565de47a8c82f287c74f415b",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_f_rr2.wav",
+   "sha256": "7c27486cc6f587e0b3a963349f6eea3612dc0ee40ecb377ea1165314425111ea",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_f_rr3.wav",
+   "sha256": "4c28fdccf32b863270ee7910beadc49e57c9a997d49889cf6cbcae5abc059553",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_fff_rr1.wav",
+   "sha256": "772072434f16836c8689c66ebebfa0cd11c2d1777fa59f9c83da4f4c5c22c245",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_fff_rr2.wav",
+   "sha256": "bd51235af4f608f689b1eade784299a812e3f44560b770a089b9aa7f5c4ef34f",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c2_fff_rr3.wav",
+   "sha256": "6689f9991db71a95a634ec9835f6d55ba2cc2b529add673d3922f8f2fd461a4c",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_p_rr4.wav",
+   "sha256": "4b00945d1cd903589a74a6b90a10b1db2ea356f48e79fbb937929b28b952206f",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_p_rr3.wav",
+   "sha256": "5915b9bc2a8b6aecdde0aab3b8edb0e86f0c8ae6fc16224521389e25187d1cd2",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_p_rr2.wav",
+   "sha256": "72b2fcf19c8b5897b65b196768263c4bab6e8b7846e475e1ab47ff7e2c91551c",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_f_rr4.wav",
+   "sha256": "a6515c3d8e7aa1691e46efdf7ba81e7bfa62e49ff8bc82fa17308fcee195ce38",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_f_rr3.wav",
+   "sha256": "aa779d62c69f52f2e336e79932c441138e46e3b5d1dd319c257cd888be456f6e",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_f_rr2.wav",
+   "sha256": "4c0c962f0bff3a5e49837ba47e08ac68bc1312096f64a683494b11b13800d6d8",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_fff_rr4.wav",
+   "sha256": "0342fc386229c291c65d6cea9fa5bcac3d1404581133607387503101249966d8",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_fff_rr3.wav",
+   "sha256": "1335456239fbe8f2d9cc42df2137b368f859e4835151f2628584e013e670793d",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb2_fff_rr2.wav",
+   "sha256": "27bb974e4d27a6cfb46f1c7c327599971904bdc5e2d5926eb1c1a879dbe9b319",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_p_rr4.wav",
+   "sha256": "c4d6004c79847beb90d47d6450414e146c322d79061bb552e1c9fa60c612702b",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_p_rr3.wav",
+   "sha256": "cc3b6f49afcb7beede586456c9586ad47a791ab55f1a37787e3dbaab2ecf125f",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_p_rr2.wav",
+   "sha256": "1727a5555cc42ba3e0bf24c1e7511895e235f006a581057ec9d27da979f8be01",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_f_rr4.wav",
+   "sha256": "f8493ceedfbe9c45af50c0931d215f8733eac222e7f2d8a1bce2da95787489d3",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_f_rr3.wav",
+   "sha256": "3e44ec0bcff65ac5d33c9540e11c7057d0323adbaed11dd85f9b14080aaa88b7",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_f_rr2.wav",
+   "sha256": "ce4694e7fcd6c314819eb92ee67753f8d2dc6c11bd3942a46865f8dc5490e29d",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_fff_rr4.wav",
+   "sha256": "e4ff2f9877e3b0496009f36e312ebc925cea02f8c5918c4e17be0af0ecd6354a",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_fff_rr3.wav",
+   "sha256": "54e9edc3cbe60b617ff038c01383d1a8eec84fbde62c34a22e7531ef1a464cff",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb2_fff_rr2.wav",
+   "sha256": "741471cf67b39a5b4ac6a2173480c356442157c58105f1f72a1efce6ae24c6ed",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_p_rr4.wav",
+   "sha256": "b7974ab3f8ddce289ac970e29e41a262587af7626349182d7efa83c9af7a8f40",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_p_rr3.wav",
+   "sha256": "949b1448c7743e56b1bcfbf9123495283ede8f2443348c78b90f74fbd4eb7e5f",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_p_rr2.wav",
+   "sha256": "c28334550b2dd3e3db619a878fcde2d5a6505ce1f66ccde52c7c49b7426e7d80",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_f_rr4.wav",
+   "sha256": "339072cdefaf8717b721f231572c2f01040a8767b7dda19469fd40e1968f4050",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_f_rr3.wav",
+   "sha256": "2282843c8ccc3986b3596121e35009c743dca007ac84a159ad09faf8bb802be1",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_f_rr2.wav",
+   "sha256": "aabcfe91317719060d8995748b610e2f1d26f4c13c631f215dc677cb83f91ff7",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_fff_rr4.wav",
+   "sha256": "ac645b38b7afce6065ef93afce3f5851c121495aa0318b970db4929cb725f917",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_fff_rr3.wav",
+   "sha256": "3334cc9166e8949aaceb6d638e038645eb5482f9af6834b1872876b04a2bc3c2",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a2_fff_rr2.wav",
+   "sha256": "5655d5cd896a642cccbdc4eca27caf140f6dae11e2e0882c9485c55513e18d21",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_p_rr4.wav",
+   "sha256": "672cd8cad53514fa0861fee703652213ad3d7ab341a9f7ec3c591446315c8f41",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_p_rr3.wav",
+   "sha256": "6c455798f0d5391942f2a970006b289abbb0eefde5207a1127b55abee74c2d83",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_p_rr2.wav",
+   "sha256": "3bded24464a495494d1b84c59b16b435356e25a454be1d2a7f5d8bd4b90dfede",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_f_rr4.wav",
+   "sha256": "0c806e86906db3013c0994d749693bb76f9a9486d917cceb24b4464f4697995b",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_f_rr3.wav",
+   "sha256": "4a6c32395e5aa856242b0f3426f441c870ddca2b6adfd26a1912624f6d853c1a",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_f_rr2.wav",
+   "sha256": "30cb353b549cf49d4e6198b147c6d85273499f20aa161a0f7bc6fa689b37d280",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_fff_rr4.wav",
+   "sha256": "421f73217b625a6e17cd0ef81be3b1af8aad653781dd61404ff82f16f8e1ecca",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_fff_rr3.wav",
+   "sha256": "0551a0c0080e4c9b5faa22135a389e0fa99b84da0ae5f1e368a25910f1eebf88",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c3_fff_rr2.wav",
+   "sha256": "38957974c03d936caa91e231782aece3e233842b91a267f3dffd126a8d6895c6",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_p_rr4.wav",
+   "sha256": "1601692f4c70fd66d2c72c81ced3f4d14e0a9b3fb1026d5224aad01928c8d8c5",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_p_rr3.wav",
+   "sha256": "4817c818f6f29171425275e7faae83d92a908b6e84a6f2a7615270e09f585d3f",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_p_rr2.wav",
+   "sha256": "5a4033b0e8a7d9b519d99fe2ff5585939dc68bd30468d3214e50aa2d80879964",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_f_rr4.wav",
+   "sha256": "69bdf60d8870040bb8d7f99d34397a96b94a228c5d8da868bd8d92ae77e30463",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_f_rr3.wav",
+   "sha256": "2f9b2a1299d567ec1d5edcd2fe4e8c3fc434aa671a49986f2daabf5767b92c01",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_f_rr2.wav",
+   "sha256": "39b80804fbbac798010a4e7f2f8687fc78c933ecf8b1979b2f1252310c8f12d3",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_fff_rr4.wav",
+   "sha256": "1fd0961817445a042da35d36479d107674f95941d2f98d78d8de2a9850d29ed2",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_fff_rr3.wav",
+   "sha256": "e54a9e3f1fd0bda63514b826b163a2c23a218d67d6ade53155a2b050a31896d9",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb3_fff_rr2.wav",
+   "sha256": "c09d83433482e5e6e146d3292b215b48ad5480b6b2a85f4658a1deaf4a83f8f8",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_p_rr4.wav",
+   "sha256": "4120ac7d4702d8c1b4309473086068d10abd63eb8d93806c3d008753b08639af",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_p_rr3.wav",
+   "sha256": "596be825b287ff0d653aa0d535e818d8d4ec776beea0aca7c0b95028d6af93b6",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_p_rr2.wav",
+   "sha256": "6ba8d66a2cbb7a32c3dfc651f33b71dc9fb9a898ff68eab21c3fecee8d712a30",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_f_rr4.wav",
+   "sha256": "7b99661c1516b5c23b2319f176e7666ab4426eddb70a7a2d25f95efed0bd2be4",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_f_rr3.wav",
+   "sha256": "b656c71a65ae23f0bb0d0d9322c6774f70d200e9a719e3fefd105e5b14da82ec",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_f_rr2.wav",
+   "sha256": "afe7a47ddeba5a1c5622dff14acf507ce84950fc7d10541280b44e5811f13fd8",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_fff_rr4.wav",
+   "sha256": "45cfce23d4a9708d3b94f3d82291d9106ce9c1cc4ed58b8ae3212d30d33ad8da",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_fff_rr3.wav",
+   "sha256": "8e7ac62e9d3c2f32390d24c25e4284b06324bb6ce9e1389f8c493c7be6d4caf4",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb3_fff_rr2.wav",
+   "sha256": "dc96fd54f4a20d6dd4b90622f461e2b76212fb0ee54d6f05f432b8076e9bc80a",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_p_rr4.wav",
+   "sha256": "6d42f051d2c49900c1103a2ce12fe6d1dab3af1298b0b3346261388a9d268cb4",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_p_rr3.wav",
+   "sha256": "5e1bbfba945ed4c5e5b8dbbb96afae72c3b1419e179ce4186d9d858b2d5045a4",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_p_rr2.wav",
+   "sha256": "1432f7d973da85d1e71ee3980cb2c5b211c62f97a0e28b260241524ec2533e36",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_f_rr4.wav",
+   "sha256": "f9e786882b253febb5e8a150589ff57d846f7e980ef7b864324d13ea7a8b771b",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_f_rr3.wav",
+   "sha256": "03ba767607548d5091ca5aac423a89cdbfac005b12bbcce8f8e9c564d9392201",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_f_rr2.wav",
+   "sha256": "3d6f14e745174c888a46f11987cfc9a429b921d30a5f9b5490400a9ea788c3da",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_fff_rr4.wav",
+   "sha256": "cdc2e22c9f03c3ee03d0da94682a5fef0bdfe48ee1f43ee10746cb142ed362c6",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_fff_rr3.wav",
+   "sha256": "d08c1dd7dbe2ee297533086c856720152805cc113f30607163ba5e0a11b1c81d",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a3_fff_rr2.wav",
+   "sha256": "47ef741738756abab296adec4f2849cbccb18a5412c43027f2bfbb5fb68f86d4",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_p_rr4.wav",
+   "sha256": "72b9c0f1c18cfac9c8c60721a99bd41103ba2678a29cb764618a9de6a24b628b",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_p_rr3.wav",
+   "sha256": "1f06bbcbced7767382cc2f554ab5a2819b2b58ad4277ce2683c1a86aa8e6da73",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_p_rr2.wav",
+   "sha256": "4207d895ae57f155c6875b0e85bba69f2063ede923b6c376805eb029dd8f36c1",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_f_rr4.wav",
+   "sha256": "5d87908664a724034325303c346dc4c848093604befd505cdee9316eda7caa61",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_f_rr3.wav",
+   "sha256": "d3f8bbfd42865514e612beb2c514f05eeae4812e4617343acb9a3a269b20573e",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_f_rr2.wav",
+   "sha256": "d86c6171eee24147b4e113fa0a856d971b41583b219e72bbb3cc5692ad039535",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_fff_rr4.wav",
+   "sha256": "aff3c3b35ff9361692586ae318ab86101e3d36ad978f26256d6e78b8351adafc",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_fff_rr3.wav",
+   "sha256": "5cd2adb60037a00f6bddda0f6ee3c2e689b4fd26ccb6cf42711ab5db94fa2573",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c4_fff_rr2.wav",
+   "sha256": "bafd06e7086e34fb012ce1de481e8f74a263b7f3eeda54efe182fa7754740f8e",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_p_rr4.wav",
+   "sha256": "67c74dccca0636654ee57c25b53f5a3e7015ab38d79750651c018ed01b14364b",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_p_rr3.wav",
+   "sha256": "c83b0623f6a8a541f3f7d3371d7a30364f07bbb53406b8185430ee1992bf5105",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_p_rr2.wav",
+   "sha256": "5ac3b93cb1cafef64a1527ab5f88505f2c1fb4a8c1fb6ea19cc551e02e0ac4fb",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_f_rr4.wav",
+   "sha256": "0e162dd0c565984718fe85d70a09c7821cece9c93bb11e530ad36c4ca80ecd0a",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_f_rr3.wav",
+   "sha256": "2aa583739d7491c7fa119442c19f21a84b2bc33c76a7ebfa87e55ce4c0850587",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_f_rr2.wav",
+   "sha256": "2b7648fddf35d265d0863271a8d565f3aea8c9039e8e4362b48f5e0641439613",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_fff_rr4.wav",
+   "sha256": "826c6229f507446d09d4e285ca448e141a20f74fa8c4163e419fd00d9bf35967",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_fff_rr3.wav",
+   "sha256": "191447ad065ddd2898f8a9b1c8e010d2f44dd4e4c5b5c49fd6c8427fe13e4b49",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb4_fff_rr2.wav",
+   "sha256": "9215cb8bfae48a5dde9796961b44ae88f432656d7da48f207cf60ddda74a6bb7",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_p_rr4.wav",
+   "sha256": "d9b20c93337188edbb09596343a61de4acd17c42a7c3d0b44c90b5d03a92e668",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_p_rr3.wav",
+   "sha256": "d26265198c7a65b3c47004536a14a75cede921b3590de315ae7eadf9d98e9e73",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_p_rr2.wav",
+   "sha256": "ba7454119ad398b15c417072f12d2f35534fe1fac322b4bc49cde4bda0160d4c",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_f_rr4.wav",
+   "sha256": "31e932c604410e773c6aca28e8985e412695e96ce681d545693cd46cbb95a3e7",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_f_rr3.wav",
+   "sha256": "2b375d9e7d70a08eef7dae91348be131d629f737b4299d044bc1ad1decf26b71",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_f_rr2.wav",
+   "sha256": "11efa1b99346838dbda06381a8f685b86f06ea9ad592f3ff3a1aafbc12107e63",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_fff_rr4.wav",
+   "sha256": "d6e530a9dee3122aaf271111b8d1bb5f9ec4d7eb237bfa4960befce6bc042a2c",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_fff_rr3.wav",
+   "sha256": "bfa0506490c9734b5ecfcafb58d0a6bfabe7a28d7826bb760c14c182f6f943cf",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb4_fff_rr2.wav",
+   "sha256": "f37a586245fd74bdb0e02f1f43db9868866397fe58f560513c027c547c352da1",
+   "bytes": 746994
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_p_rr4.wav",
+   "sha256": "a138e8a91b7e64d73e67e90d9d61042e762c86987581ee70a653c95e6de5f95c",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_p_rr3.wav",
+   "sha256": "de6aa62f9b730da51b62c25427e699431825ce610d469543516e967af8bc74a6",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_p_rr2.wav",
+   "sha256": "f70f857c1a97b5c7b27efad261705ae99345098b67f7eedcfc92601d1df434bb",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_f_rr4.wav",
+   "sha256": "df860a8e40c3307beda84867c37acf0dabc5368f8d71cd4abee7c3f119c0dcf7",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_f_rr3.wav",
+   "sha256": "6c18eda0e27604120897da01b59dbb6dfc2e0660b07a58f71ac1aa454f30b092",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_f_rr2.wav",
+   "sha256": "15a7b428e1ef05afa23ff726afd725018dd839eaa680e054a604f84242a88335",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_fff_rr4.wav",
+   "sha256": "2ac8777ba08d60ca1cd30cc523b47be524fa624c1f0b9eed6b51ee70c64f563c",
+   "bytes": 741698
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_fff_rr3.wav",
+   "sha256": "092c584a4112112a7a3f005b2848064c195fb6943555ff346e66a560428ee2e1",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a4_fff_rr2.wav",
+   "sha256": "f369313ddbde75d2fc66351bc3dfbd98bfc954843e4b78d2688e02888ddf4e82",
+   "bytes": 746992
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_p_rr4.wav",
+   "sha256": "6ff4c26cedcae15316a300effd1721a61ca83f623979a41d46cb66fb1e630c78",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_p_rr3.wav",
+   "sha256": "ad320c9098c871fa822a2c989ac23fded6149d3bb534f1ad79e6062a27d2bf55",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_p_rr2.wav",
+   "sha256": "42919857bd53b7ee1b13c89187b5cf3d20f8bda691893683f1530480e402bcd1",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_f_rr4.wav",
+   "sha256": "67bb80019215e6949151f58659e858ebd91dc016d9e250c79143cbf403b0991d",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_f_rr3.wav",
+   "sha256": "418bae7b073848ac148b3bdcb5fc8fffc341f3553de29aa2f555a0e404b7c657",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_f_rr2.wav",
+   "sha256": "5e15731c705dc3978e6f916632d7142e6285ba2e7c414bdf9bdf6afa2b44f7b3",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_fff_rr4.wav",
+   "sha256": "f318cc9df49f3696a1636a8ffd3e8afca17aa28765bda3949cdfd1493e5d7cde",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_fff_rr3.wav",
+   "sha256": "9e6ed2e382f06aabe6bc25bf708508c9888623205ae225a8cc8cdf0a912ee257",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/c5_fff_rr2.wav",
+   "sha256": "2c47470a1ac4ca6052cebbbb7a0e028d2ac7b7aede0b2dadb0a1179317cc4854",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_p_rr4.wav",
+   "sha256": "7d4c41c731f49640ff600d2345cf563910459548fe0d6269a73f37f4ee769074",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_p_rr3.wav",
+   "sha256": "ced7ce536250e757989e03f96b873d3f706b8304e70ad520ca0f3ba7d698648b",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_p_rr2.wav",
+   "sha256": "f5d1f271d6a0f609fb58d8881171f64190358bb32b31ecf83547dde1b6d75c71",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_f_rr4.wav",
+   "sha256": "037a04fdc788f582310dd2d0f8a2739b8b73b33b0bed5f73f085f15bd0f1b3dc",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_f_rr3.wav",
+   "sha256": "ba06a56f6c3d88b7ffd343b50a61c87ed2b634a1022d53d2d42aaadc3301ad54",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_f_rr2.wav",
+   "sha256": "03405acf58c5c21e502d0c42408c6e27762a3c460546c76a7b3bfa839bc8dfa5",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_fff_rr4.wav",
+   "sha256": "f4df2c2ab2c03ad39311cba8b7c6f56e1dd618ae9fa9123f73795989ba0828d7",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_fff_rr3.wav",
+   "sha256": "9189115cbc062de0b80c3d2a40fc9fe744700456b679b8284d70a0285b839d27",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/eb5_fff_rr2.wav",
+   "sha256": "3308698b2c0c4c998262f88b5ca4528acb35114093343c1ed4808da094275728",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_p_rr4.wav",
+   "sha256": "781a40416ec22473c939b373674ce4c380370e0acf7c5f882447b76c2a05866b",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_p_rr3.wav",
+   "sha256": "477435d843891368dd41ca0d616b1a19629cc720c816a58721c500f7a9202b8d",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_p_rr2.wav",
+   "sha256": "bc20edca86ef12c6527fb60939ba98527bfe8e66e964058fb6e5232240d2ddd7",
+   "bytes": 479496
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_f_rr4.wav",
+   "sha256": "05b2ea56e31235b23688b7a18d13bd04b2f4649056828e86357a64ae52353f79",
+   "bytes": 519844
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_f_rr3.wav",
+   "sha256": "c13bb8d99a4f95c1251898bb8295f44734a0b1c58da7593e56df0f1583a9cc96",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_f_rr2.wav",
+   "sha256": "3f4636d90ea6652032eecb9c8ef7eada5dd67dd7341a128e60f6d50991fb34c3",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_fff_rr4.wav",
+   "sha256": "996b1fd9b49226727accb76f60dbaf1773b598ee940adcc7aef3206fdec5aa0b",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_fff_rr3.wav",
+   "sha256": "9faa7cf24975fe72e89a6e513f718e28adce17f1506c5778342365ec8f631d70",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/gb5_fff_rr2.wav",
+   "sha256": "406b35e833850b7726db82321f5fc5d12475ea4e0bde28e48929b9ae31425f3b",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_p_rr4.wav",
+   "sha256": "a26c77f9f79ece5dd9cc7f8cb3eead279db406242ab96c3c0a064fa1a585908d",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_p_rr3.wav",
+   "sha256": "48b3413689b56d31d955d1ffa1dfc5859ba534aa5b47796066c75c3d2a20408c",
+   "bytes": 498930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_p_rr2.wav",
+   "sha256": "10d3e80f0c3fbe3c98249f46cc54e30d1545e8db74341ab834da4156468abe70",
+   "bytes": 529938
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_f_rr4.wav",
+   "sha256": "f95dcbb3f19c747a5e735f3459eb4b51268617e9b215ea6fc2542112f132738c",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_f_rr3.wav",
+   "sha256": "c3c58e1a8b6ed5abfa9d3e13b2d3e0f9bd8ee3d917fa5a9bcaf031ee0b606205",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_f_rr2.wav",
+   "sha256": "53048a79b82c4d7c2ba3eea83dc418eb3ddc29556968bbd7e103430063d7a977",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_fff_rr4.wav",
+   "sha256": "37e73968f78f8329af1922e4bf17f7f4af0c15807ce19a16c293f71638a51e04",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_fff_rr3.wav",
+   "sha256": "1377b79db856ffb49f5d0ad133a8b9d97d221c1d1f885d69e3f76f32680ba582",
+   "bytes": 560946
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.swagbass",
+   "commit": "9d10fcae71af1975988ddecd5af1c95d372c7355",
+   "file": "notes/a5_fff_rr2.wav",
+   "sha256": "9c80cdc0c7b083911651f2ddf980de55326d784dadd25937e61581e6f65dcbce",
+   "bytes": 560946
+  }
+ ]
+}

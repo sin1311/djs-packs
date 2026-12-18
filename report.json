@@ -1,0 +1,155 @@
+{
+ "growly": {
+  "regions": 168,
+  "layers": 4,
+  "how": {
+   "oct-12": 155,
+   "det": 1,
+   "key-far": 12
+  },
+  "far": [
+   [
+    "sustain/c4_pp_rr1.wav",
+    59,
+    48.05
+   ],
+   [
+    "sustain/c4_pp_rr2.wav",
+    59,
+    48.05
+   ],
+   [
+    "sustain/c4_pp_rr3.wav",
+    59,
+    48.05
+   ],
+   [
+    "sustain/c4_p_rr1.wav",
+    59,
+    48.06
+   ],
+   [
+    "sustain/c4_p_rr2.wav",
+    59,
+    48.06
+   ],
+   [
+    "sustain/c4_p_rr3.wav",
+    59,
+    48.06
+   ],
+   [
+    "sustain/c4_f_rr1.wav",
+    59,
+    48.08
+   ],
+   [
+    "sustain/c4_f_rr2.wav",
+    59,
+    48.06
+   ],
+   [
+    "sustain/c4_f_rr3.wav",
+    59,
+    48.07
+   ],
+   [
+    "sustain/c4_ff_rr1.wav",
+    59,
+    48.11
+   ],
+   [
+    "sustain/c4_ff_rr2.wav",
+    59,
+    48.09
+   ],
+   [
+    "sustain/c4_ff_rr3.wav",
+    59,
+    48.09
+   ]
+  ],
+  "octs": {
+   "0": 1,
+   "-12": 155
+  },
+  "fixOct": 1,
+  "mainOct": -12,
+  "zones": 168,
+  "range": [
+   24.918,
+   63.114
+  ],
+  "sec": 514.1,
+  "files": 1
+ },
+ "swag": {
+  "regions": 153,
+  "layers": 3,
+  "how": {
+   "det": 141,
+   "oct12": 3,
+   "key-far": 9
+  },
+  "far": [
+   [
+    "notes/c5_p_rr4.wav",
+    59,
+    60.01
+   ],
+   [
+    "notes/c5_p_rr3.wav",
+    59,
+    60
+   ],
+   [
+    "notes/c5_p_rr2.wav",
+    59,
+    59.99
+   ],
+   [
+    "notes/c5_f_rr4.wav",
+    59,
+    60.02
+   ],
+   [
+    "notes/c5_f_rr3.wav",
+    59,
+    60.03
+   ],
+   [
+    "notes/c5_f_rr2.wav",
+    59,
+    60.02
+   ],
+   [
+    "notes/c5_fff_rr4.wav",
+    59,
+    60
+   ],
+   [
+    "notes/c5_fff_rr3.wav",
+    59,
+    60.01
+   ],
+   [
+    "notes/c5_fff_rr2.wav",
+    59,
+    60
+   ]
+  ],
+  "octs": {
+   "0": 141,
+   "12": 3
+  },
+  "fixOct": 3,
+  "mainOct": 0,
+  "zones": 153,
+  "range": [
+   21.201,
+   69.07
+  ],
+  "sec": 468.2,
+  "files": 1
+ }
+}
