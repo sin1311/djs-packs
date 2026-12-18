@@ -1,0 +1,35 @@
+# 일렉 베이스 팩 공장(앱 ④-1b SR3-a2 2부 · 클로드가 시작): Karoryfer Growlybass · Swagbass(CC0) → scripts/kb-bass.mjs → kb-bass 가지(앱은 커밋을 고정해 받음 · kb-bass-v1 가지가 그 커밋을 지킴)
+name: kb-bass
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: '악기만(growly · swag — 쉼표 · 비우면 둘 다)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency:
+  group: kb-bass
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: 시험
+        run: node scripts/kb-bass.test.mjs
+      - name: 팩 만들기
+        env: { ONLY: "${{ github.event.inputs.only }}" }
+        run: |
+          case "$ONLY" in *[!a-z,]*) echo "악기 이름은 영문 소문자 · 쉼표만"; exit 1;; esac
+          if [ -n "$ONLY" ]; then node scripts/kb-bass.mjs --out out/kb --only "$ONLY"; else node scripts/kb-bass.mjs --out out/kb; fi
+          du -sh out/kb; ls -la out/kb; cat out/kb/report.json
+      - name: 가지에 올리기
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          cp README.md out/kb/README.md
+          cd out/kb && git init -q -b kb-bass && git add -A && git commit -q -m "일렉 베이스 팩 (Karoryfer CC0)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kb-bass
+          echo "커밋: $(git rev-parse HEAD)"
