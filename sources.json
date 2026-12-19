@@ -1,0 +1,1985 @@
+{
+ "sources": [
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl1_rr1.wav",
+   "sha256": "681472ca6b157037282ed52208d617dd1d820226c36e2475147d7f3fc165d245",
+   "bytes": 85078
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl1_rr2.wav",
+   "sha256": "82402b4c7255dd7dc7562178a96c293b8d1f3e642fe7f240bb4b9d28b656af5a",
+   "bytes": 90412
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl2_rr1.wav",
+   "sha256": "2469cc3e404d5bc19da31494449a963f55567a2b195475029e835681d5f1e90c",
+   "bytes": 91692
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl2_rr2.wav",
+   "sha256": "76daacc8665d3212f3a5ca19cc4ff113221ba17370c0d0c5b8783cb72b8ec9eb",
+   "bytes": 90488
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl3_rr1.wav",
+   "sha256": "f7834b9061dbd5b2f2b13f734c1ec0b230c9a1ce126ae3c3fedc6c0ea1d7ece2",
+   "bytes": 46882
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl3_rr2.wav",
+   "sha256": "f68d1e9330e1f082c8928a77c7d288919723aacc9d8598600d6d3ff0110960cd",
+   "bytes": 46990
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl4_rr1.wav",
+   "sha256": "37bd40591ad79b601eafb3f661f0a9cb064273e469ed4b5d9985a0ddfdace520",
+   "bytes": 47678
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db1_vl4_rr2.wav",
+   "sha256": "e75fdd16670c5ea70da9c037bc13d68cd1e406d29cf9e906dafca1e7bb6ae169",
+   "bytes": 47524
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl1_rr1.wav",
+   "sha256": "acacb2bce5f23193afb5e7c40e22811be1573723bc19530af683b68a91676688",
+   "bytes": 89888
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl1_rr2.wav",
+   "sha256": "28fe520d0c0aa8e6981ff4d1d120cf5be39d0097279e93e2974135e7fc249080",
+   "bytes": 89784
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl2_rr1.wav",
+   "sha256": "b3f0c969cdf77ed1dde14e5b7afa027845e11bd38fd257b98512f57ce24aa3ea",
+   "bytes": 91460
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl2_rr2.wav",
+   "sha256": "c7f56b2cb80d9564103f198eaae9407e5340f0c89238546b01a9aa4fac96888f",
+   "bytes": 92220
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl3_rr1.wav",
+   "sha256": "fd706865e19c45c3b6c15465c7a9f47f8801be2b7d1a7cde235e4d77d3a27a5d",
+   "bytes": 46778
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl3_rr2.wav",
+   "sha256": "d3417e7699d3ee48ce0120c8863786976aa2db98d9e2ef6250a0c94d1ce155bc",
+   "bytes": 47084
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl4_rr1.wav",
+   "sha256": "c6ff40ac2d09d06006f80545fbc8408125a2686842072bd8ad8eb217c2109ac2",
+   "bytes": 48766
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d1_vl4_rr2.wav",
+   "sha256": "af1bd90e17675c3059ebafa4b1588b853ccac88df10e8baf2502c2493032b6e6",
+   "bytes": 48758
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl1_rr1.wav",
+   "sha256": "6351d0aebf78cf7cd65908f893aacd4eadcd2a77e5a2d6588bd1a6d34309d34c",
+   "bytes": 90294
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl1_rr2.wav",
+   "sha256": "378a5b8b708513e36c3b5133b0e594c75f28c040ead47b5b55232e28e09f2789",
+   "bytes": 91930
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl2_rr1.wav",
+   "sha256": "e43e23567842083fbe85d0c9377493761a8f232982b6345ede1350625e8247a5",
+   "bytes": 91622
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl2_rr2.wav",
+   "sha256": "1589b36453e4b2892237911dae7b211e9781c491eb3b6a8dafafbebe56acc145",
+   "bytes": 91762
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl3_rr1.wav",
+   "sha256": "f992cb0889f04c830baf2a494d17e8904d02b4f556c2ac80d7ab3e8e1a286a34",
+   "bytes": 47574
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl3_rr2.wav",
+   "sha256": "6e3c99c95881ae583a5a4f0df42e5a7b02e66534dbad1ff3ba9aa0e7ae77aeca",
+   "bytes": 47498
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl4_rr1.wav",
+   "sha256": "d61b0462a5501f14bb5cdad6a6c00895d944fe57dc08e38d1610edfaef00ba89",
+   "bytes": 48632
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb1_vl4_rr2.wav",
+   "sha256": "19b2cbaddbfe1dd4f353d9c7b276ec73fbb925309949cf807dd484647df51114",
+   "bytes": 48166
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl1_rr1.wav",
+   "sha256": "08670a7c208d685fd75f9f51bb839fb84bf7bffe2d2c4759081cb1145db8bb74",
+   "bytes": 90758
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl1_rr2.wav",
+   "sha256": "eb72a5cb54c37f38bd77b963de5d7027a138c68c3c8603f503c0a5fc72e69fa5",
+   "bytes": 89664
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl2_rr1.wav",
+   "sha256": "b1a6a40de3852647154dbdb7e9d16ecfeecac7bf4e62a4267f29d3e5976c607c",
+   "bytes": 92036
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl2_rr2.wav",
+   "sha256": "7432a5da1368a966bbe29f18458b1d5b6aa91589b024e9df722fdd55838a008b",
+   "bytes": 91828
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl3_rr1.wav",
+   "sha256": "e12a365ff19afd489ab2627b71580d950a8f03f641ea5f0e7f59f8a2d11bec65",
+   "bytes": 47502
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl3_rr2.wav",
+   "sha256": "2fd68224f28147ca6c54c7828ef2f0c38308d5d84e5f00a5eaeb646ee8a89758",
+   "bytes": 47476
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl4_rr1.wav",
+   "sha256": "7bc7ebddba030fd78392a197ab0dcd9331365c5904dbc071f0a9b0c18fe1e2d5",
+   "bytes": 47518
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e1_vl4_rr2.wav",
+   "sha256": "6fbed9d56281f7af6f872b0b0af152cd4cfa1537431fd62aede580b62662fdad",
+   "bytes": 48288
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl1_rr1.wav",
+   "sha256": "3443b0710e0a8d0bed1cc7556e717ca0ce0a962e94ab1b5e26a50b4935650bc3",
+   "bytes": 91390
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl1_rr2.wav",
+   "sha256": "63f322424d35aba7a7abd6bf6c642e6d4af22780f3a4614043848f413a8cd87e",
+   "bytes": 90846
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl2_rr1.wav",
+   "sha256": "82eeda5c0e72e587ab0024a224003640e1215fe4241c9e0557bf15db673b2e20",
+   "bytes": 92306
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl2_rr2.wav",
+   "sha256": "7576139dde2f30f2e88608b74be6a00f6c7ae6f7dd1f223ef6e462dc8575d621",
+   "bytes": 91094
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl3_rr1.wav",
+   "sha256": "758e4e61023cf764437f9640ddbc2dd0b5b445b807f521f09e6c820262d5c656",
+   "bytes": 50392
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl3_rr2.wav",
+   "sha256": "93a20e877d782f3b02fe4e187338af276e37c90e2c4e22ee105d4515d2163c0a",
+   "bytes": 61208
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl4_rr1.wav",
+   "sha256": "06ecaaa642b829670f760d052d338c6b8d1a8a85eb571c1f8a473383ffd7a7a5",
+   "bytes": 52564
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f1_vl4_rr2.wav",
+   "sha256": "352309af9e77b104662e4431650b0bebcf91be65b6332ad7fdfacb4bc6667a97",
+   "bytes": 53784
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl1_rr1.wav",
+   "sha256": "60a7cea558477036770cbe5e94425ef8fc09c58e6d3e711c7a0ab42543309759",
+   "bytes": 91190
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl1_rr2.wav",
+   "sha256": "7c4388306ef0a5d20ba3c1604c2f22be48a89fd8a9346234f2379acc663f5ff7",
+   "bytes": 91594
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl2_rr1.wav",
+   "sha256": "f488df551688733634ce50de823adebc524718018724aa47691a0a052479173e",
+   "bytes": 92306
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl2_rr2.wav",
+   "sha256": "a47115ce5df051e086e03b1c51d4e90d201c9ad3d1dc100628de87d8ddcef329",
+   "bytes": 91842
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl3_rr1.wav",
+   "sha256": "e7e03e5a0a1b296292dca3a7a2240d1755a80384aebb7df78c10d1cf2b9b3877",
+   "bytes": 46670
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl3_rr2.wav",
+   "sha256": "dfb07f3dd60e0b2e795878878be19219235b4868117859715f1687055611957a",
+   "bytes": 46530
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl4_rr1.wav",
+   "sha256": "28569efbebd986dcb6400087b7421694eff2e3cd18f7d4fa66c2587a41eb6e17",
+   "bytes": 46342
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb1_vl4_rr2.wav",
+   "sha256": "aef412f97005f3327bc3f62da75267abc71378a5a2fcec21f8aa7222ed64b92f",
+   "bytes": 46140
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl1_rr1.wav",
+   "sha256": "0f240be1083b872cd7a880dfb36657bafede7f09fc80cb2ccc15f099aa4a1b47",
+   "bytes": 92392
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl1_rr2.wav",
+   "sha256": "ebc0e7241573ecce500c761b7b60520bb75768df49c057b111323846cca076b1",
+   "bytes": 91588
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl2_rr1.wav",
+   "sha256": "67d7d02d0dfc1b74a6f8765ad59f0bbe179a79567409c298b9116449d41d0b1b",
+   "bytes": 92460
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl2_rr2.wav",
+   "sha256": "83f46fff5f84525aa9bc71e379f462a6277952fb01f029063d5ad7d0a184237a",
+   "bytes": 92292
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl3_rr1.wav",
+   "sha256": "587dae197d551d5113ac7eee2eed232739539dd919f66dca933f63f146e81e43",
+   "bytes": 47348
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl3_rr2.wav",
+   "sha256": "ecdc1f5cc2d724cfa69ca3927567566f0414d95ec497dcbdd63d7610c2906f2e",
+   "bytes": 48386
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl4_rr1.wav",
+   "sha256": "4a543c3fe70f833db719590359b97ac2bccdc02973012bb2ffd825059d483ada",
+   "bytes": 47696
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g1_vl4_rr2.wav",
+   "sha256": "8a26f372a758a5099e67db26622141e299126bfe969a97e58e196b3e4ea32c0d",
+   "bytes": 47348
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl1_rr1.wav",
+   "sha256": "a3203203012eba07e74ed3eb886a2e06ab3fc772d8a52a7ed0261cca630335c1",
+   "bytes": 91934
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl1_rr2.wav",
+   "sha256": "84f5fab51a1169725bf03fb7471e235d3afa6b45ab67bd964c62b73522f6fb1a",
+   "bytes": 91058
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl2_rr1.wav",
+   "sha256": "a046bbb36ce190fdd44c079901f9e01d22647dd9b16b7c5f224ed062e8b133ce",
+   "bytes": 92206
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl2_rr2.wav",
+   "sha256": "a8f39fcb77ed4f4bd456374f6a791cbbea011ce8c9fe423f1112877702e8b9e7",
+   "bytes": 90686
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl3_rr1.wav",
+   "sha256": "a9a3b8220639510fe4c9843efd0f5a244e2da7e3a7c7945b5ea20b736b811663",
+   "bytes": 47048
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl3_rr2.wav",
+   "sha256": "24f1c84aec0df27d2cd065ab9a5aec1080944e2f629868bc3b68e2b66097e0ec",
+   "bytes": 47842
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl4_rr1.wav",
+   "sha256": "92cd8b47862d44c155e146a1e750742b74be4684b726ff2d437262e5c68c9b88",
+   "bytes": 51016
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab1_vl4_rr2.wav",
+   "sha256": "865485cff407f1873c9ed28abc62342c823d39a7b57f7ab53a8f7ba3cda41b5d",
+   "bytes": 51220
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl1_rr1.wav",
+   "sha256": "ff00b9496aea6db61aed6ff5ab22f9628ac468be1c39c8da986e6a11cbde6cc0",
+   "bytes": 90552
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl1_rr2.wav",
+   "sha256": "422034247d87fe508b8542fa2ba4345f5c138a5b48fe7298af88c1f7d5b5e10c",
+   "bytes": 90060
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl2_rr1.wav",
+   "sha256": "01b96db568dd7cd0dd97e65435e9cf4038e928d81eb838dd6c1f31f4442d7208",
+   "bytes": 90984
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl2_rr2.wav",
+   "sha256": "431b08ce5f47f6be0d3295a5cba6efeb202301e232b698da5d6244ed7f17074f",
+   "bytes": 90688
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl3_rr1.wav",
+   "sha256": "45193a420ff11cca3790b4f30c4b3f9c56dbed79c74932333373128eb9744a62",
+   "bytes": 46922
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl3_rr2.wav",
+   "sha256": "5e086d8ae855775973f1921c5178c1868d19204147b12a767fc767a63fe1e29c",
+   "bytes": 46566
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl4_rr1.wav",
+   "sha256": "b6842b53e0a87b5c3023e91f5714ec4eaee6fe65a946dbcfd1a3faf2b482f509",
+   "bytes": 49380
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a1_vl4_rr2.wav",
+   "sha256": "dd993a2a0242e698375a335f69b1f464a1a951f61f1c8f82af8572260450a8aa",
+   "bytes": 48272
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl1_rr1.wav",
+   "sha256": "23f46df9996e116f81c450847c0e493b3fbddb0201b05c77673f4ffa1f726b14",
+   "bytes": 91836
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl1_rr2.wav",
+   "sha256": "733c7af6ce15732c9c5db514bee1437a871887454f5e5032ab6afbced59a1ac8",
+   "bytes": 90968
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl2_rr1.wav",
+   "sha256": "c8814ae37423df310afcbc9a557091ea32c654eb8d869159dd83930e76843684",
+   "bytes": 90964
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl2_rr2.wav",
+   "sha256": "b51e89c833989b251ce95083df51e98093cedda40758b72e77c69232084c8f8e",
+   "bytes": 90696
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl3_rr1.wav",
+   "sha256": "0b2714f3caf59ba689357224123365833affc410ea9784da86cb0943cc31d459",
+   "bytes": 48506
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl3_rr2.wav",
+   "sha256": "1a64f663c11f5dba11ff71dc740f1ff456885612f011fd0cb2d92e921e95f46b",
+   "bytes": 47404
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl4_rr1.wav",
+   "sha256": "494bd75d96b59295e31d796d57472faaf3f96bd6884840873731fb94146ac940",
+   "bytes": 46604
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb1_vl4_rr2.wav",
+   "sha256": "4d8346ca608805c6ed3818e8f139f4520ad56afd3ebe7ccb733f26d6f018dc14",
+   "bytes": 46418
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl1_rr1.wav",
+   "sha256": "c840144098ced2148ed5f57651d4d86a25e4bb2e60747b54b4f6078626311c3b",
+   "bytes": 90874
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl1_rr2.wav",
+   "sha256": "15d96b14000a2847947fcc5834a51b06a15ebad811b2e2f9eab06b0ec9859a76",
+   "bytes": 90690
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl2_rr1.wav",
+   "sha256": "dde6734f763b9c79e85510c4e59825326009a58310ec74e724645abbb247240c",
+   "bytes": 90750
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl2_rr2.wav",
+   "sha256": "f262bfba9d5d7e9d81ff8935b3426d0edd33eb50e0ee46b0e92b7e744837359e",
+   "bytes": 90550
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl3_rr1.wav",
+   "sha256": "b760ce05bd5b8995a1ec82192722ab1b3839461cef33755d7a06a329c25a1aa9",
+   "bytes": 48100
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl3_rr2.wav",
+   "sha256": "a37a9479ac578c3c56e7e393582213787baabc1ae81616134295071df77a5215",
+   "bytes": 48250
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl4_rr1.wav",
+   "sha256": "73fbe306009e1b39aa379cec6b7880cd17d532a051ffcfa7dc02d5dc194b2b2a",
+   "bytes": 47922
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b1_vl4_rr2.wav",
+   "sha256": "55e1f07ce8512a789cb3896bee24239e61fdb702b6b8352ffd56e9f1ef066855",
+   "bytes": 47922
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl1_rr1.wav",
+   "sha256": "e8dfc997abdd2e181e61ca25ff955d7c9b2dd1e91c4c06f07df7066c7658f9fc",
+   "bytes": 91512
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl1_rr2.wav",
+   "sha256": "b2007620c62205aaece82c804fc0c862c79c092f3899428e8ab3e62336c6f90f",
+   "bytes": 91560
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl2_rr1.wav",
+   "sha256": "bc43d03c7492dd1a88c2e3e34121aa54c5d70250566abdab3fc2e4d963400202",
+   "bytes": 91576
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl2_rr2.wav",
+   "sha256": "911d70c170d3094a042d579408b2d87ecee756dafa9a36ede940ee15729237de",
+   "bytes": 92040
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl3_rr1.wav",
+   "sha256": "818c14d9321d14fc6362d4111fcf3bcb1855f2644dd58edb94031e744590d7ec",
+   "bytes": 46972
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl3_rr2.wav",
+   "sha256": "52914427e8662e9d8f32ffbc7cfef6af994d490f2bbe3aeef370cb2776578ff8",
+   "bytes": 46472
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl4_rr1.wav",
+   "sha256": "ab69cf6dcc787ff9f673f0f407e65d96e240b0d1725aaeaaf1bd19c9c15c3bdf",
+   "bytes": 47468
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c2_vl4_rr2.wav",
+   "sha256": "e76107bb7e7f029c8d4e4d7d8f5f390e7e3448f3c5b9281cd382f6173b08e4a8",
+   "bytes": 47116
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl1_rr1.wav",
+   "sha256": "4eb1ba33badd73015f98b9cd984962dc7650930a0e85e342bcd9139da8f55e08",
+   "bytes": 91028
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl1_rr2.wav",
+   "sha256": "847f19e75b599bc09c10e62706dab83df21822c062df33be1c2fe61bae58c0f3",
+   "bytes": 90716
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl2_rr1.wav",
+   "sha256": "960b47402572c4a05c14ea76c1eeaf46e78aed6106526aa570def2db213614d1",
+   "bytes": 92324
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl2_rr2.wav",
+   "sha256": "dbf439be449b4e6c2313358f7f7f117785eb82940cabb8fad3795b8838e54ee5",
+   "bytes": 90520
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl3_rr1.wav",
+   "sha256": "b1757d762dbf906e574da08bc710975d3235d6140534086c51901daa913b2b53",
+   "bytes": 47246
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl3_rr2.wav",
+   "sha256": "bea181955d598d31d2b702012c30a5bd253596a7e73b4d69bb4b4e4070bc7902",
+   "bytes": 47180
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl4_rr1.wav",
+   "sha256": "e113dad3b7938dc31122de98f0a6b376b137e51d202b67c4d989d0964bbfeeb6",
+   "bytes": 46100
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db2_vl4_rr2.wav",
+   "sha256": "f6d059167065a2b3a130e4f7987b1ab888aa25871f9f6a67fa46b3ef5174b014",
+   "bytes": 46604
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl1_rr1.wav",
+   "sha256": "ddedd0edca222f208654e08fa1df523467316f82fab6b80015ccaa1c2c07dc55",
+   "bytes": 87870
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl1_rr2.wav",
+   "sha256": "bfd9acd0b99027b4788ebd7059d2900f720a1faa66a20cb1d2d2638cb9395c89",
+   "bytes": 90644
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl2_rr1.wav",
+   "sha256": "b9204f7d74591941bf8c379d213af7153779979a98b57b2bd5b2f724211511b7",
+   "bytes": 91828
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl2_rr2.wav",
+   "sha256": "3910b1f9f68174e4776e1631372f4a842fccb00c6057cc90c32628691682d8e6",
+   "bytes": 91808
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl3_rr1.wav",
+   "sha256": "0c0ff30a5ab6e13b9077a797e61561f5af4035b29bcbebcaa8e44eeb7f6c758d",
+   "bytes": 46856
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl3_rr2.wav",
+   "sha256": "2530248c861c1a0c81654b69d6cc9cbcda3fa0a15c012cab7d8ac879270fc799",
+   "bytes": 47576
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl4_rr1.wav",
+   "sha256": "b40aead8b1613a80f9e132e875fb902450a9bd6f65d9d33a491e500383a55172",
+   "bytes": 46630
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d2_vl4_rr2.wav",
+   "sha256": "7a5d415002ee6b01762312588084d23070e71b165fac9661febeefaf5e6f07f5",
+   "bytes": 45750
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl1_rr1.wav",
+   "sha256": "c256a64b7ed093bab7489a39b406ccc275b04165486d7551c407621b55d24fa3",
+   "bytes": 91090
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl1_rr2.wav",
+   "sha256": "75bb1b5f88383af56593799970b83485769f8f407281f17986e0c815beefd8b3",
+   "bytes": 91202
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl2_rr1.wav",
+   "sha256": "ba7a7d6391c6d3f925dc15f171bc4d349a6bbfafad694526df4ab5a218c86c6b",
+   "bytes": 91882
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl2_rr2.wav",
+   "sha256": "2b75b2edd64cbf600b7e6e93ac5c20adf71ddeb524d0fea2fae9a31b51e492a3",
+   "bytes": 92310
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl3_rr1.wav",
+   "sha256": "4d4bd61e442263f8bf330f9f3f6184509fa640d125a4622741acaab8170638ab",
+   "bytes": 47090
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl3_rr2.wav",
+   "sha256": "352091f7acda633bef994eb95a0d78a627ce54d293f0edb8f41ecdb9ee57d2c6",
+   "bytes": 47198
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl4_rr1.wav",
+   "sha256": "d36f363c6dcd6af9a0b18924a57414fe8321fb43f133f026635e35c72761ec9b",
+   "bytes": 45500
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb2_vl4_rr2.wav",
+   "sha256": "7e47ce49f88f8686e029316c88a5b5e370c2a8ad7a00a2456bf4cdd490a05af2",
+   "bytes": 46320
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl1_rr1.wav",
+   "sha256": "35ad2ed6bef55fac0178f050c1b8c2186a94406acd732f8dd6ceab9f787f047c",
+   "bytes": 90714
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl1_rr2.wav",
+   "sha256": "4bc92ef2eaca7f898cee4f7cee6ca2b41f9f519268fb58563b5f5f378cf85a25",
+   "bytes": 90840
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl2_rr1.wav",
+   "sha256": "ec9bd0361e27d9c010c4ae9b57a83c5b5eb4993301441000999eb384b6c27d8c",
+   "bytes": 91372
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl2_rr2.wav",
+   "sha256": "6fb002a24c65495c4e8f816c6b06390f7237dcdb9b4b06f7d3ab482ff2f1620e",
+   "bytes": 92064
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl3_rr1.wav",
+   "sha256": "5c9ba9bbe03f6883e1c5e1d1e912f826a8f183ca1253e90464629132be509300",
+   "bytes": 47064
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl3_rr2.wav",
+   "sha256": "f07533ec942f5742d69519306fcb2a304c15a4592fe139cd676eca89acbef011",
+   "bytes": 47042
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl4_rr1.wav",
+   "sha256": "4b1eb21152cf3c962f6e22b548614ce8bc934584a5742a255a706030b3316c62",
+   "bytes": 46520
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e2_vl4_rr2.wav",
+   "sha256": "744d47825c1e60009cc7f89fab20643db259f2dfd3ad2a449624e82e35f5c4bf",
+   "bytes": 46672
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl1_rr1.wav",
+   "sha256": "c8db40e4e7edc11b4491fff7d534dd2b9ecf00aa5039e4b9b75e56e88296f2fb",
+   "bytes": 91394
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl1_rr2.wav",
+   "sha256": "0e3b87ab61f4cf5230ce2abb4219130516db918976c271a459d32a54fdbb04e8",
+   "bytes": 90892
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl2_rr1.wav",
+   "sha256": "ea236b3d5882f399e0220f5d94a48dc63a52a72e86d4eec0d2ae95a67428e6ef",
+   "bytes": 91692
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl2_rr2.wav",
+   "sha256": "095a6cedaaf7f21e2d779e9280055d58d2b740360eebdd25101c9a3782030c3e",
+   "bytes": 91456
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl3_rr1.wav",
+   "sha256": "f6fab71761ca25f8306ddecafa3c7ec7522ba56d7fd95e64b4a052e53623a715",
+   "bytes": 47042
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl3_rr2.wav",
+   "sha256": "939192f90764d42118e68b8d4e64636fa556793d9e093ccde7a6b98c762f41ff",
+   "bytes": 47312
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl4_rr1.wav",
+   "sha256": "6340fc3a9d289fb41da0b6264088e034dadffc8cebcff89cdba92190832849df",
+   "bytes": 47846
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f2_vl4_rr2.wav",
+   "sha256": "a768070a61c21518fbe99bfe9d477ba0f5e61187b71200fb659d659035f05d6d",
+   "bytes": 47200
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl1_rr1.wav",
+   "sha256": "bc0649859380fe4a542952177370a992bb6bc71702a0c8633e7eb8e45eaed91d",
+   "bytes": 91646
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl1_rr2.wav",
+   "sha256": "3fa2772777908fe4416984aadffc68f34dc35f7d421f55436a26d90451d547f2",
+   "bytes": 91538
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl2_rr1.wav",
+   "sha256": "69fe827a88d1937d76b0632f9596035ed46227346482473f3d9d6fdbefd473f5",
+   "bytes": 92242
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl2_rr2.wav",
+   "sha256": "8eb25a8247069713d14bf087854d13903198f56af2159212c95d5460d898d2db",
+   "bytes": 91554
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl3_rr1.wav",
+   "sha256": "5cc8aa82bf10362518525fafda75bb64abde65aa1f4b196c58495115692ba8a4",
+   "bytes": 51176
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl3_rr2.wav",
+   "sha256": "c8a9862717b3090d1644a4b4b48bbaba33f1a71ccec8cccf3d934c6617681443",
+   "bytes": 50736
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl4_rr1.wav",
+   "sha256": "651dc22a8ef4b10a5f2c94ec68026ed1aa8b54d8d1b32a33e128ad68fa543073",
+   "bytes": 46266
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb2_vl4_rr2.wav",
+   "sha256": "47c108d2eb668b344ce7e83dc050f8fe9b2c78ac5f6f9c81c209b4839cec6a87",
+   "bytes": 44418
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl1_rr1.wav",
+   "sha256": "15f31d3ded95e18c68d36df4047d4cc6541b5a4eaedd6ac8b657946db0040177",
+   "bytes": 91216
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl1_rr2.wav",
+   "sha256": "2b2cc3775b675490764fe83ace8a631e974a73323d56c74a122bc37fdc7bc237",
+   "bytes": 90320
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl2_rr1.wav",
+   "sha256": "61a72a19645005818d07885adc5e609f1b10d1ed72f0a57c78916e58a2817082",
+   "bytes": 93444
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl2_rr2.wav",
+   "sha256": "08b567578c829068d0dba8c6fca83f58fca03fa483c7b038e4ac56a525fab258",
+   "bytes": 91672
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl3_rr1.wav",
+   "sha256": "aa5407b91140730abd5052f0f9b5557eb912a5e3a8bd49cef0631d0bb9e78397",
+   "bytes": 50726
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl3_rr2.wav",
+   "sha256": "bf1c29d800ec004b29d6057cdbc67b41a82a10239d9563a85cb37565f95c9095",
+   "bytes": 50866
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl4_rr1.wav",
+   "sha256": "9d020b23a2efa01cf1ba62a9c0b00e2ced009a893ffb9d4f9f45bea1a9874735",
+   "bytes": 47666
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g2_vl4_rr2.wav",
+   "sha256": "1d3eb483725abe5ec2a8daf45566076c494bffc7516e77e40dd27eb0d5b84082",
+   "bytes": 46988
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl1_rr1.wav",
+   "sha256": "5fbd5e6ee4fab73d444f2bb649b42f467d60c7a9c237f19ad6be49da077ffabe",
+   "bytes": 90774
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl1_rr2.wav",
+   "sha256": "611ca42747da2e06498ed0d56566d6e156d7a927b6cdc13e2b003efd310b6445",
+   "bytes": 90942
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl2_rr1.wav",
+   "sha256": "3807abd0ba57a7b888a44127d2ced0997bb3e9a46accdeb85f353e8e5efa0f34",
+   "bytes": 91694
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl2_rr2.wav",
+   "sha256": "93a2d3e064a7888d154e60bc5633d307c4e3af2634b66dfac5c7dc6215f895f3",
+   "bytes": 91926
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl3_rr1.wav",
+   "sha256": "c69381a166eb5f78f1b38e7f24b3c3c7c728db0c7e5e346284c0ee1aeb25c8b0",
+   "bytes": 50820
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl3_rr2.wav",
+   "sha256": "a46317695f136202f901f588f8c254f1aa7f32adde0c41c80e4433c1536b0105",
+   "bytes": 52428
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl4_rr1.wav",
+   "sha256": "5f4365f5e409caa040ed33f1a9b122819736ad294f4745876c2761a1d86b85ad",
+   "bytes": 49564
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab2_vl4_rr2.wav",
+   "sha256": "777d6c8e1e337cd2984b4164de28eda7cd1a8512b75482a1c8572c8a39c8068a",
+   "bytes": 49446
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl1_rr1.wav",
+   "sha256": "74599a0433c735432df2007c7f144fce95ec8be98f1dc797d866de657d23ddf2",
+   "bytes": 90938
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl1_rr2.wav",
+   "sha256": "dcd8016d0f1c9d0ede603c90d45ba62c853dadf1895b7ddaef3dd4e88829eed0",
+   "bytes": 90190
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl2_rr1.wav",
+   "sha256": "5ca0acb0bf4dbea754bacdc8ee798b0baf9e2cc7a542ed4d5e2b4cac48efb520",
+   "bytes": 89894
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl2_rr2.wav",
+   "sha256": "ad85e7ae8986330b3e06ff60da0ea172f8816ca14aa42a2280c7710abffa41bf",
+   "bytes": 91330
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl3_rr1.wav",
+   "sha256": "e39970de7aa9cd9684881532671e138a88550ae347aae9d2ff3d23b973b86efa",
+   "bytes": 46862
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl3_rr2.wav",
+   "sha256": "a3a043a6363a2022c3983b9182d8a265e336ab4c6d56c7aa10c8d45d5b33972a",
+   "bytes": 46812
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl4_rr1.wav",
+   "sha256": "a40302fbc201e1741e456de77ab052286842710a462f0f53945bbc388574fab1",
+   "bytes": 47692
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/a2_vl4_rr2.wav",
+   "sha256": "b5aa3916238fa48baa84d318174352f93251608f32dd477d843a4d5da450c2aa",
+   "bytes": 49824
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl1_rr1.wav",
+   "sha256": "be5ece76eb738c4f1fb6746a22311c745f7d37604c4868ca2303e273176575d1",
+   "bytes": 90878
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl1_rr2.wav",
+   "sha256": "67c1df3ce691cfecd2998a3aaea8140815e13fb131369da0964f65314965c418",
+   "bytes": 90208
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl2_rr1.wav",
+   "sha256": "a98d5468fd0ceb72fab8479d26be2494993a57ba2b8a7ade41a8d4d5abf046ae",
+   "bytes": 91604
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl2_rr2.wav",
+   "sha256": "11e6589a5dcd3a48becd5e2c2219397b3bd342d58f84decb4a04b23720f7ed99",
+   "bytes": 91040
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl3_rr1.wav",
+   "sha256": "5243b3c59a33f12328c57b3637b5178e2e9c028be0078375ade7595cd13ed1e4",
+   "bytes": 47608
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl3_rr2.wav",
+   "sha256": "dd1e38f410da2bef43d4174791effe5ff903ccb12e432e2971cfe482e6a8863a",
+   "bytes": 47342
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl4_rr1.wav",
+   "sha256": "5829b15214a8d6ec75620133858a4d74d086cfe2d41aa5de603add0e8e5cc8ae",
+   "bytes": 48938
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/bb2_vl4_rr2.wav",
+   "sha256": "181418750592ab9538250ba865d0faaef51fee4ba02a1dd06c80f90a3a953c67",
+   "bytes": 44850
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl1_rr1.wav",
+   "sha256": "16f242aaa13d5969b7f8c0fa9c80a4bcf54bad99da79d013bc83cb9109a65da1",
+   "bytes": 90974
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl1_rr2.wav",
+   "sha256": "e45f450df22586f616371049013ce1deccb3e38dcc520f873d3b63b0e9569209",
+   "bytes": 91426
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl2_rr1.wav",
+   "sha256": "48477472b5ad15964564da91b4d6b6643be59d79d805ebee0529cd605965cd63",
+   "bytes": 91022
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl2_rr2.wav",
+   "sha256": "392cb3eef228796862df18f53a79dd043cd003bce58fed65a5e95a59e807b234",
+   "bytes": 90562
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl3_rr1.wav",
+   "sha256": "b9d9e4dd45a9e2105455172a0ee4592e412a2b5a92a91ef42e873103266c2873",
+   "bytes": 50054
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl3_rr2.wav",
+   "sha256": "f3e44a4f8eefc0c86235a19179f043b6cad24d77c64bdffcddc4d2be925567b9",
+   "bytes": 48638
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl4_rr1.wav",
+   "sha256": "4c36e911c57339f1ed47b40b87c4510fc6c0f4eea5023bcf0f0e220f26749a6e",
+   "bytes": 51204
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/b2_vl4_rr2.wav",
+   "sha256": "997d97e4787d7b3c185b4d4b90ac7b80e24d4ecae1f1804a2c1cf3b0c4fffd5f",
+   "bytes": 46690
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl1_rr1.wav",
+   "sha256": "62f35a49ced3b89cdc81b2a7ae34ec36852f5ccd9860d26eed894769e5762152",
+   "bytes": 92104
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl1_rr2.wav",
+   "sha256": "5cfa00e2e8e69841791d5ae213af5904ede6fb91bb69ce7b42ee11ff001d4972",
+   "bytes": 90792
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl2_rr1.wav",
+   "sha256": "0c391ffd6a8f28bc68a8c7942e31622eb52c53d58882bf8738292e25fc5d8da1",
+   "bytes": 91152
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl2_rr2.wav",
+   "sha256": "a332d9a0341ab0478a5dbceb97fb3c962000078cf7401a636b936081ff483b34",
+   "bytes": 91284
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl3_rr1.wav",
+   "sha256": "31b0a9ce04ed5d96fba05200e63e44afec8b19e0ef1f8961d2d9508313eb51e9",
+   "bytes": 46870
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl3_rr2.wav",
+   "sha256": "7a8a710293a6673d64f941cdc688cc7fd1ea6f4ce0717aaaf30870f9499b70de",
+   "bytes": 47110
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl4_rr1.wav",
+   "sha256": "3f62a670fd672b9eb270d42514e8f2a436ddabfc6886482a99ed209e63bf9418",
+   "bytes": 46060
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/c3_vl4_rr2.wav",
+   "sha256": "e6036e17bc36e6a695a1c3361afdb1ad4d50d0b875587ad658a1cee8ef0d810b",
+   "bytes": 46270
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl1_rr1.wav",
+   "sha256": "7aecc63a0c6500af27f429f4b8ef7a407aaa22d632676105f06f2969722f5ecd",
+   "bytes": 89542
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl1_rr2.wav",
+   "sha256": "188f5725610d1b3c3c23955a916ee177004b5b14d799c38d5b5ee10cd843806d",
+   "bytes": 90310
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl2_rr1.wav",
+   "sha256": "941fbdc75c3af6c17c5322ccffd139c201ccf92285979a637b67eb881d7c840d",
+   "bytes": 91494
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl2_rr2.wav",
+   "sha256": "ec53ec4765f22802002b056477b1b74a7e794b4292413c94bcc00fffa3ff5aea",
+   "bytes": 90914
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl3_rr1.wav",
+   "sha256": "a4a69d75f87ea839ffc5ebab46ecc8de36fcf5b8f244f59eb2e1d7cae0845ea8",
+   "bytes": 46918
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl3_rr2.wav",
+   "sha256": "dd5a09fced68ef10339d6e7809fb587c707aae7bed6f13ad9904dd8ce98eeb80",
+   "bytes": 47086
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl4_rr1.wav",
+   "sha256": "fc8b1418d72774ba122e2978ad29d3c467aef3d4ee09c98bf1d455619626a14a",
+   "bytes": 46360
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/db3_vl4_rr2.wav",
+   "sha256": "3410d653b4d7ab8fbdf86b28876c632c7a884647471a34ab4d624e11f71dadb7",
+   "bytes": 45764
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl1_rr1.wav",
+   "sha256": "bc9d4935cbaebef35fa3d51e383fbf87ac59a28ad7d897d80e49041bd835e2f9",
+   "bytes": 90170
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl1_rr2.wav",
+   "sha256": "9207925c5fac177fa6d3bd18cba9fafaba168e142289646de5176570b6aaf318",
+   "bytes": 89982
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl2_rr1.wav",
+   "sha256": "cf5261089e29942857bb1038dbd06f9dd13a53ac74a4a2eeca47047ea1332828",
+   "bytes": 90650
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl2_rr2.wav",
+   "sha256": "803f609aaa9c1d4f126b1c0c224e7e5a4ef2c0b5bdeb7113103ce4a96b1feec6",
+   "bytes": 90194
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl3_rr1.wav",
+   "sha256": "b241303ce884be6c106c32643140bc06e4410bd5949fb53216f13db103151c81",
+   "bytes": 46550
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl3_rr2.wav",
+   "sha256": "016c5db06c3dadd6e1faa6157247fe678f2d3046081cccbd5d9a235270464f22",
+   "bytes": 46914
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl4_rr1.wav",
+   "sha256": "66192dcebc17080fe06ccd0a8bc4e3ed25dc1edf55f0942244379f6cc24c90d1",
+   "bytes": 45884
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/d3_vl4_rr2.wav",
+   "sha256": "44e430e16567f5ff1e46cabd45b8549c67373fd35d9b4c344232ae4e7c9d315c",
+   "bytes": 46388
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl1_rr1.wav",
+   "sha256": "a48e31d00f59e184b502a2f7e680c3c7a2c8a12d169ef44f4ac508d5f5649cd6",
+   "bytes": 89660
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl1_rr2.wav",
+   "sha256": "332a7c6520d8d0eff9552399174e1552d608941c44985bfb8396885cf1cdac7e",
+   "bytes": 89576
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl2_rr1.wav",
+   "sha256": "2edca0f4914ddcb0f957f3910dc7ffeba0e57e8949ffd2cc36b7291810df72f4",
+   "bytes": 91524
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl2_rr2.wav",
+   "sha256": "fb6caf83aecad0949f91c545f7ee50ebc7cf5fad58224b68bda725134c62b5c4",
+   "bytes": 91640
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl3_rr1.wav",
+   "sha256": "ebe0e9dbbe50562d2d78cbbb9f881965f5b9558ff0b6fc90e5969b47f2bb76bb",
+   "bytes": 46844
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl3_rr2.wav",
+   "sha256": "77ec6f31a958a9ec6cf5c1e6c110dae59e9cdaefc8a106d9786bac3a5d06dd66",
+   "bytes": 48016
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl4_rr1.wav",
+   "sha256": "2f1744409aeb0e561a56b54a130c7eca76c055b2a5256f934b7c3fdab1c38339",
+   "bytes": 46460
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/eb3_vl4_rr2.wav",
+   "sha256": "934e3eee5bb3d9dc77a0e275678f2f827b51ecda86dba57f55d15fbd43e30251",
+   "bytes": 46632
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl1_rr1.wav",
+   "sha256": "905f4c054f50b6c5d2a9d24f047b6e2f893d0d117b7d55523a07dc080c406fcf",
+   "bytes": 90418
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl1_rr2.wav",
+   "sha256": "26ca10a66679c49a9a9cb9865870ba99957d5e17e3dae0c7747eaba9a0d82cc6",
+   "bytes": 90470
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl2_rr1.wav",
+   "sha256": "fbd57ace0ea952e80496976535f5342596edf2d1b7a1e51aa1f3adf810d20dcb",
+   "bytes": 92606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl2_rr2.wav",
+   "sha256": "aaa9c89c44e05ba6858b9bebd193d663ce36b6da8bd23d789ad69ed8fe2896e9",
+   "bytes": 88798
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl3_rr1.wav",
+   "sha256": "fccdf61e33acdf85d2a7f6c4fff4857951362f27d6845d4ab894feb4e5fbb14f",
+   "bytes": 47188
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl3_rr2.wav",
+   "sha256": "890dee48227f1527a4d11ee528874bc89f88a56d2b27f2812849d1373735c3d1",
+   "bytes": 47178
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl4_rr1.wav",
+   "sha256": "e22a3ed101065d86b87ff957449246e4ac4275d4def7dc4520328465eb47fbac",
+   "bytes": 46184
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/e3_vl4_rr2.wav",
+   "sha256": "bfb35eeebe8b75773dcb1bd52400561f5f17907975fe3e4453f517fafc3b9fca",
+   "bytes": 45972
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl1_rr1.wav",
+   "sha256": "44f2703532f598a1d6ea6ab2bc4a4d0f616ea0fb14d6b346ea70a04ef159f85d",
+   "bytes": 89750
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl1_rr2.wav",
+   "sha256": "9f7c020c8a8a6fd804b621fc9d1f76d7d0de17da3146dfa74b9f474109492bc9",
+   "bytes": 88612
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl2_rr1.wav",
+   "sha256": "394c9cc3260695dcd9a1df0f40ca0157ec1bcf4b07a696eb13c26ac2d83801d1",
+   "bytes": 89452
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl2_rr2.wav",
+   "sha256": "7be06729885efd606f385c1f94074aa0135d8ca6bb657423549631b0ab917d9c",
+   "bytes": 90052
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl3_rr1.wav",
+   "sha256": "56b16e29b10b5254d09906454961a6e4262c156bec4f0648020b5782853d7700",
+   "bytes": 47058
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl3_rr2.wav",
+   "sha256": "eb0248485b89371423f3306f24342303561c6bca25ede8b5db794fb2b2507975",
+   "bytes": 45742
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl4_rr1.wav",
+   "sha256": "ffb1e64a345ac29b883791f8dd09621162faca14d3f8b450f6b98eaeeb2f544c",
+   "bytes": 46640
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/f3_vl4_rr2.wav",
+   "sha256": "ccc8376f87ec1bd8bb1179e84cf4bfd4df444332e0272be186929fd03c556e51",
+   "bytes": 46504
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl1_rr1.wav",
+   "sha256": "58d30f67721cfcdeb51149db0e202e189fb4dffec941d1ce0f4a2a1c64e175e4",
+   "bytes": 89030
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl1_rr2.wav",
+   "sha256": "c4ad5d92a1e7b937a86613991f6c5a3d39b769b605bf6769dc934e89d1b8dbec",
+   "bytes": 88786
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl2_rr1.wav",
+   "sha256": "43b02342b9041c14197f5f000c6122217e73c9087922a059d36f08d71689932d",
+   "bytes": 90258
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl2_rr2.wav",
+   "sha256": "f832c0ff0cfc00ad9c6c70dcb0eb5f644569cabea29bb1fa1ab586668ed84494",
+   "bytes": 86958
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl3_rr1.wav",
+   "sha256": "425f58b772e0e604e85fa36672cff733a3a6bdb756a6cfbc481af8cedeb38eac",
+   "bytes": 46048
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl3_rr2.wav",
+   "sha256": "66e5ccdc0f680501ec5b4830debc4cd75731662bea5d53d149ce2fe19a0279fe",
+   "bytes": 46044
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl4_rr1.wav",
+   "sha256": "82dd9201db650a1b54e9024787257976c217ad313a927a9cad9d3cb4e093c288",
+   "bytes": 45426
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/gb3_vl4_rr2.wav",
+   "sha256": "1868954c911af27984c54798d4b3c8d60b0f69d5b6c8a480d236298d9a5c70bd",
+   "bytes": 45928
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl1_rr1.wav",
+   "sha256": "0020c544b0bfd61e80a2bbdb76826b07b99d9f485fd7271711d1e0d3455853d3",
+   "bytes": 88594
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl1_rr2.wav",
+   "sha256": "d80e2d330400cd986199a0414d6f02fcf4727daad46d86b7bf4d040829e645cf",
+   "bytes": 89508
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl2_rr1.wav",
+   "sha256": "649b34eee7e7bb4a42bd5dc56fefbfbe0703ab7c3bebde3c766eb83246eab1ab",
+   "bytes": 90232
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl2_rr2.wav",
+   "sha256": "96e64810210bd6aefe3481df6925f54e97a71280a2879bea81d66ef7a39a8b99",
+   "bytes": 91880
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl3_rr1.wav",
+   "sha256": "10428c2b3ab5236d7958117096121d6d59464db275abd74fdde12079d9ab26bb",
+   "bytes": 46182
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl3_rr2.wav",
+   "sha256": "cbc511ed375fd78f7f187655fa9ab20405be41e91f11d4f282439796149766e6",
+   "bytes": 46434
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl4_rr1.wav",
+   "sha256": "5d64a9ca01356722cd584a9b3a49abd3e0a106e86d1b49b5fa99fd0712919cdd",
+   "bytes": 50520
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/g3_vl4_rr2.wav",
+   "sha256": "53b1ac1a2c7b8b5a21207c59311ca73a89b4ec24ffda6620ab2dd2c95dec326c",
+   "bytes": 49874
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl1_rr1.wav",
+   "sha256": "ad52507bdce9df34ef19a092cb0ee75a289566323ee23ce6fb3d2edaf0a23547",
+   "bytes": 90262
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl1_rr2.wav",
+   "sha256": "5e93c4e551fde9e2a2e3a75c79980fbc9a98ecd1b5dce0a90d49d057144c4cd4",
+   "bytes": 90418
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl2_rr1.wav",
+   "sha256": "1a3fb692a049fb64338817af720187353d56507b6914a852c0d61d89de16b184",
+   "bytes": 90398
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl2_rr2.wav",
+   "sha256": "123f8ea6e9708cf2629bca8b974d82dc2163f1f66a99baf04c69b4a20de3ba89",
+   "bytes": 89938
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl3_rr1.wav",
+   "sha256": "917e49ac5e98060332c8bdd35cd3fab032e9b8ddb4c1c3fe8cdef224ea328240",
+   "bytes": 49042
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl3_rr2.wav",
+   "sha256": "81f030f101982717f415c6fe3c7659bc48e23540c1380819f9811d5f7ba62623",
+   "bytes": 48428
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl4_rr1.wav",
+   "sha256": "fb75c5b873bc609e677055d11686fd28a978bffc449d16e1194cf05d259c53dd",
+   "bytes": 45408
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.bear-sax",
+   "commit": "7abb3c652525a15dfac80e1b5dfbba9964ee568f",
+   "file": "Samples/ab3_vl4_rr2.wav",
+   "sha256": "3ea2efbd303b50dd94d1fd064a9c19026c54eb69dc4ba62583c2fb80561f6699",
+   "bytes": 46144
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/f0_sus_cnd.wav",
+   "sha256": "94e998475076ce23d7741267191d19b0f7cb75c3ac0013d2404c3d113a48d848",
+   "bytes": 578594
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/gb0_sus_cnd.wav",
+   "sha256": "b68d834b740244e1923fcf37986561139a693dc41d68a248a490c678ef126dff",
+   "bytes": 571376
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/g0_sus_cnd.wav",
+   "sha256": "9093974cae063e3dcc710783323b5a4e8d7d95dbceb897cb481b32de488bb413",
+   "bytes": 457616
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/ab0_sus_cnd.wav",
+   "sha256": "10ab7db4684b946e60b7e6f6fad26aa5377fcd8071e1b75de96a50766ed13dbd",
+   "bytes": 523606
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/a0_sus_cnd.wav",
+   "sha256": "47f7b88507e792f8f32a2f86f6bfb46a22bb6f2f2930c76ba840a95d67e53060",
+   "bytes": 565310
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/bb0_sus_cnd.wav",
+   "sha256": "f6cb4d5658b23e63cca833621657db68526b63aef84e410a71fc600ab2e9556f",
+   "bytes": 521802
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/b0_sus_cnd.wav",
+   "sha256": "8fcdee0f425ac377bd0f3baf1cd5365384febc0488da9fc2fd44af96e30456e8",
+   "bytes": 494312
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/c1_sus_cnd.wav",
+   "sha256": "2f9ccccacbac7db246b1c270cb72e10d8019248e5ace5efe84aa7eec18900803",
+   "bytes": 491980
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/db1_sus_cnd.wav",
+   "sha256": "cae805b5b6bee3850073ee61b538e02823cb49ba0c9f61f23322e23e020474c2",
+   "bytes": 491208
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/d1_sus_cnd.wav",
+   "sha256": "9d54b1c05e1166462df1fefd39c898ea6772619e918760b5c3e42ba730606e36",
+   "bytes": 473512
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/eb1_sus_cnd.wav",
+   "sha256": "cf2c89de511b0e7566c99daeeb8bfb7533a1d0487bae16298feb42b54849812d",
+   "bytes": 486424
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/e1_sus_cnd.wav",
+   "sha256": "f019d87a432995780ab07ba52b62ab79d9da00852bc4cc7ca0e4be5aad4fbf16",
+   "bytes": 541474
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/f1_sus_cnd.wav",
+   "sha256": "e582d542e805d15dbbc779747a0139d6c00ae8f7233ede32599c403955f4f835",
+   "bytes": 472270
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/gb1_sus_cnd.wav",
+   "sha256": "3b7e427466f290dad790da17253d813f82c19271bfeaab283b2e9468dda07f2d",
+   "bytes": 509692
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/g1_sus_cnd.wav",
+   "sha256": "d574f14e4a9a6b5178b97fde7da23adc76c9f66ab93b54914a168197c1837ca4",
+   "bytes": 532384
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/ab1_sus_cnd.wav",
+   "sha256": "d58bb00a78450d3581a02ec80b9640bc59a338cebf3881bcddb12057a750d0ee",
+   "bytes": 544974
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/a1_sus_cnd.wav",
+   "sha256": "36211b87dd6b1eec4a295fbbe11dffddcd01318bcaee657d70b0cf45c4443831",
+   "bytes": 543004
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/bb1_sus_cnd.wav",
+   "sha256": "e6f3ca1bf1ab1971d135b79f038a34012ca4cf348476954b23612c2c95cb1d41",
+   "bytes": 560948
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/b1_sus_cnd.wav",
+   "sha256": "44a13452f1809b836893b997a30f0bd3f474ee2de5a71ded6bb831201f683f0a",
+   "bytes": 567662
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/c2_sus_cnd.wav",
+   "sha256": "b44125e8b692e86cb4d284058c7ae6b45f55a745fa2750f71d9c49be5491e399",
+   "bytes": 539240
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/db2_sus_cnd.wav",
+   "sha256": "70cb3500d03e12b303a138cb42d25cdb150c4b25955130255c638ad83a6a11a7",
+   "bytes": 502582
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/d2_sus_cnd.wav",
+   "sha256": "538413b00333bb755b6902587eb9a976cfcc1301849e50fb23b729d3b3516992",
+   "bytes": 493654
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/eb2_sus_cnd.wav",
+   "sha256": "a13fbfcb569cee92b24aaadeaea1c540e4c1131279f6cb4d5a3179dfbe2a6adb",
+   "bytes": 489368
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/e2_sus_cnd.wav",
+   "sha256": "5f036d65aba3978585056a9affe8d93342549f98160ef2b2ab128a17fb59483a",
+   "bytes": 516890
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/f2_sus_cnd.wav",
+   "sha256": "62b6cfa9b9bb386ef8a96107d35a2ca7db122f8bdf836c991fc05c6214a48591",
+   "bytes": 559778
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/gb2_sus_cnd.wav",
+   "sha256": "533f9a6c9136acf13db4ff183d0e3b5e5c0deba9e5183b5b93085c6816833809",
+   "bytes": 501706
+  },
+  {
+   "repo": "sfzinstruments/karoryfer.war-tuba",
+   "commit": "5b62dd6ef6b00281bb734769e44a63f5e013018a",
+   "file": "Samples/g2_sus_cnd.wav",
+   "sha256": "3b5f4bf1b24e76ad92855a9a1268efee91afe29c86ddf461b98917092027be89",
+   "bytes": 502906
+  }
+ ]
+}

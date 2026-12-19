@@ -1,0 +1,66 @@
+{
+ "bsaxst": {
+  "files": 1,
+  "layers": 4,
+  "how": {
+   "key": 2,
+   "oct12": 232,
+   "oct24": 1,
+   "key-far": 4,
+   "det": 17
+  },
+  "octs": {
+   "0": 17,
+   "12": 232,
+   "24": 1
+  },
+  "far": [
+   [
+    "Samples/db2_vl1_rr1.wav",
+    37,
+    21.3
+   ],
+   [
+    "Samples/bb2_vl1_rr2.wav",
+    46,
+    39.26
+   ],
+   [
+    "Samples/b2_vl1_rr2.wav",
+    47,
+    21.68
+   ],
+   [
+    "Samples/f3_vl1_rr2.wav",
+    53,
+    65.64
+   ]
+  ],
+  "mainOct": 12,
+  "fixOct": 18,
+  "zones": 256,
+  "range": [
+   37,
+   68.443
+  ],
+  "sec": 144.5
+ },
+ "wtubas": {
+  "files": 1,
+  "layers": 1,
+  "how": {
+   "oct12": 27
+  },
+  "octs": {
+   "12": 27
+  },
+  "far": [],
+  "mainOct": 12,
+  "zones": 27,
+  "range": [
+   29.001,
+   54.995
+  ],
+  "sec": 93.5
+ }
+}
