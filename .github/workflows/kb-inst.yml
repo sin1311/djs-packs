@@ -3,11 +3,12 @@ name: kb-inst
 on:
   workflow_dispatch:
     inputs:
-      only: { description: '악기만(egtr · mbass · asax · bcello — 쉼표 · 비우면 모두)', required: false, default: '' }
+      only: { description: '악기만(쉼표 · 비우면 그 팩 모두)', required: false, default: '' }
+      pack: { description: '팩(kb-inst = 기타 · 콘트라베이스 · 알토 색소폰 · 첼로 / kb-inst2 = 바리톤 색소폰 · 콘트라베이스 활 · 첼로 스타카토 · 튜바)', required: false, default: 'kb-inst' }
 permissions:
   contents: write
 concurrency:
-  group: kb-inst
+  group: kb-inst-${{ github.event.inputs.pack }}
   cancel-in-progress: false
 jobs:
   build:
@@ -22,14 +23,16 @@ jobs:
       - name: 시험
         run: node scripts/kb-bass.test.mjs && node scripts/kb-inst.test.mjs
       - name: 팩 만들기
-        env: { ONLY: "${{ github.event.inputs.only }}" }
+        env: { ONLY: "${{ github.event.inputs.only }}", PACK: "${{ github.event.inputs.pack }}" }
         run: |
           case "$ONLY" in *[!a-z,]*) echo "악기 이름은 영문 소문자 · 쉼표만"; exit 1;; esac
-          if [ -n "$ONLY" ]; then node scripts/kb-inst.mjs --out out/ki --only "$ONLY"; else node scripts/kb-inst.mjs --out out/ki; fi
+          case "$PACK" in kb-inst|kb-inst2) ;; *) echo "팩은 kb-inst · kb-inst2 만"; exit 1;; esac
+          if [ -n "$ONLY" ]; then node scripts/kb-inst.mjs --pack "$PACK" --out out/ki --only "$ONLY"; else node scripts/kb-inst.mjs --pack "$PACK" --out out/ki; fi
           du -sh out/ki; ls -la out/ki; cat out/ki/report.json
       - name: 가지에 올리기
+        env: { PACK: "${{ github.event.inputs.pack }}" }
         run: |
           git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           cp README.md out/ki/README.md
-          cd out/ki && git init -q -b kb-inst && git add -A && git commit -q -m "녹음 악기 팩 2 (Karoryfer CC0)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kb-inst
+          cd out/ki && git init -q -b "$PACK" && git add -A && git commit -q -m "녹음 악기 팩 $PACK (Karoryfer CC0)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$PACK"
           echo "커밋: $(git rev-parse HEAD)"

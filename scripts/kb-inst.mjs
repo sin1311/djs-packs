@@ -15,7 +15,7 @@ import { validatePack } from '../src/learn/core/license.js'
 import { CC0, rootOf, trim, decode, encodeOpus, pitchOf } from './kb-bass.mjs'
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d }
-const OUT = arg('out', 'out/ki'), SRC = arg('src', '.cache/kb-src'), ONLY = arg('only', ''), SR = 48000, KBPS = +arg('kbps', 56)
+const OUT = arg('out', 'out/ki'), SRC = arg('src', '.cache/kb-src'), ONLY = arg('only', ''), PACK = arg('pack', 'kb-inst'), SR = 48000, KBPS = +arg('kbps', 56)
 export const DYN = { ppp: 0, pp: 1, p: 2, mp: 3, mf: 4, f: 5, ff: 6, fff: 7 }
 /* 악기: 저장소 · 고정 커밋 · 폴더 · 이름 거름 · rr 읽기 · 상한(rr 수 · 초) */
 export const INST = {
@@ -23,14 +23,21 @@ export const INST = {
   mbass: { repo: 'sfzinstruments/karoryfer.meatbass', commit: 'ac9e859564bda286ab5ec672d00ff1aa2fef2895', dir: 'Samples/pizz', skip: /^perc/, id: 'mbass', title: '콘트라베이스 피치카토(Karoryfer Meatbass)', cap: 3.0, maxRr: 3, env: { a: 0.002, r: 0.12 } },
   asax: { repo: 'sfzinstruments/karoryfer.weresax', commit: 'a4d756b21d2a573aca0d840cce7e71ba5effd4c6', dir: 'Samples/alto', keep: /_cnd\.wav$/i, id: 'asax', title: '알토 색소폰(Karoryfer Weresax)', cap: 3.4, maxRr: 2, env: { a: 0.012, r: 0.18 } },
   bcello: { repo: 'sfzinstruments/karoryfer-bigcat.cello', commit: '6fd75fbfc1dbb3109bf26220ba1adea46188a18b', dir: 'Samples/sus', id: 'bcello', title: '첼로(Karoryfer × bigcat)', cap: 3.6, maxRr: 2, env: { a: 0.015, r: 0.3 } },
+  /* 12-19 ④-1c 2부(팩 kb-inst2): 바리톤 색소폰 · 콘트라베이스 활 다섯 세기 · 첼로 스타카토 · 튜바
+     Bear Sax 의 vl1 ~ 4 × rr 파일은 0.5 초 스타카토(readme: 지속음 세기는 CC1 · 스타카토 세기는 velocity) → 지속음 looped_p · looped_f(7.6 초 · 앞 3.4 초)를 두 층으로 · 스타카토 판은 다음(열어 둠) */
+  bsax: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer.bear-sax', commit: '7abb3c652525a15dfac80e1b5dfbba9964ee568f', dir: 'Samples', keep: /_looped_[pf]\.wav$/i, id: 'bsax', title: '바리톤 색소폰(Karoryfer Bear Sax · 1926 Conn — 지속음 p · f)', cap: 3.4, maxRr: 1, env: { a: 0.012, r: 0.18 } },
+  mbarco: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer.meatbass', commit: 'ac9e859564bda286ab5ec672d00ff1aa2fef2895', dir: 'Samples/arco', id: 'mbarco', title: '콘트라베이스 활(Karoryfer Meatbass)', cap: 3.6, maxRr: 2, env: { a: 0.02, r: 0.3 } },
+  bcstac: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer-bigcat.cello', commit: '6fd75fbfc1dbb3109bf26220ba1adea46188a18b', dir: 'Samples/staccato', id: 'bcstac', title: '첼로 스타카토(Karoryfer × bigcat)', cap: 1.6, maxRr: 3, env: { a: 0.003, r: 0.12 } },
+  wtuba: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer.war-tuba', commit: '5b62dd6ef6b00281bb734769e44a63f5e013018a', dir: 'Samples', keep: /_s_vl\d_rr\d_cnd\.wav$/i, id: 'wtuba', title: '튜바(Karoryfer War Tuba)', cap: 2.0, maxRr: 3, env: { a: 0.006, r: 0.15 } },
 }
+export const packOf = (k) => INST[k].pack || 'kb-inst'
 /* 파일 이름 → { key(표준 MIDI — 옥타브 관례는 실측이 고침), dyn(세기 순서 값), rr } · 못 읽으면 null
-   예: a2_f_rr1.wav · a0_vl4_rr2.wav · a2_f_rr1_cnd.wav · A1_f_d.wav(d = 내림 활 · g = 올림 활) */
+   예: a2_f_rr1.wav · a0_vl4_rr2.wav · a2_f_rr1_cnd.wav · A1_f_d.wav(d = 내림 활 · g = 올림 활) · a0_vl3_up.wav(down · up) · A1_mf_2.wav · Eb2_mp3.wav(세기 + 번호) · a0_s_vl1_rr1_cnd.wav(s = 짧은 음 — 거름이 고름) */
 export function parseName(f) {
   const b = f.split('/').pop().replace(/\.(wav|flac)$/i, ''), t = b.split('_'), m = /^([a-gA-G])([b#]?)(-?\d)$/.exec(t[0]); if (!m) return null
   const pc = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 }[m[1].toLowerCase()] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0), key = 12 * (+m[3] + 1) + pc
   let dyn = null, rr = 0
-  for (const x of t.slice(1)) { const l = x.toLowerCase(); if (l in DYN) dyn = DYN[l]; else if (/^vl\d$/.test(l)) dyn = +l.slice(2); else if (/^rr\d+$/.test(l)) rr = +l.slice(2) - 1; else if (l === 'd') rr = 0; else if (l === 'g') rr = 1 }
+  for (const x of t.slice(1)) { const l = x.toLowerCase(); if (l in DYN) dyn = DYN[l]; else if (/^vl\d$/.test(l)) dyn = +l.slice(2); else if (/^rr\d+$/.test(l)) rr = +l.slice(2) - 1; else if (l === 'd' || l === 'down') rr = 0; else if (l === 'g' || l === 'up') rr = 1; else if (/^\d$/.test(l)) rr = +l - 1; else { const dm = /^(ppp|pp|p|mp|mf|f|ff|fff)(\d)$/.exec(l); if (dm) { dyn = DYN[dm[1]]; rr = +dm[2] - 1 } } }
   return dyn == null ? null : { key, dyn, rr }
 }
 /* 층 = 그 악기에 있는 세기 값들의 순위 */
@@ -38,8 +45,9 @@ export function layersOf(items) { const lv = [...new Set(items.map((x) => x.dyn)
 const sha = (b) => createHash('sha256').update(b).digest('hex')
 function fetchRepo(D) {
   const dir = join(SRC, D.repo.split('/')[1])
-  if (!existsSync(join(dir, '.git'))) { mkdirSync(SRC, { recursive: true }); execFileSync('git', ['clone', '-q', '--filter=blob:none', '--no-checkout', 'https://github.com/' + D.repo, dir], { stdio: 'inherit' }) }
-  execFileSync('git', ['-C', dir, 'checkout', '-q', D.commit, '--', 'LICENSE', D.dir], { stdio: 'inherit' })
+  const tries = (f) => { for (let k = 1; ; k++) { try { return f() } catch (e) { if (k >= 4) throw e; console.log(`  다시 받기 ${k}/3 (${D.repo}) — 그물 끊김`); execFileSync('sleep', [String(15 * k)]) } } } /* 12-19 Actions 러너에서 GitHub 받기가 5분 막혀 실패한 적 있음 */
+  if (!existsSync(join(dir, '.git'))) { mkdirSync(SRC, { recursive: true }); tries(() => execFileSync('git', ['clone', '-q', '--filter=blob:none', '--no-checkout', 'https://github.com/' + D.repo, dir], { stdio: 'inherit' })) }
+  tries(() => execFileSync('git', ['-C', dir, 'checkout', '-q', D.commit, '--', 'LICENSE', D.dir], { stdio: 'inherit' }))
   return dir
 }
 
@@ -47,7 +55,7 @@ async function main() {
   if (existsSync(OUT)) rmSync(OUT, { recursive: true }); mkdirSync(OUT, { recursive: true })
   const instruments = {}, files = {}, sources = [], report = {}, assets = []
   for (const [k, D] of Object.entries(INST)) {
-    if (ONLY && !ONLY.split(',').includes(k)) continue
+    if ((D.pack || 'kb-inst') !== PACK || (ONLY && !ONLY.split(',').includes(k))) continue
     const dir = fetchRepo(D), lic = readFileSync(join(dir, 'LICENSE'))
     if (!lic.toString('utf8').includes(CC0)) throw new Error(D.repo + ' LICENSE 에 "' + CC0 + '" 이 없어요 — 멈춤(사람이 원문 다시 확인)')
     assets.push({ id: 'karoryfer-' + k, kind: 'sample', title: D.title, source: 'Karoryfer Samples (sfzinstruments)', url: 'https://github.com/' + D.repo, license: 'CC0-1.0', author: 'Karoryfer Samples', use: 'ship', terms: { url: `https://github.com/${D.repo}/blob/${D.commit}/LICENSE`, quote: CC0, license_sha256: sha(lic), commit: D.commit } })
@@ -74,7 +82,7 @@ async function main() {
     report[k] = { ...R, zones: zones.length, range: [Math.min(...roots), Math.max(...roots)], sec: +(sprites.reduce((a, s) => a + s.t, 0) / SR).toFixed(1), files: fl.length }
     console.log(`  ${D.id}: 존 ${zones.length} · 층 ${L.n} · 음역 ${report[k].range.join('~')} · ${report[k].sec}초 · 옥타브 ${mainOct} · ${JSON.stringify(R.how)}`)
   }
-  const man = { format: 'djs-pack/1', id: 'kb-inst', tier: 'addon', pack: 'core', license: 'CC0-1.0', sr: SR, codec: 'opus', built: 'scripts/kb-inst.mjs', assets, files, instruments }
+  const man = { format: 'djs-pack/1', id: PACK, tier: 'addon', pack: 'core', license: 'CC0-1.0', sr: SR, codec: 'opus', built: 'scripts/kb-inst.mjs', assets, files, instruments }
   const v = validatePack(man); if (!v.ok) throw new Error('라이선스 검사 실패: ' + v.problems.join(' / '))
   man.credits = v.credits
   writeFileSync(join(OUT, 'manifest.json'), JSON.stringify(man)); writeFileSync(join(OUT, 'sources.json'), JSON.stringify({ sources }, null, 1)); writeFileSync(join(OUT, 'report.json'), JSON.stringify(report, null, 1))
