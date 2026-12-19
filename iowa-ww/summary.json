@@ -1,0 +1,202 @@
+[
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISFlute2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISFlute2012.html",
+  "type": "text/html",
+  "length": "30990",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 166,
+  "text_len": 5199
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISOboe2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISOboe2012.html",
+  "type": "text/html",
+  "length": "21096",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 123,
+  "text_len": 3434
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbClarinet2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbClarinet2012.html",
+  "type": "text/html",
+  "length": "24582",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 133,
+  "text_len": 4066
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassoon2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassoon2012.html",
+  "type": "text/html",
+  "length": "22585",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 128,
+  "text_len": 3713
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISHorn2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISHorn2012.html",
+  "type": "text/html",
+  "length": "22669",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 132,
+  "text_len": 3674
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTenorTrombone2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTenorTrombone2012.html",
+  "type": "text/html",
+  "length": "21807",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 121,
+  "text_len": 3636
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTuba2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTuba2012.html",
+  "type": "text/html",
+  "length": "21417",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 125,
+  "text_len": 3498
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISEbAltoSaxophone2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISEbAltoSaxophone2012.html",
+  "type": "text/html",
+  "length": "29523",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 153,
+  "text_len": 4880
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbSopranoSaxophone2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbSopranoSaxophone2012.html",
+  "type": "text/html",
+  "length": "29306",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 153,
+  "text_len": 4839
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbTrumpet2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbTrumpet2012.html",
+  "type": "text/html",
+  "length": "30253",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 160,
+  "text_len": 5203
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassTrombone2012.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassTrombone2012.html",
+  "type": "text/html",
+  "length": "20234",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 115,
+  "text_len": 3372
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISflute.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISflute.html",
+  "type": "text/html",
+  "length": "19945",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 117,
+  "text_len": 3181
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISoboe.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISoboe.html",
+  "type": "text/html",
+  "length": "16694",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 102,
+  "text_len": 2710
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISBbclarinet.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISBbclarinet.html",
+  "type": "text/html",
+  "length": "17335",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 105,
+  "text_len": 2815
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISbassoon.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISbassoon.html",
+  "type": "text/html",
+  "length": "17450",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 106,
+  "text_len": 2842
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISFrenchhorn.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISFrenchhorn.html",
+  "type": "text/html",
+  "length": "16615",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 103,
+  "text_len": 2674
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIStenortrombone.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIStenortrombone.html",
+  "type": "text/html",
+  "length": "16942",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 103,
+  "text_len": 2802
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MIStuba.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MIStuba.html",
+  "type": "text/html",
+  "length": "16130",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 100,
+  "text_len": 2630
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISaltosaxophone.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISaltosaxophone.html",
+  "type": "text/html",
+  "length": "18978",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 113,
+  "text_len": 3135
+ },
+ {
+  "url": "https://theremin.music.uiowa.edu/MISPost2012Intro.html",
+  "status": 200,
+  "final": "https://theremin.music.uiowa.edu/MISPost2012Intro.html",
+  "type": "text/html",
+  "length": "18692",
+  "title": "University of Iowa Electronic Music Studios",
+  "links": 87,
+  "text_len": 5949
+ }
+]
