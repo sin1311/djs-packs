@@ -1,0 +1,49 @@
+[
+ {
+  "url": "https://freepats.zenvoid.org/",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Sound banks",
+  "links": 41,
+  "text_len": 965
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Organ/",
+  "status": 403,
+  "final": "https://freepats.zenvoid.org/Organ/",
+  "type": "text/html",
+  "title": "403 Forbidden",
+  "links": 0,
+  "text_len": 33
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Reed/",
+  "status": 403,
+  "final": "https://freepats.zenvoid.org/Reed/",
+  "type": "text/html",
+  "title": "403 Forbidden",
+  "links": 0,
+  "text_len": 33
+ },
+ {
+  "url": "https://freepats.zenvoid.org/licenses.html",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/licenses.html",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Licenses used by FreePats",
+  "links": 15,
+  "text_len": 2678
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Brass/",
+  "status": 404,
+  "final": "https://freepats.zenvoid.org/Brass/",
+  "type": "text/html",
+  "title": "Not found",
+  "links": 0,
+  "text_len": 90
+ }
+]
