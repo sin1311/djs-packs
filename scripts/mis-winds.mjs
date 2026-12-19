@@ -38,6 +38,19 @@ export const slash1 = (u) => u.replace(/([^:])\/{2,}/g, '$1/')
 /* 이 악기의 파일인가: 이름 머리 · 주법이 맞아야 */
 export const fits = (p, D) => !!p && D.heads.includes(p.head) && p.style === (D.style || '')
 
+/* 12-19 실측: ff 는 2014 한 음 파일 · pp · mf 는 옛 반음계 녹음이라 녹음 크기 차가 섞여 층 사이가 20 ~ 42 dB(튜바 pp − ff) 벌어짐 → 여린 음이 거의 안 들림.
+   층마다 몸통(0.1 ~ 1.0 초) RMS 중앙값을 재고, ff 대비 pp 는 −18 ~ −10 dB · mf 는 −9 ~ −4 dB 안으로 당김(안에 있으면 그대로 — 실제 세기 차는 살림) · 층 안 음끼리의 차는 그대로. */
+export const LAYER_BAND = { 0: [-18, -10], 1: [-9, -4] }
+export function layerTarget(db) { const out = {}; const ff = db[2]; for (const l of [0, 1]) { if (db[l] == null || ff == null) continue; const [lo, hi] = LAYER_BAND[l], d = db[l] - ff; out[l] = d < lo ? lo - d : d > hi ? hi - d : 0 } return out }
+function layerFix(parts) {
+  const rms = (c) => { const a = Math.round(SR * 0.1), b = Math.min(c[0].length, Math.round(SR * 1.0)); let e = 0, n = 0; for (let i = a; i < b; i++) { e += c[0][i] * c[0][i] + c[1][i] * c[1][i]; n += 2 } return n ? 10 * Math.log10(e / n + 1e-20) : null }
+  const med = (v) => { v = v.filter((x) => x != null).sort((a, b) => a - b); return v.length ? v[v.length >> 1] : null }
+  const before = {}; for (const l of [0, 1, 2]) before[l] = med(parts.filter((q) => q.layer === l).map((q) => rms(q.c)))
+  const add = layerTarget(before), gain = {}
+  for (const [l, dB] of Object.entries(add)) { const g = 10 ** (dB / 20); gain[l] = +dB.toFixed(1); for (const q of parts) if (q.layer === +l) q.c = q.c.map((x) => x.map((v) => v * g)) }
+  for (const l of [0, 1, 2]) if (before[l] != null) before[l] = +before[l].toFixed(1)
+  return { before, gain }
+}
 async function main() {
   if (existsSync(OUT)) rmSync(OUT, { recursive: true }); mkdirSync(OUT, { recursive: true }); mkdirSync(SRC, { recursive: true })
   let terms = { url: TERMS_URL, quote: TERMS, page_sha256: 'local-test' }
@@ -73,6 +86,7 @@ async function main() {
     }
     const parts = Object.entries(recs).map(([k, q]) => { const [dyn, m] = k.split(':'); return { midi: +m, layer: { pp: 0, mf: 1, ff: 2 }[dyn], ...q } }).sort((a, b) => a.midi - b.midi || a.layer - b.layer)
     if (!parts.length) { report[id].bad.push('존 없음'); continue }
+    { const lay = layerFix(parts); report[id].layerDb = lay.before; report[id].layerFix = lay.gain }
     let pk = 0; for (const q of parts) for (const x of q.c) for (let i = 0; i < x.length; i++) pk = Math.max(pk, Math.abs(x[i]))
     const norm = 0.89 / (pk || 1), gap = Math.round(SR * 0.08), MAXSEC = Math.floor((12 * 1048576 * 8) / (KBPS * 1000)), sprites = [], zones = []; let cur = null
     for (const q of parts) { const n = q.c[0].length; if (!cur || (cur.t + n) / SR > MAXSEC) { cur = { parts: [], t: gap }; sprites.push(cur) } zones.push({ root: q.det != null ? +q.det.toFixed(3) : q.midi, midi: q.midi, layer: q.layer, rr: 0, t0: +(cur.t / SR).toFixed(5), len: +(n / SR).toFixed(5), ...(sprites.length > 1 ? { f: sprites.length - 1 } : {}), ...(q.det != null ? { cents: Math.round((q.det - q.midi) * 100) } : {}) }); cur.parts.push(q.c); cur.t += n + gap }
