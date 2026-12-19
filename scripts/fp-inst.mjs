@@ -49,6 +49,19 @@ async function get(url, as = 'buf') {
 }
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p] })
 
+/* 12-19 실측: 테너 색소폰 두 층이 같은 크기로 정규화돼 있음(원래 은행은 amp_veltrack 으로 세기를 냄 · 층은 음색만) → 여린 층이 센 층보다 크게 남(−18.8 > −20.9 LUFS).
+   mis-winds 와 같은 층 크기 띠: 맨 위 층 대비 층 둘 = 아래 층 −9 ~ −4 dB · 층 셋 = pp −18 ~ −10 · mf −9 ~ −4 (띠 안이면 그대로). */
+export const bandOf = (n, l) => (n === 2 ? (l === 0 ? [-9, -4] : null) : n >= 3 ? (l === 0 ? [-18, -10] : l < n - 1 ? [-9, -4] : null) : null)
+export function layerTarget(db, n) { const out = {}, top = db[n - 1]; for (let l = 0; l < n - 1; l++) { const b = bandOf(n, l); if (!b || db[l] == null || top == null) continue; const d = db[l] - top; out[l] = d < b[0] ? b[0] - d : d > b[1] ? b[1] - d : 0 } return out }
+function layerFix(parts, n) {
+  const rms = (c) => { const a = Math.round(SR * 0.1), b = Math.min(c[0].length, Math.round(SR * 1.0)); let e = 0, k = 0; for (let i = a; i < b; i++) { e += c[0][i] * c[0][i] + c[1][i] * c[1][i]; k += 2 } return k ? 10 * Math.log10(e / k + 1e-20) : null }
+  const med = (v) => { v = v.filter((x) => x != null).sort((a, b) => a - b); return v.length ? v[v.length >> 1] : null }
+  const before = {}; for (let l = 0; l < n; l++) before[l] = med(parts.filter((q) => q.layer === l).map((q) => rms(q.c)))
+  const add = layerTarget(before, n), gain = {}
+  for (const [l, dB] of Object.entries(add)) { const g = 10 ** (dB / 20); gain[l] = +dB.toFixed(1); for (const q of parts) if (q.layer === +l) q.c = q.c.map((x) => x.map((v) => v * g)) }
+  for (let l = 0; l < n; l++) if (before[l] != null) before[l] = +before[l].toFixed(1)
+  return { before, gain }
+}
 async function main() {
   if (existsSync(OUT)) rmSync(OUT, { recursive: true }); mkdirSync(OUT, { recursive: true }); mkdirSync(SRC, { recursive: true })
   const instruments = {}, files = {}, sources = [], report = {}, assets = []
@@ -76,6 +89,7 @@ async function main() {
     const mainOct = D.trustKey ? 0 : +Object.entries(R.octs).sort((a, b) => b[1] - a[1])[0]?.[0] || 0 /* 12-19 실측: 드로바 16 피트가 센 오르간은 YIN 이 한 옥타브 아래(버금 피트)를 잡음 → 흉내 렌더는 SFZ 키 중심이 정답(센트만 살림) */
     for (const q of parts) { if (q.how === 'key' || q.how === 'key-far') q.root = q.key + mainOct; else if ((q.oct || 0) !== mainOct) { q.root = +(q.key + mainOct + (q.root - q.key - (q.oct || 0))).toFixed(3); R.fixOct = (R.fixOct || 0) + 1 } }
     R.mainOct = mainOct
+    if (layers > 1) { const lay = layerFix(parts, layers); R.layerDb = lay.before; R.layerFix = lay.gain }
     let pk = 0; for (const q of parts) for (const x of q.c) for (let i = 0; i < x.length; i++) pk = Math.max(pk, Math.abs(x[i]))
     const norm = 0.89 / (pk || 1), gap = Math.round(SR * 0.06), MAXSEC = Math.floor((12 * 1048576 * 8) / (KBPS * 1000)), sprites = [], zones = []; let cur = null
     for (const q of parts) { const n = q.c[0].length; if (!cur || (cur.t + n) / SR > MAXSEC) { cur = { parts: [], t: gap }; sprites.push(cur) } zones.push({ root: q.root, midi: Math.round(q.root), layer: q.layer, rr: q.rr, t0: +(cur.t / SR).toFixed(5), len: +(n / SR).toFixed(5), ...(sprites.length > 1 ? { f: sprites.length - 1 } : {}) }); cur.parts.push(q.c); cur.t += n + gap }

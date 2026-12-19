@@ -7,4 +7,5 @@ const t = F.prepSfz('#define $V 64\n<master> amp_veltrack=100\n#include "regions
 const r = parseSfz(t)
 ok('앞손질: #include · #define · 음 이름 키 · 빈칸 낀 샘플 이름', r.length === 2 && r[0].sample === 'Tenor Sax A2.wav' && r[0].key === 45 && r[0].hivel === 64 && r[1].key === 47 && r[1].lovel === 65, JSON.stringify(r))
 ok('악기 표: 다섯 · 흉내 렌더 표시(오르간 셋) · CC0 문장', Object.keys(F.INST).join() === 'tsax,accord,dorgan,rorgan,porgan' && ['dorgan', 'rorgan', 'porgan'].every((k) => F.INST[k].emu && F.INST[k].trustKey) && !F.INST.tsax.emu && !F.INST.accord.emu && /CC0 1\.0/.test(F.TERMS))
+ok('층 크기 띠: 아래 층이 1.1 dB 크면 −5.1 dB(4 dB 아래로) · 이미 6 dB 작으면 그대로 · 층 하나는 없음', (() => { const a = F.layerTarget({ 0: -5.6, 1: -6.7 }, 2), b = F.layerTarget({ 0: -12, 1: -6 }, 2); return Math.abs(a[0] - -5.1) < 1e-9 && b[0] === 0 && F.bandOf(1, 0) === null })(), JSON.stringify(F.layerTarget({ 0: -5.6, 1: -6.7 }, 2)))
 console.log(`${pass} pass · ${fail} fail`); if (fail) process.exit(1)
