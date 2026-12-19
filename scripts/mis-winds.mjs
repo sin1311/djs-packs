@@ -33,6 +33,8 @@ export function parseName(file) {
   const lo = nm(m[1]), hi = m[2] ? nm(m[2]) : lo; if (lo == null || hi == null || hi < lo) return null
   return { head: t[0], style: st ? (/^(no|non)/i.test(st) ? 'nonvib' : 'vib') : '', dyn, lo, hi }
 }
+/* 주소 안 겹친 빗금(//)을 하나로 — Iowa 클라리넷 한 음 페이지 링크가 "Bb Clarinet//BbClarinet.ff.E3" 꼴(12-19 실측 · 거름 정규식이 놓침) · 받기는 원래 주소 그대로 */
+export const slash1 = (u) => u.replace(/([^:])\/{2,}/g, '$1/')
 /* 이 악기의 파일인가: 이름 머리 · 주법이 맞아야 */
 export const fits = (p, D) => !!p && D.heads.includes(p.head) && p.style === (D.style || '')
 
@@ -47,9 +49,9 @@ async function main() {
     if (LOCAL) list = readdirSync(join(LOCAL, id)).filter((f) => /\.aiff?$/i.test(f)).map((f) => ({ url: 'local/' + f, local: join(LOCAL, id, f), one: /\.stereo\.aif$/i.test(f) }))
     else {
       const html = await get(BASE + D.page, 'text'), nh = await get(BASE + D.notes, 'text')
-      const one = [...new Set(links(nh).filter((u) => /\/MIS Pitches - 2014\/(Woodwinds|Brass)\/[^/]+\/[^/]+\.stereo\.aiff?$/i.test(u)))].map((u) => ({ url: u, one: true }))
+      const one = [...new Set(links(nh).filter((u) => /\/MIS Pitches - 2014\/(Woodwinds|Brass)\/[^/]+\/[^/]+\.stereo\.aiff?$/i.test(slash1(u))))].map((u) => ({ url: u, one: true }))
       const hasOne = one.some((x) => fits(parseName(x.url), D))
-      list = [...one, ...[...new Set(links(html).filter((u) => /\/MIS\/(Woodwinds|Brass)\/[^/]+\/[^/]+\.aiff?$/i.test(u)))].map((u) => ({ url: u })).filter((x) => { const q = parseName(x.url); return !(q && q.dyn === 'ff' && hasOne) })] /* 옛 반음계는 pp · mf(ff 는 한 음씩 파일이 있으면 그것) */
+      list = [...one, ...[...new Set(links(html).filter((u) => /\/MIS\/(Woodwinds|Brass)\/[^/]+\/[^/]+\.aiff?$/i.test(slash1(u))))].map((u) => ({ url: u })).filter((x) => { const q = parseName(x.url); return !(q && q.dyn === 'ff' && hasOne) })] /* 옛 반음계는 pp · mf(ff 는 한 음씩 파일이 있으면 그것) */
     }
     list = list.filter((x) => fits(parseName(x.url), D))
     const recs = {}; report[id] = { files: list.length, one: list.filter((x) => x.one).length, bad: [], how: {} }
@@ -58,7 +60,8 @@ async function main() {
       let path = L.local
       if (!path) { path = join(SRC, id, decodeURIComponent(L.url.split('/').pop()).replace(/\s+/g, '')); if (!existsSync(path)) { mkdirSync(join(SRC, id), { recursive: true }); writeFileSync(path, await get(L.url)) } }
       const raw = readFileSync(path); sources.push({ url: L.url, sha256: sha(raw), bytes: raw.length })
-      let chs = decode(path), segs = segment(chs), pit = segs.map((g) => segPitch(chs, g))
+      let chs = decode(path), segs = segment(chs); if (L.one && !segs.length) segs = [{ s: 0, e: chs[0].length }] /* 12-19 실측: 한 음 파일은 Iowa 가 이미 잘라 앞뒤 무음이 없음 → 잡음 바닥 = 음 자체라 나누기가 빈손 → 파일 전체가 그 음 */
+      let pit = segs.map((g) => segPitch(chs, g))
       { const v = pit.filter((x) => x != null).sort((a, b) => a - b), med = v.length ? v[Math.floor(v.length / 2)] : null, sh = 12 * Math.log2(96000 / 44100)
         if (med != null && !L.one && Math.abs((p.lo + p.hi) / 2 - med - sh) < 3.5) { chs = decode(path, 96000); segs = segment(chs); pit = segs.map((g) => segPitch(chs, g)); report[id].srFix = (report[id].srFix || 0) + 1 } } /* 머리글 표본율이 틀린 파일 고침(현 공장과 같은 판정) */
       let lab

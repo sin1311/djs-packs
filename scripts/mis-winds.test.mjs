@@ -8,4 +8,5 @@ ok('이름: 빈칸 낀 범위 · NoVib = 비브라토 없음 · nonvib 도', W.p
 ok('이름: 음 아닌 파일은 버림', W.parseName('BbClar.ambient.silence.aiff') === null)
 ok('악기 고르기: 클라리넷 옛 · 한 음 머리 둘 · 플루트는 비브라토만', W.fits(W.parseName('BbClar.pp.D3B3.aiff'), W.INST.clar) && W.fits(W.parseName('BbClarinet.ff.A3.stereo.aif'), W.INST.clar) && W.fits(W.parseName('Flute.vib.ff.A4.stereo.aif'), W.INST.iflute) && !W.fits(W.parseName('Flute.nonvib.ff.A4.stereo.aif'), W.INST.iflute) && !W.fits(W.parseName('Oboe.ff.A4.stereo.aif'), W.INST.clar))
 ok('악기 표: 여덟 · 상한 3 ~ 3.5 초', Object.keys(W.INST).join() === 'iflute,oboe,clar,bassoon,isax,horn,tbone,ituba' && Object.values(W.INST).every((d) => d.cap >= 3 && d.cap <= 3.5))
+ok('겹친 빗금 하나로(https:// 는 그대로)', W.slash1('https://x/sound files/MIS Pitches - 2014/Woodwinds/Bb Clarinet//BbClarinet.ff.E3.stereo.aif') === 'https://x/sound files/MIS Pitches - 2014/Woodwinds/Bb Clarinet/BbClarinet.ff.E3.stereo.aif')
 console.log(`${pass} pass · ${fail} fail`); if (fail) process.exit(1)
