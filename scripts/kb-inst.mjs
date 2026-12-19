@@ -29,6 +29,9 @@ export const INST = {
   mbarco: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer.meatbass', commit: 'ac9e859564bda286ab5ec672d00ff1aa2fef2895', dir: 'Samples/arco', id: 'mbarco', title: '콘트라베이스 활(Karoryfer Meatbass)', cap: 3.6, maxRr: 2, env: { a: 0.02, r: 0.3 } },
   bcstac: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer-bigcat.cello', commit: '6fd75fbfc1dbb3109bf26220ba1adea46188a18b', dir: 'Samples/staccato', id: 'bcstac', title: '첼로 스타카토(Karoryfer × bigcat)', cap: 1.6, maxRr: 3, env: { a: 0.003, r: 0.12 } },
   wtuba: { pack: 'kb-inst2', repo: 'sfzinstruments/karoryfer.war-tuba', commit: '5b62dd6ef6b00281bb734769e44a63f5e013018a', dir: 'Samples', keep: /_s_vl\d_rr\d_cnd\.wav$/i, id: 'wtuba', title: '튜바(Karoryfer War Tuba)', cap: 2.0, maxRr: 3, env: { a: 0.006, r: 0.15 } },
+  /* 12-19 ④-1c 2부 ② kb-inst3: 같은 녹음의 다른 주법 둘(A100 — 같은 악기도 여러 판) */
+  bsaxst: { pack: 'kb-inst3', repo: 'sfzinstruments/karoryfer.bear-sax', commit: '7abb3c652525a15dfac80e1b5dfbba9964ee568f', dir: 'Samples', keep: /_vl\d_rr\d\.wav$/i, id: 'bsaxst', title: '바리톤 색소폰 스타카토(Karoryfer Bear Sax · 1926 Conn — 짧은 음 네 세기)', cap: 0.9, maxRr: 2, env: { a: 0.004, r: 0.1 } },
+  wtubas: { pack: 'kb-inst3', repo: 'sfzinstruments/karoryfer.war-tuba', commit: '5b62dd6ef6b00281bb734769e44a63f5e013018a', dir: 'Samples', keep: /_sus_cnd\.wav$/i, id: 'wtubas', title: '튜바 긴 음(Karoryfer War Tuba — 지속음 · 콘덴서 마이크)', cap: 3.4, maxRr: 1, env: { a: 0.015, r: 0.25 } },
 }
 export const packOf = (k) => INST[k].pack || 'kb-inst'
 /* 파일 이름 → { key(표준 MIDI — 옥타브 관례는 실측이 고침), dyn(세기 순서 값), rr } · 못 읽으면 null
@@ -37,7 +40,7 @@ export function parseName(f) {
   const b = f.split('/').pop().replace(/\.(wav|flac)$/i, ''), t = b.split('_'), m = /^([a-gA-G])([b#]?)(-?\d)$/.exec(t[0]); if (!m) return null
   const pc = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 }[m[1].toLowerCase()] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0), key = 12 * (+m[3] + 1) + pc
   let dyn = null, rr = 0
-  for (const x of t.slice(1)) { const l = x.toLowerCase(); if (l in DYN) dyn = DYN[l]; else if (/^vl\d$/.test(l)) dyn = +l.slice(2); else if (/^rr\d+$/.test(l)) rr = +l.slice(2) - 1; else if (l === 'd' || l === 'down') rr = 0; else if (l === 'g' || l === 'up') rr = 1; else if (/^\d$/.test(l)) rr = +l - 1; else { const dm = /^(ppp|pp|p|mp|mf|f|ff|fff)(\d)$/.exec(l); if (dm) { dyn = DYN[dm[1]]; rr = +dm[2] - 1 } } }
+  for (const x of t.slice(1)) { const l = x.toLowerCase(); if (l in DYN) dyn = DYN[l]; else if (/^vl\d$/.test(l)) dyn = +l.slice(2); else if (l === 'sus') dyn = dyn ?? 4; /* 12-19 War Tuba 지속음(세기 꼬리표 없음 — 한 층) */ else if (/^rr\d+$/.test(l)) rr = +l.slice(2) - 1; else if (l === 'd' || l === 'down') rr = 0; else if (l === 'g' || l === 'up') rr = 1; else if (/^\d$/.test(l)) rr = +l - 1; else { const dm = /^(ppp|pp|p|mp|mf|f|ff|fff)(\d)$/.exec(l); if (dm) { dyn = DYN[dm[1]]; rr = +dm[2] - 1 } } }
   return dyn == null ? null : { key, dyn, rr }
 }
 /* 층 = 그 악기에 있는 세기 값들의 순위 */

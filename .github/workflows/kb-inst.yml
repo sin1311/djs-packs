@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       only: { description: '악기만(쉼표 · 비우면 그 팩 모두)', required: false, default: '' }
-      pack: { description: '팩(kb-inst = 기타 · 콘트라베이스 · 알토 색소폰 · 첼로 / kb-inst2 = 바리톤 색소폰 · 콘트라베이스 활 · 첼로 스타카토 · 튜바)', required: false, default: 'kb-inst' }
+      pack: { description: '팩(kb-inst = 기타 · 콘트라베이스 · 알토 색소폰 · 첼로 / kb-inst2 = 바리톤 색소폰 · 콘트라베이스 활 · 첼로 스타카토 · 튜바 / kb-inst3 = 바리톤 스타카토 · 튜바 긴 음)', required: false, default: 'kb-inst' }
 permissions:
   contents: write
 concurrency:
@@ -26,7 +26,7 @@ jobs:
         env: { ONLY: "${{ github.event.inputs.only }}", PACK: "${{ github.event.inputs.pack }}" }
         run: |
           case "$ONLY" in *[!a-z,]*) echo "악기 이름은 영문 소문자 · 쉼표만"; exit 1;; esac
-          case "$PACK" in kb-inst|kb-inst2) ;; *) echo "팩은 kb-inst · kb-inst2 만"; exit 1;; esac
+          case "$PACK" in kb-inst|kb-inst2|kb-inst3) ;; *) echo "팩은 kb-inst · kb-inst2 · kb-inst3 만"; exit 1;; esac
           if [ -n "$ONLY" ]; then node scripts/kb-inst.mjs --pack "$PACK" --out out/ki --only "$ONLY"; else node scripts/kb-inst.mjs --pack "$PACK" --out out/ki; fi
           du -sh out/ki; ls -la out/ki; cat out/ki/report.json
       - name: 가지에 올리기
