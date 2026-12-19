@@ -1,0 +1,114 @@
+{
+ "bsax": {
+  "files": 1,
+  "layers": 2,
+  "how": {
+   "oct12": 64
+  },
+  "octs": {
+   "12": 64
+  },
+  "far": [],
+  "mainOct": 12,
+  "zones": 64,
+  "range": [
+   37,
+   67.995
+  ],
+  "sec": 221.5
+ },
+ "mbarco": {
+  "files": 1,
+  "layers": 5,
+  "how": {
+   "det": 160,
+   "oct12": 10
+  },
+  "octs": {
+   "0": 160,
+   "12": 10
+  },
+  "far": [],
+  "mainOct": 0,
+  "fixOct": 10,
+  "zones": 170,
+  "range": [
+   20.946,
+   69.063
+  ],
+  "sec": 599.6
+ },
+ "bcstac": {
+  "files": 1,
+  "layers": 4,
+  "how": {
+   "oct24": 9,
+   "oct12": 183,
+   "det": 6,
+   "key-far": 6
+  },
+  "octs": {
+   "0": 6,
+   "12": 183,
+   "24": 9
+  },
+  "far": [
+   [
+    "Samples/staccato/A4_p_1.wav",
+    69,
+    24.02
+   ],
+   [
+    "Samples/staccato/A4_p_2.wav",
+    69,
+    24.52
+   ],
+   [
+    "Samples/staccato/A4_p_3.wav",
+    69,
+    23.41
+   ],
+   [
+    "Samples/staccato/C5_p_1.wav",
+    72,
+    22.94
+   ],
+   [
+    "Samples/staccato/C5_p_2.wav",
+    72,
+    22.92
+   ],
+   [
+    "Samples/staccato/C5_p_3.wav",
+    72,
+    23.98
+   ]
+  ],
+  "mainOct": 12,
+  "fixOct": 15,
+  "zones": 204,
+  "range": [
+   35.892,
+   84.161
+  ],
+  "sec": 175.9
+ },
+ "wtuba": {
+  "files": 1,
+  "layers": 4,
+  "how": {
+   "oct12": 324
+  },
+  "octs": {
+   "12": 324
+  },
+  "far": [],
+  "mainOct": 12,
+  "zones": 324,
+  "range": [
+   28.831,
+   55.043
+  ],
+  "sec": 421.6
+ }
+}
