@@ -34,25 +34,25 @@ export function parseName(file) {
   const lo = nm(m[1]), hi = m[2] ? nm(m[2]) : lo; if (lo == null || hi == null || hi < lo) return null
   return { art, dyn, str: sul.slice(3), lo, hi }
 }
-const sha = (b) => createHash('sha256').update(b).digest('hex')
+export const sha = (b) => createHash('sha256').update(b).digest('hex')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-async function get(url, as = 'buf') {
+export async function get(url, as = 'buf') {
   for (let k = 0; k < 5; k++) {
     try { const r = await fetch(encodeURI(url), { headers: { 'user-agent': 'djs-packs-factory' } }); if (!r.ok) throw new Error('HTTP ' + r.status); const b = Buffer.from(await r.arrayBuffer()); return as === 'text' ? b.toString('utf8') : b }
     catch (e) { if (k === 4) throw new Error(url + ': ' + e.message); await sleep(2000 * 2 ** k) }
   }
 }
-const links = (html) => [...html.matchAll(/href\s*=\s*"([^"]+)"/gi)].map((m) => new URL(m[1].replace(/&amp;/g, '&'), BASE).href.replace(/%20/g, ' '))
+export const links = (html) => [...html.matchAll(/href\s*=\s*"([^"]+)"/gi)].map((m) => new URL(m[1].replace(/&amp;/g, '&'), BASE).href.replace(/%20/g, ' '))
 
 /* ---------------- 오디오 */
-function decode(file, srFix = 0) {
+export function decode(file, srFix = 0) {
   const r = spawnSync('ffmpeg', ['-v', 'error', '-i', file, ...(srFix ? ['-af', `asetrate=${srFix},aresample=${SR}`] : []), '-ac', '2', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 }) /* srFix = 머리글 표본율이 틀린 파일(비올라 반음계 — 96 kHz 소리에 44.1 kHz 머리글: 모든 음이 13.5 반음 낮게 · 2.18 배 길게)을 진짜 표본율로 다시 읽기 */
   if (r.status !== 0) throw new Error('ffmpeg 해독 실패: ' + file + ' ' + r.stderr)
   const b = r.stdout, f = new Float32Array(b.buffer, b.byteOffset, b.length / 4), n = f.length / 2, L = new Float32Array(n), R = new Float32Array(n)
   for (let i = 0; i < n; i++) { L[i] = f[2 * i]; R[i] = f[2 * i + 1] }
   return [L, R]
 }
-function encodeOpus(chs, file) {
+export function encodeOpus(chs, file) {
   const n = chs[0].length, o = new Float32Array(n * 2); for (let i = 0; i < n; i++) { o[2 * i] = chs[0][i]; o[2 * i + 1] = chs[1][i] }
   const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'f32le', '-ar', String(SR), '-ac', '2', '-i', '-', '-c:a', 'libopus', '-b:a', KBPS + 'k', '-vbr', 'on', '-compression_level', '10', '-application', 'audio', '-fflags', '+bitexact', '-flags:a', '+bitexact', file], { input: Buffer.from(o.buffer), maxBuffer: 1 << 26 })
   if (r.status !== 0) throw new Error('Opus 인코딩 실패: ' + r.stderr)
@@ -103,7 +103,7 @@ export function label(segs, pitches, lo, hi) {
 }
 /* 음마다 현 고르기: 그 음을 낼 수 있는(열린 현 ≤ 음) 가장 높은 현 · 없으면 가장 낮은 현 */
 export const pickString = (cands, strings) => cands.slice().sort((a, b) => (strings[b.str] ?? 0) - (strings[a.str] ?? 0))[0]
-function trim(chs, s, e, cap, fade = 0.08) {
+export function trim(chs, s, e, cap, fade = 0.08) {
   let pk = 0; for (let i = s; i < e; i++) pk = Math.max(pk, Math.abs(chs[0][i]), Math.abs(chs[1][i]))
   const th = pk * 0.01; let a = s; while (a < e && Math.abs(chs[0][a]) < th && Math.abs(chs[1][a]) < th) a++
   a = Math.max(s, a - Math.round(SR * 0.004)); const b = Math.min(e, a + Math.round(cap * SR)), f = Math.min(Math.round(fade * SR), b - a)
