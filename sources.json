@@ -1,0 +1,29 @@
+{
+ "sources": [
+  {
+   "url": "https://freepats.zenvoid.org/Reed/TenorSaxophone/TenorSaxophone-SFZ-20200717.tar.xz",
+   "sha256": "9ee7ee1f54c5f9526f7b9349f88e5f6eadc582c2b2ccaedb4589e8c27f0c7d3e",
+   "bytes": 41773384
+  },
+  {
+   "url": "https://github.com/freepats/button-accordion-HN/releases/download/2024-03-29/ButtonAccordionHN-SFZ+WAV-20240329.7z",
+   "sha256": "818d3dcdbbf5c454ba3f46a3fa2c9fd77555a476a16d8e881121d6a4d0a907c7",
+   "bytes": 6020026
+  },
+  {
+   "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+   "sha256": "e2da18b0a4d13be7020037e18e4a719387433357e7603d0773990e794dcf5d0f",
+   "bytes": 6042972
+  },
+  {
+   "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+   "sha256": "07321d9498dc31982c44ea9483919df3f426e3d392a15bb2947b0e3fe247f718",
+   "bytes": 12576272
+  },
+  {
+   "url": "https://freepats.zenvoid.org/Organ/ChurchOrganEmulation/ChurchOrganEmulation-SFZ-20190924.tar.xz",
+   "sha256": "1f0b70a2c2af14cdf051ef2d256b3bb652e7d64c0fdc8bed06642ad2af916db9",
+   "bytes": 13033856
+  }
+ ]
+}

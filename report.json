@@ -1,0 +1,148 @@
+{
+ "tsax": {
+  "sfz": [
+   "TenorSaxophone-SFZ-20200717/TenorSaxophone-20200717.sfz"
+  ],
+  "how": {
+   "det": 43,
+   "key-far": 1,
+   "oct-12": 2
+  },
+  "far": [
+   [
+    "samples/D3_v3.wav",
+    50,
+    69.19
+   ]
+  ],
+  "octs": {
+   "0": 43,
+   "-12": 2
+  },
+  "regions": 46,
+  "layers": 2,
+  "used": "TenorSaxophone-SFZ-20200717/TenorSaxophone-20200717.sfz",
+  "fixOct": 2,
+  "mainOct": 0,
+  "layerDb": {
+   "0": -10.6,
+   "1": -11.8
+  },
+  "layerFix": {
+   "0": -5.2
+  },
+  "zones": 46,
+  "range": [
+   44,
+   88.027
+  ],
+  "sec": 159.2,
+  "files": 1
+ },
+ "accord": {
+  "sfz": [
+   "Button Accordion HN SFZ+WAV-20240329/PRESET Button Accordion HN tuned.sfz"
+  ],
+  "how": {
+   "det": 17
+  },
+  "far": [],
+  "octs": {
+   "0": 17
+  },
+  "regions": 17,
+  "layers": 1,
+  "used": "Button Accordion HN SFZ+WAV-20240329/PRESET Button Accordion HN tuned.sfz",
+  "mainOct": 0,
+  "zones": 17,
+  "range": [
+   47.231,
+   79.075
+  ],
+  "sec": 33.2,
+  "files": 1
+ },
+ "dorgan": {
+  "sfz": [
+   "DrawbarOrganEmulation-SFZ-20190712/DrawbarOrganEmulation-20190712.sfz"
+  ],
+  "how": {
+   "oct-12": 15,
+   "key-far": 1
+  },
+  "far": [
+   [
+    "samples/C5.wav",
+    72,
+    61.02
+   ]
+  ],
+  "octs": {
+   "-12": 15
+  },
+  "regions": 16,
+  "layers": 1,
+  "used": "DrawbarOrganEmulation-SFZ-20190712/DrawbarOrganEmulation-20190712.sfz",
+  "fixOct": 15,
+  "mainOct": 0,
+  "zones": 16,
+  "range": [
+   35.977,
+   95.997
+  ],
+  "sec": 58.4,
+  "files": 1
+ },
+ "rorgan": {
+  "sfz": [
+   "RockOrganEmulation-SFZ-20190715/RockOrganEmulation-20190715.sfz"
+  ],
+  "how": {
+   "det": 3,
+   "oct-12": 13
+  },
+  "far": [],
+  "octs": {
+   "0": 3,
+   "-12": 13
+  },
+  "regions": 16,
+  "layers": 1,
+  "used": "RockOrganEmulation-SFZ-20190715/RockOrganEmulation-20190715.sfz",
+  "fixOct": 13,
+  "mainOct": 0,
+  "zones": 16,
+  "range": [
+   35.873,
+   96.017
+  ],
+  "sec": 58.3,
+  "files": 1
+ },
+ "porgan": {
+  "sfz": [
+   "ChurchOrganEmulation-SFZ-20190924/ChurchOrganEmulation-20190924.sfz"
+  ],
+  "how": {
+   "det": 8,
+   "oct-12": 3
+  },
+  "far": [],
+  "octs": {
+   "0": 8,
+   "-12": 3
+  },
+  "regions": 11,
+  "layers": 1,
+  "used": "ChurchOrganEmulation-SFZ-20190924/ChurchOrganEmulation-20190924.sfz",
+  "fixOct": 3,
+  "mainOct": 0,
+  "zones": 11,
+  "range": [
+   36.124,
+   96.096
+  ],
+  "sec": 40.3,
+  "files": 1
+ }
+}
