@@ -1,0 +1,35 @@
+# FreePats 악기 팩 공장(앱 ④-1c 2부 ② · 클로드가 시작): 테너 색소폰 · 버튼 아코디언(실녹음 CC0) · 오르간 셋(자유 소프트웨어 렌더 CC0) → scripts/fp-inst.mjs → fp-inst 가지(앱은 커밋을 고정해 받음 · fp-inst-v1 가지가 그 커밋을 지킴)
+name: fp-inst
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: '악기만(쉼표 · 비우면 다섯 다)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency:
+  group: fp-inst
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: ffmpeg · 7z
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg p7zip-full
+      - name: 시험
+        run: node scripts/kb-bass.test.mjs && node scripts/fp-inst.test.mjs
+      - name: 팩 만들기
+        env: { ONLY: "${{ github.event.inputs.only }}" }
+        run: |
+          case "$ONLY" in *[!a-z,]*) echo "악기 이름은 영문 소문자 · 쉼표만"; exit 1;; esac
+          if [ -n "$ONLY" ]; then node scripts/fp-inst.mjs --out out/fp --only "$ONLY"; else node scripts/fp-inst.mjs --out out/fp; fi
+          du -sh out/fp; ls -la out/fp; cat out/fp/report.json
+      - name: 가지에 올리기
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          cp README.md out/fp/README.md
+          cd out/fp && git init -q -b fp-inst && git add -A && git commit -q -m "FreePats 악기 팩 (CC0)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fp-inst
+          echo "커밋: $(git rev-parse HEAD)"
