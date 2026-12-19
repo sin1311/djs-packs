@@ -23,9 +23,9 @@ const FP = 'https://freepats.zenvoid.org/'
 export const INST = {
   tsax: { page: FP + 'Reed/saxophone.html', url: FP + 'Reed/TenorSaxophone/TenorSaxophone-SFZ-20200717.tar.xz', sfz: /\.sfz$/i, title: '테너 색소폰 (FreePats · Versilian)', author: 'Versilian Studios LLC (VSCO Community) · FreePats roberto@zenvoid.org', cap: 3.4, maxRr: 1, emu: false },
   accord: { page: FP + 'Organ/accordion.html', url: 'https://github.com/freepats/button-accordion-HN/releases/download/2024-03-29/ButtonAccordionHN-SFZ+WAV-20240329.7z', sfz: /\.sfz$/i, title: '버튼 아코디언 (FreePats · Hohner)', author: 'Jeff Stauffer (녹음) · michael02022 (은행) · FreePats', cap: 3.4, maxRr: 1, emu: false },
-  dorgan: { page: FP + 'Organ/electric-organ.html', url: FP + 'Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz', sfz: /\.sfz$/i, title: '드로바 오르간 (FreePats · setBfree 렌더)', author: 'FreePats roberto@zenvoid.org (setBfree 렌더)', cap: 3.6, maxRr: 1, emu: true },
-  rorgan: { page: FP + 'Organ/electric-organ.html', url: FP + 'Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz', sfz: /\.sfz$/i, title: '록 오르간 (FreePats · setBfree 렌더)', author: 'Strix SoundFont Team (setBfree 렌더) · FreePats', cap: 3.6, maxRr: 1, emu: true },
-  porgan: { page: FP + 'Organ/pipe-organ.html', url: FP + 'Organ/ChurchOrganEmulation/ChurchOrganEmulation-SFZ-20190924.tar.xz', sfz: /\.sfz$/i, title: '파이프 오르간 (FreePats · Aeolus 렌더)', author: 'FreePats roberto@zenvoid.org (Aeolus 렌더)', cap: 3.6, maxRr: 1, emu: true },
+  dorgan: { page: FP + 'Organ/electric-organ.html', url: FP + 'Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz', sfz: /\.sfz$/i, title: '드로바 오르간 (FreePats · setBfree 렌더)', author: 'FreePats roberto@zenvoid.org (setBfree 렌더)', cap: 3.6, maxRr: 1, emu: true, trustKey: true },
+  rorgan: { page: FP + 'Organ/electric-organ.html', url: FP + 'Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz', sfz: /\.sfz$/i, title: '록 오르간 (FreePats · setBfree 렌더)', author: 'Strix SoundFont Team (setBfree 렌더) · FreePats', cap: 3.6, maxRr: 1, emu: true, trustKey: true },
+  porgan: { page: FP + 'Organ/pipe-organ.html', url: FP + 'Organ/ChurchOrganEmulation/ChurchOrganEmulation-SFZ-20190924.tar.xz', sfz: /\.sfz$/i, title: '파이프 오르간 (FreePats · Aeolus 렌더)', author: 'FreePats roberto@zenvoid.org (Aeolus 렌더)', cap: 3.6, maxRr: 1, emu: true, trustKey: true },
 }
 const NOTE = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 }
 /* 음 이름 → MIDI (SFZ 관례 c4 = 60) */
@@ -73,7 +73,7 @@ async function main() {
       parts.push({ ...r, ...ro, c })
     }
     if (!parts.length) throw new Error(id + ': 영역 없음 ' + JSON.stringify(R.sfz))
-    const mainOct = +Object.entries(R.octs).sort((a, b) => b[1] - a[1])[0]?.[0] || 0
+    const mainOct = D.trustKey ? 0 : +Object.entries(R.octs).sort((a, b) => b[1] - a[1])[0]?.[0] || 0 /* 12-19 실측: 드로바 16 피트가 센 오르간은 YIN 이 한 옥타브 아래(버금 피트)를 잡음 → 흉내 렌더는 SFZ 키 중심이 정답(센트만 살림) */
     for (const q of parts) { if (q.how === 'key' || q.how === 'key-far') q.root = q.key + mainOct; else if ((q.oct || 0) !== mainOct) { q.root = +(q.key + mainOct + (q.root - q.key - (q.oct || 0))).toFixed(3); R.fixOct = (R.fixOct || 0) + 1 } }
     R.mainOct = mainOct
     let pk = 0; for (const q of parts) for (const x of q.c) for (let i = 0; i < x.length; i++) pk = Math.max(pk, Math.abs(x[i]))
