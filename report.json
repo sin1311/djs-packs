@@ -1,0 +1,117 @@
+{
+ "egtr": {
+  "files": 1,
+  "layers": 4,
+  "how": {
+   "det": 216
+  },
+  "octs": {
+   "0": 216
+  },
+  "far": [],
+  "mainOct": 0,
+  "zones": 216,
+  "range": [
+   36.859,
+   86.04
+  ],
+  "sec": 661
+ },
+ "mbass": {
+  "files": 1,
+  "layers": 4,
+  "how": {
+   "det": 153,
+   "oct12": 7,
+   "oct-12": 5,
+   "key-far": 2,
+   "key": 1
+  },
+  "octs": {
+   "0": 153,
+   "12": 7,
+   "-12": 5
+  },
+  "far": [
+   [
+    "Samples/pizz/c4_vl4_rr1.wav",
+    60,
+    30.66
+   ],
+   [
+    "Samples/pizz/c4_vl4_rr2.wav",
+    60,
+    30.93
+   ]
+  ],
+  "mainOct": 0,
+  "fixOct": 12,
+  "zones": 168,
+  "range": [
+   20.889,
+   60.162
+  ],
+  "sec": 506.9
+ },
+ "asax": {
+  "files": 1,
+  "layers": 2,
+  "how": {
+   "oct12": 128
+  },
+  "octs": {
+   "12": 128
+  },
+  "far": [],
+  "mainOct": 12,
+  "zones": 128,
+  "range": [
+   49,
+   80.018
+  ],
+  "sec": 442.9
+ },
+ "bcello": {
+  "files": 1,
+  "layers": 4,
+  "how": {
+   "det": 1,
+   "oct12": 131,
+   "key-far": 4
+  },
+  "octs": {
+   "0": 1,
+   "12": 131
+  },
+  "far": [
+   [
+    "Samples/sus/C2_p_d.wav",
+    36,
+    67.06
+   ],
+   [
+    "Samples/sus/C2_p_g.wav",
+    36,
+    67.17
+   ],
+   [
+    "Samples/sus/C2_mp_d.wav",
+    36,
+    67.12
+   ],
+   [
+    "Samples/sus/C2_mp_g.wav",
+    36,
+    67.11
+   ]
+  ],
+  "mainOct": 12,
+  "fixOct": 1,
+  "zones": 136,
+  "range": [
+   35.991,
+   84.113
+  ],
+  "sec": 495.1
+ }
+}
