@@ -1,0 +1,273 @@
+{
+ "iflute": {
+  "files": 45,
+  "one": 38,
+  "bad": [],
+  "how": {
+   "one": 38,
+   "order": 7
+  },
+  "layerDb": {
+   "0": -36.8,
+   "1": -28.9,
+   "2": -13.4
+  },
+  "layerFix": {
+   "0": 5.4,
+   "1": 6.5
+  },
+  "zones": 114,
+  "layers": [
+   37,
+   39,
+   38
+  ],
+  "range": [
+   59,
+   97
+  ],
+  "sec": 268.8,
+  "cents": 55
+ },
+ "oboe": {
+  "files": 43,
+  "one": 35,
+  "bad": [
+   "Oboe.pp.C4B4.aiff: 조각 11 · 이름 11/12",
+   "Oboe.mf.C4B4.aiff: 조각 10 · 이름 8/12"
+  ],
+  "how": {
+   "one": 35,
+   "order": 6,
+   "yin": 2
+  },
+  "layerDb": {
+   "0": -41,
+   "1": -31.2,
+   "2": -21.3
+  },
+  "layerFix": {
+   "0": 1.7,
+   "1": 0.9
+  },
+  "zones": 100,
+  "layers": [
+   34,
+   31,
+   35
+  ],
+  "range": [
+   58,
+   92
+  ],
+  "sec": 170.2,
+  "cents": 21
+ },
+ "clar": {
+  "files": 54,
+  "one": 45,
+  "bad": [],
+  "how": {
+   "one": 45,
+   "order": 8,
+   "yin": 1
+  },
+  "layerDb": {
+   "0": -36.1,
+   "1": -25.7,
+   "2": -21.3
+  },
+  "layerFix": {
+   "0": 0,
+   "1": 0
+  },
+  "zones": 138,
+  "layers": [
+   46,
+   47,
+   45
+  ],
+  "range": [
+   50,
+   96
+  ],
+  "sec": 364.4,
+  "cents": 49
+ },
+ "bassoon": {
+  "files": 50,
+  "one": 40,
+  "bad": [
+   "Bassoon.pp.C2B2.aiff: 조각 4 · 이름 4/12",
+   "Bassoon.pp.C3B3.aiff: 조각 3 · 이름 0/12",
+   "Bassoon.pp.C4B4.aiff: 조각 5 · 이름 5/12",
+   "Bassoon.mf.C2B2.aiff: 조각 0 · 이름 0/12",
+   "Bassoon.mf.C3B3.aiff: 조각 0 · 이름 0/12",
+   "Bassoon.mf.C4B4.aiff: 조각 1 · 이름 1/12"
+  ],
+  "how": {
+   "one": 40,
+   "order": 4,
+   "yin": 6
+  },
+  "offName": 1,
+  "layerDb": {
+   "0": -31.3,
+   "1": -23.9,
+   "2": -21.8
+  },
+  "layerFix": {
+   "0": -0.5,
+   "1": -1.9
+  },
+  "zones": 59,
+  "layers": [
+   14,
+   5,
+   40
+  ],
+  "range": [
+   34,
+   74
+  ],
+  "sec": 127.3,
+  "cents": 27
+ },
+ "isax": {
+  "files": 38,
+  "one": 32,
+  "bad": [
+   "AltoSax.Vib.pp.Db3B3.aiff: 조각 7 · 이름 7/11"
+  ],
+  "how": {
+   "one": 32,
+   "yin": 1,
+   "order": 5
+  },
+  "layerDb": {
+   "0": -34.1,
+   "1": -22.8,
+   "2": -23.2
+  },
+  "layerFix": {
+   "0": 0,
+   "1": -4.4
+  },
+  "zones": 92,
+  "layers": [
+   28,
+   32,
+   32
+  ],
+  "range": [
+   49,
+   80
+  ],
+  "sec": 296.8,
+  "cents": 53
+ },
+ "horn": {
+  "files": 51,
+  "one": 44,
+  "bad": [
+   "Horn.pp.C4B4.aiff: 조각 4 · 이름 4/12",
+   "Horn.pp.C5F5.aiff: 조각 0 · 이름 0/6",
+   "Horn.mf.C4B4.aiff: 조각 0 · 이름 0/12",
+   "Horn.mf.C5F5.aiff: 조각 0 · 이름 0/6"
+  ],
+  "how": {
+   "one": 44,
+   "order": 3,
+   "yin": 4
+  },
+  "layerDb": {
+   "0": -23.8,
+   "1": -35.2,
+   "2": -26.2
+  },
+  "layerFix": {
+   "0": -12.4,
+   "1": 0
+  },
+  "zones": 64,
+  "layers": [
+   6,
+   14,
+   44
+  ],
+  "range": [
+   34,
+   77
+  ],
+  "sec": 171,
+  "cents": 55
+ },
+ "tbone": {
+  "files": 41,
+  "one": 33,
+  "bad": [
+   "TenorTrombone.pp.C4B4.aiff: 조각 11 · 이름 11/12"
+  ],
+  "how": {
+   "one": 33,
+   "order": 7,
+   "yin": 1
+  },
+  "layerDb": {
+   "0": -51.3,
+   "1": -37.6,
+   "2": -31.8
+  },
+  "layerFix": {
+   "0": 1.5,
+   "1": 0
+  },
+  "zones": 98,
+  "layers": [
+   32,
+   33,
+   33
+  ],
+  "range": [
+   40,
+   72
+  ],
+  "sec": 238.8,
+  "cents": 32
+ },
+ "ituba": {
+  "files": 43,
+  "one": 37,
+  "bad": [
+   "Tuba.pp.C1B1.aiff: 조각 11 · 이름 11/12",
+   "Tuba.pp.C2B2.aiff: 조각 7 · 이름 7/12"
+  ],
+  "how": {
+   "one": 37,
+   "yin": 2,
+   "order": 4
+  },
+  "offName": 1,
+  "layerDb": {
+   "0": -62.6,
+   "1": -51.7,
+   "2": -19.5
+  },
+  "layerFix": {
+   "0": 25.1,
+   "1": 23.2
+  },
+  "zones": 105,
+  "layers": [
+   31,
+   37,
+   37
+  ],
+  "range": [
+   24,
+   60
+  ],
+  "sec": 163,
+  "cents": 43
+ }
+}
