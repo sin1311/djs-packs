@@ -55,16 +55,16 @@ export function rootOf(key, det) {
 }
 const sha = (b) => createHash('sha256').update(b).digest('hex')
 const toMidi = (f) => (f > 0 ? 69 + 12 * Math.log2(f / 440) : null)
-function decode(file) {
+export function decode(file) {
   const r = spawnSync('ffmpeg', ['-v', 'error', '-i', file, '-ac', '2', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 })
   if (r.status !== 0) throw new Error('ffmpeg 해독 실패: ' + file + ' ' + r.stderr)
   const b = r.stdout, f = new Float32Array(b.buffer, b.byteOffset, b.length / 4), n = f.length / 2, L = new Float32Array(n), R = new Float32Array(n)
   for (let i = 0; i < n; i++) { L[i] = f[2 * i]; R[i] = f[2 * i + 1] }
   return [L, R]
 }
-function encodeOpus(chs, file) {
+export function encodeOpus(chs, file, kbps = KBPS) {
   const n = chs[0].length, o = new Float32Array(n * 2); for (let i = 0; i < n; i++) { o[2 * i] = chs[0][i]; o[2 * i + 1] = chs[1][i] }
-  const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'f32le', '-ar', String(SR), '-ac', '2', '-i', '-', '-c:a', 'libopus', '-b:a', KBPS + 'k', '-vbr', 'on', '-compression_level', '10', '-application', 'audio', '-fflags', '+bitexact', '-flags:a', '+bitexact', file], { input: Buffer.from(o.buffer), maxBuffer: 1 << 26 })
+  const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'f32le', '-ar', String(SR), '-ac', '2', '-i', '-', '-c:a', 'libopus', '-b:a', kbps + 'k', '-vbr', 'on', '-compression_level', '10', '-application', 'audio', '-fflags', '+bitexact', '-flags:a', '+bitexact', file], { input: Buffer.from(o.buffer), maxBuffer: 1 << 26 })
   if (r.status !== 0) throw new Error('Opus 인코딩 실패: ' + r.stderr)
 }
 /* 앞 무음 다듬기(큰 값 1 % 아래) · 길이 상한 · 끝 페이드(곱 1.5) */
@@ -75,7 +75,7 @@ export function trim(chs, cap, fade = 0.08) {
   return chs.map((x) => { const o = x.slice(a, b); for (let i = 0; i < f; i++) o[o.length - 1 - i] *= (i / f) ** 1.5; return o })
 }
 /* 음높이: 0.3 · 0.5 · 0.8 · 1.2 초 네 곳 중앙값 — 세게 뜯은 줄은 처음에 장력이 커져 높게 울리다 가라앉음(12-18 실측: 앞쪽에서 재면 센 층 · 낮은 음이 +40 ~ 50 센트) → 가라앉은 뒤로 맞춤 */
-function pitchOf(chs) {
+export function pitchOf(chs) {
   const L = chs[0].length, mono = new Float32Array(L); for (let i = 0; i < L; i++) mono[i] = chs[0][i] + chs[1][i]
   const ms = [0.3, 0.5, 0.8, 1.2].map((t) => Math.min(Math.max(0, L - 8192), Math.round(SR * t))).map((s) => toMidi(yinAt(mono, s, 25, 1200))).filter((x) => x != null).sort((a, b) => a - b)
   return ms.length ? ms[Math.floor(ms.length / 2)] : null

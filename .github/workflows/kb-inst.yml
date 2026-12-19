@@ -1,0 +1,35 @@
+# 녹음 악기 팩 공장 2(앱 ④-1c SR3-a2 3부 · 클로드가 시작): Karoryfer Emilyguitar · Meatbass · Weresax · bigcat cello(CC0) → scripts/kb-inst.mjs → kb-inst 가지(앱은 커밋을 고정해 받음 · kb-inst-v1 가지가 그 커밋을 지킴)
+name: kb-inst
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: '악기만(egtr · mbass · asax · bcello — 쉼표 · 비우면 모두)', required: false, default: '' }
+permissions:
+  contents: write
+concurrency:
+  group: kb-inst
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: 시험
+        run: node scripts/kb-bass.test.mjs && node scripts/kb-inst.test.mjs
+      - name: 팩 만들기
+        env: { ONLY: "${{ github.event.inputs.only }}" }
+        run: |
+          case "$ONLY" in *[!a-z,]*) echo "악기 이름은 영문 소문자 · 쉼표만"; exit 1;; esac
+          if [ -n "$ONLY" ]; then node scripts/kb-inst.mjs --out out/ki --only "$ONLY"; else node scripts/kb-inst.mjs --out out/ki; fi
+          du -sh out/ki; ls -la out/ki; cat out/ki/report.json
+      - name: 가지에 올리기
+        run: |
+          git config --global user.name 'github-actions[bot]'; git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          cp README.md out/ki/README.md
+          cd out/ki && git init -q -b kb-inst && git add -A && git commit -q -m "녹음 악기 팩 2 (Karoryfer CC0)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kb-inst
+          echo "커밋: $(git rev-parse HEAD)"
