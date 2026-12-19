@@ -8,7 +8,7 @@
 import { existsSync, mkdirSync, writeFileSync, readFileSync, readdirSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { validatePack } from '../src/learn/core/license.js'
-import { TERMS_URL, TERMS, nm, sha, get, links, decode, encodeOpus, trim, segment, segPitch, label } from './mis-strings.mjs'
+import { TERMS_URL, TERMS, nm, sha, get, links, decode, encodeOpus, segment, segPitch, label } from './mis-strings.mjs'
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d }
 const OUT = arg('out', 'out/mis-wind'), SRC = arg('src', '.cache/mis-wind-src'), LOCAL = arg('local', ''), ONLY = arg('only', ''), SR = 48000, KBPS = +arg('kbps', 80)
@@ -51,6 +51,20 @@ function layerFix(parts) {
   for (const l of [0, 1, 2]) if (before[l] != null) before[l] = +before[l].toFixed(1)
   return { before, gain }
 }
+/* 12-19 실측: 옛 반음계 클라리넷 mf 조각 다수가 앞 1 초 동안 −75 dB(딸깍 소리가 표본 큰 값 1 % 문턱을 먼저 넘어 음 앞의 무음부터 잘림) →
+   10 ms 창 에너지로 음 시작 = 이어지는 50 ms 평균이 조각 안 가장 큰 창의 −15 dB 를 처음 넘는 창(20 ms 앞부터 — 딸깍 한 창은 못 넘음) · 길이 상한 · 끝 페이드. 몸통(0.1 ~ 1.0 초)이 가장 큰 창보다 25 dB 넘게 작으면 null(이어지지 않는 조각 — 버림). */
+export function trimOn(chs, s, e, cap, fade = 0.08) {
+  const H = Math.round(SR * 0.01), F = Math.floor((e - s) / H); if (F < 3) return null
+  const db = new Float64Array(F); let top = -200
+  for (let f = 0; f < F; f++) { let q = 0; for (let i = s + f * H; i < s + (f + 1) * H; i++) q += chs[0][i] * chs[0][i] + chs[1][i] * chs[1][i]; db[f] = 10 * Math.log10(q / (2 * H) + 1e-20); if (db[f] > top) top = db[f] }
+  const run = (f) => { let q = 0, k = 0; for (let j = f; j < Math.min(F, f + 5); j++) { q += 10 ** (db[j] / 10); k++ } return 10 * Math.log10(q / k + 1e-20) } /* 50 ms 평균 — 딸깍(한 창)은 못 넘음 */
+  let on = 0; while (on < F && run(on) < top - 15) on++
+  const a = Math.max(s, s + on * H - Math.round(SR * 0.02)), b = Math.min(e, a + Math.round(cap * SR)), f0 = Math.min(Math.round(fade * SR), b - a)
+  const c = chs.map((x) => { const o = x.slice(a, b); for (let i = 0; i < f0; i++) o[o.length - 1 - i] *= (i / f0) ** 1.5; return o })
+  const b0 = Math.round(SR * 0.1), b1 = Math.min(c[0].length, Math.round(SR * 1.0)); let q = 0, n = 0; for (let i = b0; i < b1; i++) { q += c[0][i] * c[0][i] + c[1][i] * c[1][i]; n += 2 }
+  const body = n ? 10 * Math.log10(q / n + 1e-20) : -200
+  return body < top - 25 ? null : c
+}
 async function main() {
   if (existsSync(OUT)) rmSync(OUT, { recursive: true }); mkdirSync(OUT, { recursive: true }); mkdirSync(SRC, { recursive: true })
   let terms = { url: TERMS_URL, quote: TERMS, page_sha256: 'local-test' }
@@ -82,7 +96,7 @@ async function main() {
       else lab = label(segs, pit, p.lo, p.hi)
       report[id].how[lab.how] = (report[id].how[lab.how] || 0) + 1
       if (lab.notes.length < p.hi - p.lo + 1) report[id].bad.push(`${L.url.split('/').pop()}: 조각 ${segs.length} · 이름 ${lab.notes.length}/${p.hi - p.lo + 1}`)
-      for (const nt of lab.notes) { const k = p.dyn + ':' + nt.midi, c = trim(chs, nt.s, nt.e, D.cap), o = recs[k]; if (!o || (L.one && !o.one) || (!!L.one === !!o.one && c[0].length > o.c[0].length)) recs[k] = { c, det: nt.det, one: !!L.one } } /* 같은 음 · 세기가 둘이면 한 음 파일 → 긴 것 */
+      for (const nt of lab.notes) { const k = p.dyn + ':' + nt.midi, c = trimOn(chs, nt.s, nt.e, D.cap), o = recs[k]; if (!c) { report[id].dropped = (report[id].dropped || 0) + 1; continue } if (!o || (L.one && !o.one) || (!!L.one === !!o.one && c[0].length > o.c[0].length)) recs[k] = { c, det: nt.det, one: !!L.one } } /* 같은 음 · 세기가 둘이면 한 음 파일 → 긴 것 */
     }
     const parts = Object.entries(recs).map(([k, q]) => { const [dyn, m] = k.split(':'); return { midi: +m, layer: { pp: 0, mf: 1, ff: 2 }[dyn], ...q } }).sort((a, b) => a.midi - b.midi || a.layer - b.layer)
     if (!parts.length) { report[id].bad.push('존 없음'); continue }
