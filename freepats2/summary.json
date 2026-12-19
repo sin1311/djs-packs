@@ -1,0 +1,52 @@
+[
+ {
+  "url": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Pipe Organ",
+  "links": 9,
+  "text_len": 766
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Electric Organ",
+  "links": 13,
+  "text_len": 2143
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Organ/accordion.html",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/Organ/accordion.html",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Accordion",
+  "links": 9,
+  "text_len": 634
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Reed/saxophone.html",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/Reed/saxophone.html",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Saxophone",
+  "links": 13,
+  "text_len": 736
+ },
+ {
+  "url": "https://freepats.zenvoid.org/Reed/clarinet.html",
+  "status": 200,
+  "final": "https://freepats.zenvoid.org/Reed/clarinet.html",
+  "type": "text/html",
+  "length": null,
+  "title": "FreePats project - Clarinet",
+  "links": 8,
+  "text_len": 617
+ }
+]
